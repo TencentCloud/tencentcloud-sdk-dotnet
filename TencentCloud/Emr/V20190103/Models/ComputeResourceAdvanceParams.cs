@@ -62,6 +62,12 @@ namespace TencentCloud.Emr.V20190103.Models
         [JsonProperty("NodePoolJoinMode")]
         public string NodePoolJoinMode{ get; set; }
 
+        /// <summary>
+        /// <p>SSH密钥ID</p>
+        /// </summary>
+        [JsonProperty("PublicKeyId")]
+        public string PublicKeyId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -74,6 +80,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "UserScript", this.UserScript);
             this.SetParamSimple(map, prefix + "TkeClusterNodePool", this.TkeClusterNodePool);
             this.SetParamSimple(map, prefix + "NodePoolJoinMode", this.NodePoolJoinMode);
+            this.SetParamSimple(map, prefix + "PublicKeyId", this.PublicKeyId);
         }
     }
 }

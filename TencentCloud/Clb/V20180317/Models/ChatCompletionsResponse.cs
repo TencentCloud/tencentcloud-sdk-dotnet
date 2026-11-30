@@ -37,6 +37,12 @@ namespace TencentCloud.Clb.V20180317.Models
         public string ErrorInChat{ get; set; }
 
         /// <summary>
+        /// <p>Realtime 单轮调试返回的音频，内容为 PCM WAV 文件的纯 Base64 字符串，不带 data URL 前缀。</p><p>仅 RequestPath=/v1/realtime 且产生音频时返回；无音频或普通聊天请求时省略此字段。文本或转写内容通过 ChatResponseMessage 返回。</p>
+        /// </summary>
+        [JsonProperty("ChatResponseAudio")]
+        public string ChatResponseAudio{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -50,6 +56,7 @@ namespace TencentCloud.Clb.V20180317.Models
         {
             this.SetParamSimple(map, prefix + "ChatResponseMessage", this.ChatResponseMessage);
             this.SetParamSimple(map, prefix + "ErrorInChat", this.ErrorInChat);
+            this.SetParamSimple(map, prefix + "ChatResponseAudio", this.ChatResponseAudio);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

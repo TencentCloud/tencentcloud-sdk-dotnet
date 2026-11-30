@@ -72,6 +72,12 @@ namespace TencentCloud.Emr.V20190103.Models
         [JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
+        /// <summary>
+        /// <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+        /// </summary>
+        [JsonProperty("NativeNodeType")]
+        public string NativeNodeType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -86,6 +92,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "SceneName", this.SceneName);
             this.SetParamSimple(map, prefix + "ResourceBaseType", this.ResourceBaseType);
             this.SetParamSimple(map, prefix + "ComputeResourceId", this.ComputeResourceId);
+            this.SetParamSimple(map, prefix + "NativeNodeType", this.NativeNodeType);
         }
     }
 }

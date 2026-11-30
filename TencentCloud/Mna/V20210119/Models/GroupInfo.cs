@@ -25,40 +25,52 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 分组ID
+        /// <p>分组ID</p>
         /// </summary>
         [JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
-        /// 分组名
+        /// <p>分组名</p>
         /// </summary>
         [JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
-        /// 分组创建的时间，单位：ms	
+        /// <p>分组创建的时间，单位：ms</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 分组更新的时间，单位：ms	
+        /// <p>分组更新的时间，单位：ms</p>
         /// </summary>
         [JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// 分组描述
+        /// <p>分组描述</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 分组中的设备数量
+        /// <p>分组中的设备数量</p>
         /// </summary>
         [JsonProperty("DeviceNum")]
         public long? DeviceNum{ get; set; }
+
+        /// <summary>
+        /// <p>分组是否已配置可接入集群。</p><p>枚举值：</p><ul><li>0： 未配置</li><li>1： 已配置</li></ul><p>「未配置」与「已配置为空」两种状态下 AllowedClusterIds 均为空列表，需以本字段区分</p>
+        /// </summary>
+        [JsonProperty("AccessClustersConfigured")]
+        public ulong? AccessClustersConfigured{ get; set; }
+
+        /// <summary>
+        /// <p>分组配置的可接入自有网关集群 ID 列表；未配置或已配置为空均返回空列表</p>
+        /// </summary>
+        [JsonProperty("AllowedClusterIds")]
+        public string[] AllowedClusterIds{ get; set; }
 
 
         /// <summary>
@@ -72,6 +84,8 @@ namespace TencentCloud.Mna.V20210119.Models
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamSimple(map, prefix + "DeviceNum", this.DeviceNum);
+            this.SetParamSimple(map, prefix + "AccessClustersConfigured", this.AccessClustersConfigured);
+            this.SetParamArraySimple(map, prefix + "AllowedClusterIds.", this.AllowedClusterIds);
         }
     }
 }

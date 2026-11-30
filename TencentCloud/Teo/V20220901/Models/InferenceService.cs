@@ -25,79 +25,85 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// 推理服务 ID。
+        /// <p>推理服务 ID。</p>
         /// </summary>
         [JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
-        /// 推理服务的名称。
+        /// <p>推理服务的名称。</p>
         /// </summary>
         [JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 描述信息。
+        /// <p>描述信息。</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 模型服务需要监听的端口。仅支持 1-65535 之间的整数。
+        /// <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
         /// </summary>
         [JsonProperty("ListenPort")]
         public long? ListenPort{ get; set; }
 
         /// <summary>
-        /// 推理服务的请求路径列表。最多支持 20 个路径。
+        /// <p>推理服务的请求路径列表。最多支持 20 个路径。</p>
         /// </summary>
         [JsonProperty("RequestPaths")]
         public string[] RequestPaths{ get; set; }
 
         /// <summary>
-        /// 推理服务的容器配置。
+        /// <p>推理服务的容器配置。</p>
         /// </summary>
         [JsonProperty("Containers")]
         public InferenceContainerConfig[] Containers{ get; set; }
 
         /// <summary>
-        /// 推理服务的资源配置。
+        /// <p>推理服务的资源配置。</p>
         /// </summary>
         [JsonProperty("ResourceConfig")]
         public InferenceResourceConfig ResourceConfig{ get; set; }
 
         /// <summary>
-        /// 推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li>
+        /// <p>推理服务亲和性配置。</p>
+        /// </summary>
+        [JsonProperty("AffinityConfig")]
+        public InferenceAffinityConfig AffinityConfig{ get; set; }
+
+        /// <summary>
+        /// <p>推理服务状态，包含以下几种状态：<li>Deploying：部署中；</li><li>Running：运行中；</li><li>Stopping：停止中；</li><li>Stopped：已停止；</li><li>Exception：异常；</li><li>Banned：被封禁。</li></p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li>
+        /// <p>伸缩状态。取值有：<li>Normal：稳定运行，无进行中的伸缩操作；</li><li>ScalingOut：扩容中；</li><li>ScalingIn：缩容中。</li></p>
         /// </summary>
         [JsonProperty("ScalingStatus")]
         public string ScalingStatus{ get; set; }
 
         /// <summary>
-        /// 当前运行中的实例数量。
+        /// <p>当前运行中的实例数量。</p>
         /// </summary>
         [JsonProperty("CurrentInstanceCount")]
         public long? CurrentInstanceCount{ get; set; }
 
         /// <summary>
-        /// 推理访问地址，可通过链接访问底层模型进行推理。
+        /// <p>推理访问地址，可通过链接访问底层模型进行推理。</p>
         /// </summary>
         [JsonProperty("InferenceURL")]
         public string InferenceURL{ get; set; }
 
         /// <summary>
-        /// 创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+        /// <p>创建时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
+        /// <p>最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/266/11732#I">ISO 日期格式</a>。</p>
         /// </summary>
         [JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
@@ -115,6 +121,7 @@ namespace TencentCloud.Teo.V20220901.Models
             this.SetParamArraySimple(map, prefix + "RequestPaths.", this.RequestPaths);
             this.SetParamArrayObj(map, prefix + "Containers.", this.Containers);
             this.SetParamObj(map, prefix + "ResourceConfig.", this.ResourceConfig);
+            this.SetParamObj(map, prefix + "AffinityConfig.", this.AffinityConfig);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "ScalingStatus", this.ScalingStatus);
             this.SetParamSimple(map, prefix + "CurrentInstanceCount", this.CurrentInstanceCount);

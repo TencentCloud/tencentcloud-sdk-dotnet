@@ -28,7 +28,7 @@ namespace TencentCloud.Trtc.V20190722
 
        private const string endpoint = "trtc.tencentcloudapi.com";
        private const string version = "2019-07-22";
-       private const string sdkVersion = "SDK_NET_3.0.1545";
+       private const string sdkVersion = "SDK_NET_3.0.1546";
 
         /// <summary>
         /// Client constructor.
@@ -2540,6 +2540,27 @@ namespace TencentCloud.Trtc.V20190722
         public VoiceCloneResponse VoiceCloneSync(VoiceCloneRequest req)
         {
             return InternalRequestAsync<VoiceCloneResponse>(req, "VoiceClone")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 声音设计
+        /// </summary>
+        /// <param name="req"><see cref="VoiceDesignRequest"/></param>
+        /// <returns><see cref="VoiceDesignResponse"/></returns>
+        public Task<VoiceDesignResponse> VoiceDesign(VoiceDesignRequest req)
+        {
+            return InternalRequestAsync<VoiceDesignResponse>(req, "VoiceDesign");
+        }
+
+        /// <summary>
+        /// 声音设计
+        /// </summary>
+        /// <param name="req"><see cref="VoiceDesignRequest"/></param>
+        /// <returns><see cref="VoiceDesignResponse"/></returns>
+        public VoiceDesignResponse VoiceDesignSync(VoiceDesignRequest req)
+        {
+            return InternalRequestAsync<VoiceDesignResponse>(req, "VoiceDesign")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

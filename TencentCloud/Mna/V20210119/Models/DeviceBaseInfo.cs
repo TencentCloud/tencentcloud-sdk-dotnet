@@ -108,6 +108,18 @@ namespace TencentCloud.Mna.V20210119.Models
         [JsonProperty("AllowedRegions")]
         public string[] AllowedRegions{ get; set; }
 
+        /// <summary>
+        /// <p>设备生效的可接入自有网关集群 ID 列表（已按「分组优先」计算）</p>
+        /// </summary>
+        [JsonProperty("AllowedClusterIds")]
+        public string[] AllowedClusterIds{ get; set; }
+
+        /// <summary>
+        /// <p>生效配置来源：Device=设备自身配置；Group=所属分组配置；非客户自有网关设备为空串</p>
+        /// </summary>
+        [JsonProperty("AccessClustersSource")]
+        public string AccessClustersSource{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -128,6 +140,8 @@ namespace TencentCloud.Mna.V20210119.Models
             this.SetParamSimple(map, prefix + "Sn", this.Sn);
             this.SetParamSimple(map, prefix + "Vendor", this.Vendor);
             this.SetParamArraySimple(map, prefix + "AllowedRegions.", this.AllowedRegions);
+            this.SetParamArraySimple(map, prefix + "AllowedClusterIds.", this.AllowedClusterIds);
+            this.SetParamSimple(map, prefix + "AccessClustersSource", this.AccessClustersSource);
         }
     }
 }

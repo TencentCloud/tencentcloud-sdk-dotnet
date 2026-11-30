@@ -28,7 +28,7 @@ namespace TencentCloud.Tokenhub.V20260322
 
        private const string endpoint = "tokenhub.tencentcloudapi.com";
        private const string version = "2026-03-22";
-       private const string sdkVersion = "SDK_NET_3.0.1543";
+       private const string sdkVersion = "SDK_NET_3.0.1546";
 
         /// <summary>
         /// Client constructor.
@@ -471,7 +471,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// 查询模型列表。
         /// 
-        /// 支持按模型 ID、模型名称、模型能力等条件筛选，支持分页和排序。
+        /// 支持按模型 ID、模型名称等条件筛选，支持分页和排序。
         /// </summary>
         /// <param name="req"><see cref="DescribeModelListRequest"/></param>
         /// <returns><see cref="DescribeModelListResponse"/></returns>
@@ -483,7 +483,7 @@ namespace TencentCloud.Tokenhub.V20260322
         /// <summary>
         /// 查询模型列表。
         /// 
-        /// 支持按模型 ID、模型名称、模型能力等条件筛选，支持分页和排序。
+        /// 支持按模型 ID、模型名称等条件筛选，支持分页和排序。
         /// </summary>
         /// <param name="req"><see cref="DescribeModelListRequest"/></param>
         /// <returns><see cref="DescribeModelListResponse"/></returns>

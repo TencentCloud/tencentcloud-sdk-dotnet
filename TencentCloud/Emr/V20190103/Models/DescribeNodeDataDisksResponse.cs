@@ -25,29 +25,35 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 总数量
+        /// <p>总数量</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// 云盘列表
+        /// <p>云盘列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("CBSList")]
         public CBSInstance[] CBSList{ get; set; }
 
         /// <summary>
-        /// 云盘最大容量
+        /// <p>云盘最大容量</p>
         /// </summary>
         [JsonProperty("MaxSize")]
         public ulong? MaxSize{ get; set; }
 
         /// <summary>
-        /// 云硬盘最大额外性能值
+        /// <p>云硬盘最大额外性能值</p>
         /// </summary>
         [JsonProperty("MaxThroughputPerformance")]
         public long? MaxThroughputPerformance{ get; set; }
+
+        /// <summary>
+        /// <p>云硬盘可调整额外性能的范围</p>
+        /// </summary>
+        [JsonProperty("ExtraPerformanceRange")]
+        public long?[] ExtraPerformanceRange{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -65,6 +71,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamArrayObj(map, prefix + "CBSList.", this.CBSList);
             this.SetParamSimple(map, prefix + "MaxSize", this.MaxSize);
             this.SetParamSimple(map, prefix + "MaxThroughputPerformance", this.MaxThroughputPerformance);
+            this.SetParamArraySimple(map, prefix + "ExtraPerformanceRange.", this.ExtraPerformanceRange);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

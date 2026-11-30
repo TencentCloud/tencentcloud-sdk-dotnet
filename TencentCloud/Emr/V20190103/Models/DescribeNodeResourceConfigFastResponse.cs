@@ -25,7 +25,7 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// DescribeResourceConfig接口返回值
+        /// <p>DescribeResourceConfig接口返回值</p>
         /// </summary>
         [JsonProperty("Data")]
         public DescribeResourceConfig[] Data{ get; set; }

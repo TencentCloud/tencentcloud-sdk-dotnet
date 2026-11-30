@@ -42,7 +42,7 @@ namespace TencentCloud.Common
         /// <summary>
         ///   Current SDK version.
         /// </summary>
-        public const string SDK_VERSION = "SDK_NET_3.0.1545";
+        public const string SDK_VERSION = "SDK_NET_3.0.1546";
 
         /// <summary>
         ///   Constructor for AbstractClient.

@@ -406,6 +406,54 @@ namespace TencentCloud.Emr.V20190103.Models
         [JsonProperty("NodeGroupName")]
         public string NodeGroupName{ get; set; }
 
+        /// <summary>
+        /// <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+        /// </summary>
+        [JsonProperty("NodeType")]
+        public string NodeType{ get; set; }
+
+        /// <summary>
+        /// <p>镜像ID</p>
+        /// </summary>
+        [JsonProperty("ImageId")]
+        public string ImageId{ get; set; }
+
+        /// <summary>
+        /// <p>镜像名称</p>
+        /// </summary>
+        [JsonProperty("ImageName")]
+        public string ImageName{ get; set; }
+
+        /// <summary>
+        /// <p>驱动版本</p>
+        /// </summary>
+        [JsonProperty("GpuDriverVersion")]
+        public string GpuDriverVersion{ get; set; }
+
+        /// <summary>
+        /// <p>CUDA版本</p>
+        /// </summary>
+        [JsonProperty("CUDAVersion")]
+        public string CUDAVersion{ get; set; }
+
+        /// <summary>
+        /// <p>CUDNN版本</p>
+        /// </summary>
+        [JsonProperty("CUDNNVersion")]
+        public string CUDNNVersion{ get; set; }
+
+        /// <summary>
+        /// <p>实例规格</p>
+        /// </summary>
+        [JsonProperty("InstanceType")]
+        public string InstanceType{ get; set; }
+
+        /// <summary>
+        /// <p>是否已安装EMR Agent</p>
+        /// </summary>
+        [JsonProperty("AgentInstalled")]
+        public bool? AgentInstalled{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -475,6 +523,14 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamArrayObj(map, prefix + "DiskHealthIssues.", this.DiskHealthIssues);
             this.SetParamSimple(map, prefix + "NodeGroupId", this.NodeGroupId);
             this.SetParamSimple(map, prefix + "NodeGroupName", this.NodeGroupName);
+            this.SetParamSimple(map, prefix + "NodeType", this.NodeType);
+            this.SetParamSimple(map, prefix + "ImageId", this.ImageId);
+            this.SetParamSimple(map, prefix + "ImageName", this.ImageName);
+            this.SetParamSimple(map, prefix + "GpuDriverVersion", this.GpuDriverVersion);
+            this.SetParamSimple(map, prefix + "CUDAVersion", this.CUDAVersion);
+            this.SetParamSimple(map, prefix + "CUDNNVersion", this.CUDNNVersion);
+            this.SetParamSimple(map, prefix + "InstanceType", this.InstanceType);
+            this.SetParamSimple(map, prefix + "AgentInstalled", this.AgentInstalled);
         }
     }
 }

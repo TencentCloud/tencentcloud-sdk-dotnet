@@ -28,7 +28,7 @@ namespace TencentCloud.Databuddy.V20260715
 
        private const string endpoint = "databuddy.tencentcloudapi.com";
        private const string version = "2026-07-15";
-       private const string sdkVersion = "SDK_NET_3.0.1538";
+       private const string sdkVersion = "SDK_NET_3.0.1546";
 
         /// <summary>
         /// Client constructor.
@@ -113,6 +113,48 @@ namespace TencentCloud.Databuddy.V20260715
         public AddWorkspaceUsersResponse AddWorkspaceUsersSync(AddWorkspaceUsersRequest req)
         {
             return InternalRequestAsync<AddWorkspaceUsersResponse>(req, "AddWorkspaceUsers")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 对多个资产批量打标，按资产维度独立处理，支持资产级标签和字段级标签同时更新。
+        /// </summary>
+        /// <param name="req"><see cref="BatchAttachAssetTagRequest"/></param>
+        /// <returns><see cref="BatchAttachAssetTagResponse"/></returns>
+        public Task<BatchAttachAssetTagResponse> BatchAttachAssetTag(BatchAttachAssetTagRequest req)
+        {
+            return InternalRequestAsync<BatchAttachAssetTagResponse>(req, "BatchAttachAssetTag");
+        }
+
+        /// <summary>
+        /// 对多个资产批量打标，按资产维度独立处理，支持资产级标签和字段级标签同时更新。
+        /// </summary>
+        /// <param name="req"><see cref="BatchAttachAssetTagRequest"/></param>
+        /// <returns><see cref="BatchAttachAssetTagResponse"/></returns>
+        public BatchAttachAssetTagResponse BatchAttachAssetTagSync(BatchAttachAssetTagRequest req)
+        {
+            return InternalRequestAsync<BatchAttachAssetTagResponse>(req, "BatchAttachAssetTag")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建分析空间，可同时绑定 TABLE、SEMANTIC_MODEL、ENTITY、LOGICAL_VIEW 四类资源。后端会按资源类型校验 ResourceId 格式及上游资源有效性；创建成功后返回 AnalysisSpaceId。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAnalysisSpaceRequest"/></param>
+        /// <returns><see cref="CreateAnalysisSpaceResponse"/></returns>
+        public Task<CreateAnalysisSpaceResponse> CreateAnalysisSpace(CreateAnalysisSpaceRequest req)
+        {
+            return InternalRequestAsync<CreateAnalysisSpaceResponse>(req, "CreateAnalysisSpace");
+        }
+
+        /// <summary>
+        /// 创建分析空间，可同时绑定 TABLE、SEMANTIC_MODEL、ENTITY、LOGICAL_VIEW 四类资源。后端会按资源类型校验 ResourceId 格式及上游资源有效性；创建成功后返回 AnalysisSpaceId。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAnalysisSpaceRequest"/></param>
+        /// <returns><see cref="CreateAnalysisSpaceResponse"/></returns>
+        public CreateAnalysisSpaceResponse CreateAnalysisSpaceSync(CreateAnalysisSpaceRequest req)
+        {
+            return InternalRequestAsync<CreateAnalysisSpaceResponse>(req, "CreateAnalysisSpace")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -301,6 +343,48 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 创建SQL脚本
+        /// </summary>
+        /// <param name="req"><see cref="CreateQueryRequest"/></param>
+        /// <returns><see cref="CreateQueryResponse"/></returns>
+        public Task<CreateQueryResponse> CreateQuery(CreateQueryRequest req)
+        {
+            return InternalRequestAsync<CreateQueryResponse>(req, "CreateQuery");
+        }
+
+        /// <summary>
+        /// 创建SQL脚本
+        /// </summary>
+        /// <param name="req"><see cref="CreateQueryRequest"/></param>
+        /// <returns><see cref="CreateQueryResponse"/></returns>
+        public CreateQueryResponse CreateQuerySync(CreateQueryRequest req)
+        {
+            return InternalRequestAsync<CreateQueryResponse>(req, "CreateQuery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建定时任务。
+        /// </summary>
+        /// <param name="req"><see cref="CreateScheduledTaskRequest"/></param>
+        /// <returns><see cref="CreateScheduledTaskResponse"/></returns>
+        public Task<CreateScheduledTaskResponse> CreateScheduledTask(CreateScheduledTaskRequest req)
+        {
+            return InternalRequestAsync<CreateScheduledTaskResponse>(req, "CreateScheduledTask");
+        }
+
+        /// <summary>
+        /// 创建定时任务。
+        /// </summary>
+        /// <param name="req"><see cref="CreateScheduledTaskRequest"/></param>
+        /// <returns><see cref="CreateScheduledTaskResponse"/></returns>
+        public CreateScheduledTaskResponse CreateScheduledTaskSync(CreateScheduledTaskRequest req)
+        {
+            return InternalRequestAsync<CreateScheduledTaskResponse>(req, "CreateScheduledTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 创建schema
         /// </summary>
         /// <param name="req"><see cref="CreateSchemaRequest"/></param>
@@ -318,6 +402,27 @@ namespace TencentCloud.Databuddy.V20260715
         public CreateSchemaResponse CreateSchemaSync(CreateSchemaRequest req)
         {
             return InternalRequestAsync<CreateSchemaResponse>(req, "CreateSchema")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建标签，支持批量创建标签及其标签值。
+        /// </summary>
+        /// <param name="req"><see cref="CreateTagsRequest"/></param>
+        /// <returns><see cref="CreateTagsResponse"/></returns>
+        public Task<CreateTagsResponse> CreateTags(CreateTagsRequest req)
+        {
+            return InternalRequestAsync<CreateTagsResponse>(req, "CreateTags");
+        }
+
+        /// <summary>
+        /// 创建标签，支持批量创建标签及其标签值。
+        /// </summary>
+        /// <param name="req"><see cref="CreateTagsRequest"/></param>
+        /// <returns><see cref="CreateTagsResponse"/></returns>
+        public CreateTagsResponse CreateTagsSync(CreateTagsRequest req)
+        {
+            return InternalRequestAsync<CreateTagsResponse>(req, "CreateTags")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -406,6 +511,27 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 删除分析空间（软删除）。AnalysisSpaceId 可通过 CreateAnalysisSpace、ListAnalysisSpaces 或 GetAnalysisSpace 获取。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAnalysisSpaceRequest"/></param>
+        /// <returns><see cref="DeleteAnalysisSpaceResponse"/></returns>
+        public Task<DeleteAnalysisSpaceResponse> DeleteAnalysisSpace(DeleteAnalysisSpaceRequest req)
+        {
+            return InternalRequestAsync<DeleteAnalysisSpaceResponse>(req, "DeleteAnalysisSpace");
+        }
+
+        /// <summary>
+        /// 删除分析空间（软删除）。AnalysisSpaceId 可通过 CreateAnalysisSpace、ListAnalysisSpaces 或 GetAnalysisSpace 获取。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAnalysisSpaceRequest"/></param>
+        /// <returns><see cref="DeleteAnalysisSpaceResponse"/></returns>
+        public DeleteAnalysisSpaceResponse DeleteAnalysisSpaceSync(DeleteAnalysisSpaceRequest req)
+        {
+            return InternalRequestAsync<DeleteAnalysisSpaceResponse>(req, "DeleteAnalysisSpace")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除catalog
         /// </summary>
         /// <param name="req"><see cref="DeleteCatalogRequest"/></param>
@@ -423,6 +549,27 @@ namespace TencentCloud.Databuddy.V20260715
         public DeleteCatalogResponse DeleteCatalogSync(DeleteCatalogRequest req)
         {
             return InternalRequestAsync<DeleteCatalogResponse>(req, "DeleteCatalog")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除计算资源
+        /// </summary>
+        /// <param name="req"><see cref="DeleteComputeRequest"/></param>
+        /// <returns><see cref="DeleteComputeResponse"/></returns>
+        public Task<DeleteComputeResponse> DeleteCompute(DeleteComputeRequest req)
+        {
+            return InternalRequestAsync<DeleteComputeResponse>(req, "DeleteCompute");
+        }
+
+        /// <summary>
+        /// 删除计算资源
+        /// </summary>
+        /// <param name="req"><see cref="DeleteComputeRequest"/></param>
+        /// <returns><see cref="DeleteComputeResponse"/></returns>
+        public DeleteComputeResponse DeleteComputeSync(DeleteComputeRequest req)
+        {
+            return InternalRequestAsync<DeleteComputeResponse>(req, "DeleteCompute")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -572,6 +719,48 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 删除SQL脚本
+        /// </summary>
+        /// <param name="req"><see cref="DeleteQueryRequest"/></param>
+        /// <returns><see cref="DeleteQueryResponse"/></returns>
+        public Task<DeleteQueryResponse> DeleteQuery(DeleteQueryRequest req)
+        {
+            return InternalRequestAsync<DeleteQueryResponse>(req, "DeleteQuery");
+        }
+
+        /// <summary>
+        /// 删除SQL脚本
+        /// </summary>
+        /// <param name="req"><see cref="DeleteQueryRequest"/></param>
+        /// <returns><see cref="DeleteQueryResponse"/></returns>
+        public DeleteQueryResponse DeleteQuerySync(DeleteQueryRequest req)
+        {
+            return InternalRequestAsync<DeleteQueryResponse>(req, "DeleteQuery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除定时任务。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteScheduledTaskRequest"/></param>
+        /// <returns><see cref="DeleteScheduledTaskResponse"/></returns>
+        public Task<DeleteScheduledTaskResponse> DeleteScheduledTask(DeleteScheduledTaskRequest req)
+        {
+            return InternalRequestAsync<DeleteScheduledTaskResponse>(req, "DeleteScheduledTask");
+        }
+
+        /// <summary>
+        /// 删除定时任务。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteScheduledTaskRequest"/></param>
+        /// <returns><see cref="DeleteScheduledTaskResponse"/></returns>
+        public DeleteScheduledTaskResponse DeleteScheduledTaskSync(DeleteScheduledTaskRequest req)
+        {
+            return InternalRequestAsync<DeleteScheduledTaskResponse>(req, "DeleteScheduledTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除schema
         /// </summary>
         /// <param name="req"><see cref="DeleteSchemaRequest"/></param>
@@ -610,6 +799,27 @@ namespace TencentCloud.Databuddy.V20260715
         public DeleteTableResponse DeleteTableSync(DeleteTableRequest req)
         {
             return InternalRequestAsync<DeleteTableResponse>(req, "DeleteTable")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量删除标签。治理标签会转换为自定义标签而非物理删除。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteTagsRequest"/></param>
+        /// <returns><see cref="DeleteTagsResponse"/></returns>
+        public Task<DeleteTagsResponse> DeleteTags(DeleteTagsRequest req)
+        {
+            return InternalRequestAsync<DeleteTagsResponse>(req, "DeleteTags");
+        }
+
+        /// <summary>
+        /// 批量删除标签。治理标签会转换为自定义标签而非物理删除。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteTagsRequest"/></param>
+        /// <returns><see cref="DeleteTagsResponse"/></returns>
+        public DeleteTagsResponse DeleteTagsSync(DeleteTagsRequest req)
+        {
+            return InternalRequestAsync<DeleteTagsResponse>(req, "DeleteTags")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -715,6 +925,48 @@ namespace TencentCloud.Databuddy.V20260715
         public DeleteWorkspaceRoleResponse DeleteWorkspaceRoleSync(DeleteWorkspaceRoleRequest req)
         {
             return InternalRequestAsync<DeleteWorkspaceRoleResponse>(req, "DeleteWorkspaceRole")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取分析空间详情（仅基础信息，不含资源列表）。资源列表请调用 ListAnalysisSpaceResources。
+        /// </summary>
+        /// <param name="req"><see cref="GetAnalysisSpaceRequest"/></param>
+        /// <returns><see cref="GetAnalysisSpaceResponse"/></returns>
+        public Task<GetAnalysisSpaceResponse> GetAnalysisSpace(GetAnalysisSpaceRequest req)
+        {
+            return InternalRequestAsync<GetAnalysisSpaceResponse>(req, "GetAnalysisSpace");
+        }
+
+        /// <summary>
+        /// 获取分析空间详情（仅基础信息，不含资源列表）。资源列表请调用 ListAnalysisSpaceResources。
+        /// </summary>
+        /// <param name="req"><see cref="GetAnalysisSpaceRequest"/></param>
+        /// <returns><see cref="GetAnalysisSpaceResponse"/></returns>
+        public GetAnalysisSpaceResponse GetAnalysisSpaceSync(GetAnalysisSpaceRequest req)
+        {
+            return InternalRequestAsync<GetAnalysisSpaceResponse>(req, "GetAnalysisSpace")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量查询资产的标签信息。
+        /// </summary>
+        /// <param name="req"><see cref="GetAssetTagsRequest"/></param>
+        /// <returns><see cref="GetAssetTagsResponse"/></returns>
+        public Task<GetAssetTagsResponse> GetAssetTags(GetAssetTagsRequest req)
+        {
+            return InternalRequestAsync<GetAssetTagsResponse>(req, "GetAssetTags");
+        }
+
+        /// <summary>
+        /// 批量查询资产的标签信息。
+        /// </summary>
+        /// <param name="req"><see cref="GetAssetTagsRequest"/></param>
+        /// <returns><see cref="GetAssetTagsResponse"/></returns>
+        public GetAssetTagsResponse GetAssetTagsSync(GetAssetTagsRequest req)
+        {
+            return InternalRequestAsync<GetAssetTagsResponse>(req, "GetAssetTags")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -906,6 +1158,48 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 获取SQL脚本详情
+        /// </summary>
+        /// <param name="req"><see cref="GetQueryRequest"/></param>
+        /// <returns><see cref="GetQueryResponse"/></returns>
+        public Task<GetQueryResponse> GetQuery(GetQueryRequest req)
+        {
+            return InternalRequestAsync<GetQueryResponse>(req, "GetQuery");
+        }
+
+        /// <summary>
+        /// 获取SQL脚本详情
+        /// </summary>
+        /// <param name="req"><see cref="GetQueryRequest"/></param>
+        /// <returns><see cref="GetQueryResponse"/></returns>
+        public GetQueryResponse GetQuerySync(GetQueryRequest req)
+        {
+            return InternalRequestAsync<GetQueryResponse>(req, "GetQuery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取SQL脚本运行记录的结果
+        /// </summary>
+        /// <param name="req"><see cref="GetQueryRunRequest"/></param>
+        /// <returns><see cref="GetQueryRunResponse"/></returns>
+        public Task<GetQueryRunResponse> GetQueryRun(GetQueryRunRequest req)
+        {
+            return InternalRequestAsync<GetQueryRunResponse>(req, "GetQueryRun");
+        }
+
+        /// <summary>
+        /// 获取SQL脚本运行记录的结果
+        /// </summary>
+        /// <param name="req"><see cref="GetQueryRunRequest"/></param>
+        /// <returns><see cref="GetQueryRunResponse"/></returns>
+        public GetQueryRunResponse GetQueryRunSync(GetQueryRunRequest req)
+        {
+            return InternalRequestAsync<GetQueryRunResponse>(req, "GetQueryRun")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询schema详情
         /// </summary>
         /// <param name="req"><see cref="GetSchemaRequest"/></param>
@@ -986,6 +1280,27 @@ namespace TencentCloud.Databuddy.V20260715
         public GetTablesResponse GetTablesSync(GetTablesRequest req)
         {
             return InternalRequestAsync<GetTablesResponse>(req, "GetTables")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 根据标签ID和值ID批量查询标签名称和标签值，结果与请求QueryItems保持顺序对应。
+        /// </summary>
+        /// <param name="req"><see cref="GetTagsRequest"/></param>
+        /// <returns><see cref="GetTagsResponse"/></returns>
+        public Task<GetTagsResponse> GetTags(GetTagsRequest req)
+        {
+            return InternalRequestAsync<GetTagsResponse>(req, "GetTags");
+        }
+
+        /// <summary>
+        /// 根据标签ID和值ID批量查询标签名称和标签值，结果与请求QueryItems保持顺序对应。
+        /// </summary>
+        /// <param name="req"><see cref="GetTagsRequest"/></param>
+        /// <returns><see cref="GetTagsResponse"/></returns>
+        public GetTagsResponse GetTagsSync(GetTagsRequest req)
+        {
+            return InternalRequestAsync<GetTagsResponse>(req, "GetTags")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1116,6 +1431,27 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 批量授予实体操作权限
+        /// </summary>
+        /// <param name="req"><see cref="GrantEntityPermissionRequest"/></param>
+        /// <returns><see cref="GrantEntityPermissionResponse"/></returns>
+        public Task<GrantEntityPermissionResponse> GrantEntityPermission(GrantEntityPermissionRequest req)
+        {
+            return InternalRequestAsync<GrantEntityPermissionResponse>(req, "GrantEntityPermission");
+        }
+
+        /// <summary>
+        /// 批量授予实体操作权限
+        /// </summary>
+        /// <param name="req"><see cref="GrantEntityPermissionRequest"/></param>
+        /// <returns><see cref="GrantEntityPermissionResponse"/></returns>
+        public GrantEntityPermissionResponse GrantEntityPermissionSync(GrantEntityPermissionRequest req)
+        {
+            return InternalRequestAsync<GrantEntityPermissionResponse>(req, "GrantEntityPermission")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 终止工作流的运行
         /// </summary>
         /// <param name="req"><see cref="KillWorkflowRunRequest"/></param>
@@ -1133,6 +1469,27 @@ namespace TencentCloud.Databuddy.V20260715
         public KillWorkflowRunResponse KillWorkflowRunSync(KillWorkflowRunRequest req)
         {
             return InternalRequestAsync<KillWorkflowRunResponse>(req, "KillWorkflowRun")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询分析空间列表（页码分页）。企业级共享：同企业同工作空间下的成员均可见。按创建时间倒序固定排序。
+        /// </summary>
+        /// <param name="req"><see cref="ListAnalysisSpacesRequest"/></param>
+        /// <returns><see cref="ListAnalysisSpacesResponse"/></returns>
+        public Task<ListAnalysisSpacesResponse> ListAnalysisSpaces(ListAnalysisSpacesRequest req)
+        {
+            return InternalRequestAsync<ListAnalysisSpacesResponse>(req, "ListAnalysisSpaces");
+        }
+
+        /// <summary>
+        /// 查询分析空间列表（页码分页）。企业级共享：同企业同工作空间下的成员均可见。按创建时间倒序固定排序。
+        /// </summary>
+        /// <param name="req"><see cref="ListAnalysisSpacesRequest"/></param>
+        /// <returns><see cref="ListAnalysisSpacesResponse"/></returns>
+        public ListAnalysisSpacesResponse ListAnalysisSpacesSync(ListAnalysisSpacesRequest req)
+        {
+            return InternalRequestAsync<ListAnalysisSpacesResponse>(req, "ListAnalysisSpaces")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1263,6 +1620,69 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 查询实体权限类型
+        /// </summary>
+        /// <param name="req"><see cref="ListEntityPermissionScopesRequest"/></param>
+        /// <returns><see cref="ListEntityPermissionScopesResponse"/></returns>
+        public Task<ListEntityPermissionScopesResponse> ListEntityPermissionScopes(ListEntityPermissionScopesRequest req)
+        {
+            return InternalRequestAsync<ListEntityPermissionScopesResponse>(req, "ListEntityPermissionScopes");
+        }
+
+        /// <summary>
+        /// 查询实体权限类型
+        /// </summary>
+        /// <param name="req"><see cref="ListEntityPermissionScopesRequest"/></param>
+        /// <returns><see cref="ListEntityPermissionScopesResponse"/></returns>
+        public ListEntityPermissionScopesResponse ListEntityPermissionScopesSync(ListEntityPermissionScopesRequest req)
+        {
+            return InternalRequestAsync<ListEntityPermissionScopesResponse>(req, "ListEntityPermissionScopes")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询实体已授权列表
+        /// </summary>
+        /// <param name="req"><see cref="ListEntityPermissionsRequest"/></param>
+        /// <returns><see cref="ListEntityPermissionsResponse"/></returns>
+        public Task<ListEntityPermissionsResponse> ListEntityPermissions(ListEntityPermissionsRequest req)
+        {
+            return InternalRequestAsync<ListEntityPermissionsResponse>(req, "ListEntityPermissions");
+        }
+
+        /// <summary>
+        /// 查询实体已授权列表
+        /// </summary>
+        /// <param name="req"><see cref="ListEntityPermissionsRequest"/></param>
+        /// <returns><see cref="ListEntityPermissionsResponse"/></returns>
+        public ListEntityPermissionsResponse ListEntityPermissionsSync(ListEntityPermissionsRequest req)
+        {
+            return InternalRequestAsync<ListEntityPermissionsResponse>(req, "ListEntityPermissions")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询所有支持的实体类型及显示名称
+        /// </summary>
+        /// <param name="req"><see cref="ListEntityTypeMetasRequest"/></param>
+        /// <returns><see cref="ListEntityTypeMetasResponse"/></returns>
+        public Task<ListEntityTypeMetasResponse> ListEntityTypeMetas(ListEntityTypeMetasRequest req)
+        {
+            return InternalRequestAsync<ListEntityTypeMetasResponse>(req, "ListEntityTypeMetas");
+        }
+
+        /// <summary>
+        /// 查询所有支持的实体类型及显示名称
+        /// </summary>
+        /// <param name="req"><see cref="ListEntityTypeMetasRequest"/></param>
+        /// <returns><see cref="ListEntityTypeMetasResponse"/></returns>
+        public ListEntityTypeMetasResponse ListEntityTypeMetasSync(ListEntityTypeMetasRequest req)
+        {
+            return InternalRequestAsync<ListEntityTypeMetasResponse>(req, "ListEntityTypeMetas")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询特征表列表
         /// </summary>
         /// <param name="req"><see cref="ListFeatureTablesRequest"/></param>
@@ -1345,6 +1765,90 @@ namespace TencentCloud.Databuddy.V20260715
         public ListModelsResponse ListModelsSync(ListModelsRequest req)
         {
             return InternalRequestAsync<ListModelsResponse>(req, "ListModels")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取SQL脚本列表
+        /// </summary>
+        /// <param name="req"><see cref="ListQueriesRequest"/></param>
+        /// <returns><see cref="ListQueriesResponse"/></returns>
+        public Task<ListQueriesResponse> ListQueries(ListQueriesRequest req)
+        {
+            return InternalRequestAsync<ListQueriesResponse>(req, "ListQueries");
+        }
+
+        /// <summary>
+        /// 获取SQL脚本列表
+        /// </summary>
+        /// <param name="req"><see cref="ListQueriesRequest"/></param>
+        /// <returns><see cref="ListQueriesResponse"/></returns>
+        public ListQueriesResponse ListQueriesSync(ListQueriesRequest req)
+        {
+            return InternalRequestAsync<ListQueriesResponse>(req, "ListQueries")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取SQL脚本的所有运行记录
+        /// </summary>
+        /// <param name="req"><see cref="ListQueryRunsRequest"/></param>
+        /// <returns><see cref="ListQueryRunsResponse"/></returns>
+        public Task<ListQueryRunsResponse> ListQueryRuns(ListQueryRunsRequest req)
+        {
+            return InternalRequestAsync<ListQueryRunsResponse>(req, "ListQueryRuns");
+        }
+
+        /// <summary>
+        /// 获取SQL脚本的所有运行记录
+        /// </summary>
+        /// <param name="req"><see cref="ListQueryRunsRequest"/></param>
+        /// <returns><see cref="ListQueryRunsResponse"/></returns>
+        public ListQueryRunsResponse ListQueryRunsSync(ListQueryRunsRequest req)
+        {
+            return InternalRequestAsync<ListQueryRunsResponse>(req, "ListQueryRuns")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取已发布的SQL脚本列表
+        /// </summary>
+        /// <param name="req"><see cref="ListReleasedQueriesRequest"/></param>
+        /// <returns><see cref="ListReleasedQueriesResponse"/></returns>
+        public Task<ListReleasedQueriesResponse> ListReleasedQueries(ListReleasedQueriesRequest req)
+        {
+            return InternalRequestAsync<ListReleasedQueriesResponse>(req, "ListReleasedQueries");
+        }
+
+        /// <summary>
+        /// 获取已发布的SQL脚本列表
+        /// </summary>
+        /// <param name="req"><see cref="ListReleasedQueriesRequest"/></param>
+        /// <returns><see cref="ListReleasedQueriesResponse"/></returns>
+        public ListReleasedQueriesResponse ListReleasedQueriesSync(ListReleasedQueriesRequest req)
+        {
+            return InternalRequestAsync<ListReleasedQueriesResponse>(req, "ListReleasedQueries")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询执行记录列表
+        /// </summary>
+        /// <param name="req"><see cref="ListScheduledTaskLogsRequest"/></param>
+        /// <returns><see cref="ListScheduledTaskLogsResponse"/></returns>
+        public Task<ListScheduledTaskLogsResponse> ListScheduledTaskLogs(ListScheduledTaskLogsRequest req)
+        {
+            return InternalRequestAsync<ListScheduledTaskLogsResponse>(req, "ListScheduledTaskLogs");
+        }
+
+        /// <summary>
+        /// 查询执行记录列表
+        /// </summary>
+        /// <param name="req"><see cref="ListScheduledTaskLogsRequest"/></param>
+        /// <returns><see cref="ListScheduledTaskLogsResponse"/></returns>
+        public ListScheduledTaskLogsResponse ListScheduledTaskLogsSync(ListScheduledTaskLogsRequest req)
+        {
+            return InternalRequestAsync<ListScheduledTaskLogsResponse>(req, "ListScheduledTaskLogs")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1450,6 +1954,27 @@ namespace TencentCloud.Databuddy.V20260715
         public ListTablesResponse ListTablesSync(ListTablesRequest req)
         {
             return InternalRequestAsync<ListTablesResponse>(req, "ListTables")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询标签列表，支持按条件过滤，包含分页功能。
+        /// </summary>
+        /// <param name="req"><see cref="ListTagsRequest"/></param>
+        /// <returns><see cref="ListTagsResponse"/></returns>
+        public Task<ListTagsResponse> ListTags(ListTagsRequest req)
+        {
+            return InternalRequestAsync<ListTagsResponse>(req, "ListTags");
+        }
+
+        /// <summary>
+        /// 查询标签列表，支持按条件过滤，包含分页功能。
+        /// </summary>
+        /// <param name="req"><see cref="ListTagsRequest"/></param>
+        /// <returns><see cref="ListTagsResponse"/></returns>
+        public ListTagsResponse ListTagsSync(ListTagsRequest req)
+        {
+            return InternalRequestAsync<ListTagsResponse>(req, "ListTags")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1685,6 +2210,27 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 发布SQL脚本
+        /// </summary>
+        /// <param name="req"><see cref="PublishQueryRequest"/></param>
+        /// <returns><see cref="PublishQueryResponse"/></returns>
+        public Task<PublishQueryResponse> PublishQuery(PublishQueryRequest req)
+        {
+            return InternalRequestAsync<PublishQueryResponse>(req, "PublishQuery");
+        }
+
+        /// <summary>
+        /// 发布SQL脚本
+        /// </summary>
+        /// <param name="req"><see cref="PublishQueryRequest"/></param>
+        /// <returns><see cref="PublishQueryResponse"/></returns>
+        public PublishQueryResponse PublishQuerySync(PublishQueryRequest req)
+        {
+            return InternalRequestAsync<PublishQueryResponse>(req, "PublishQuery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// databuddy 产物获取接口
         /// </summary>
         /// <param name="req"><see cref="ReadProductJsonRequest"/></param>
@@ -1786,6 +2332,27 @@ namespace TencentCloud.Databuddy.V20260715
         public RerunWorkflowRunResponse RerunWorkflowRunSync(RerunWorkflowRunRequest req)
         {
             return InternalRequestAsync<RerunWorkflowRunResponse>(req, "RerunWorkflowRun")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量回收实体操作权限
+        /// </summary>
+        /// <param name="req"><see cref="RevokeEntityPermissionRequest"/></param>
+        /// <returns><see cref="RevokeEntityPermissionResponse"/></returns>
+        public Task<RevokeEntityPermissionResponse> RevokeEntityPermission(RevokeEntityPermissionRequest req)
+        {
+            return InternalRequestAsync<RevokeEntityPermissionResponse>(req, "RevokeEntityPermission");
+        }
+
+        /// <summary>
+        /// 批量回收实体操作权限
+        /// </summary>
+        /// <param name="req"><see cref="RevokeEntityPermissionRequest"/></param>
+        /// <returns><see cref="RevokeEntityPermissionResponse"/></returns>
+        public RevokeEntityPermissionResponse RevokeEntityPermissionSync(RevokeEntityPermissionRequest req)
+        {
+            return InternalRequestAsync<RevokeEntityPermissionResponse>(req, "RevokeEntityPermission")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1897,6 +2464,27 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 更新分析空间基础信息（名称、描述、示例问题）。Name 和 Description 未传时保持不变；ExampleQuestions 为必填全量覆盖字段。资源绑定更新请调用 UpdateAnalysisSpaceResources。
+        /// </summary>
+        /// <param name="req"><see cref="UpdateAnalysisSpaceRequest"/></param>
+        /// <returns><see cref="UpdateAnalysisSpaceResponse"/></returns>
+        public Task<UpdateAnalysisSpaceResponse> UpdateAnalysisSpace(UpdateAnalysisSpaceRequest req)
+        {
+            return InternalRequestAsync<UpdateAnalysisSpaceResponse>(req, "UpdateAnalysisSpace");
+        }
+
+        /// <summary>
+        /// 更新分析空间基础信息（名称、描述、示例问题）。Name 和 Description 未传时保持不变；ExampleQuestions 为必填全量覆盖字段。资源绑定更新请调用 UpdateAnalysisSpaceResources。
+        /// </summary>
+        /// <param name="req"><see cref="UpdateAnalysisSpaceRequest"/></param>
+        /// <returns><see cref="UpdateAnalysisSpaceResponse"/></returns>
+        public UpdateAnalysisSpaceResponse UpdateAnalysisSpaceSync(UpdateAnalysisSpaceRequest req)
+        {
+            return InternalRequestAsync<UpdateAnalysisSpaceResponse>(req, "UpdateAnalysisSpace")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改数据目录信息
         /// 使用场景：修改数据目录的注释，按需传入NewComment字段
         /// 前置条件：数据目录必须存在
@@ -1960,6 +2548,27 @@ namespace TencentCloud.Databuddy.V20260715
         public UpdateConsoleUsersResponse UpdateConsoleUsersSync(UpdateConsoleUsersRequest req)
         {
             return InternalRequestAsync<UpdateConsoleUsersResponse>(req, "UpdateConsoleUsers")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量更新实体操作权限
+        /// </summary>
+        /// <param name="req"><see cref="UpdateEntityPermissionRequest"/></param>
+        /// <returns><see cref="UpdateEntityPermissionResponse"/></returns>
+        public Task<UpdateEntityPermissionResponse> UpdateEntityPermission(UpdateEntityPermissionRequest req)
+        {
+            return InternalRequestAsync<UpdateEntityPermissionResponse>(req, "UpdateEntityPermission");
+        }
+
+        /// <summary>
+        /// 批量更新实体操作权限
+        /// </summary>
+        /// <param name="req"><see cref="UpdateEntityPermissionRequest"/></param>
+        /// <returns><see cref="UpdateEntityPermissionResponse"/></returns>
+        public UpdateEntityPermissionResponse UpdateEntityPermissionSync(UpdateEntityPermissionRequest req)
+        {
+            return InternalRequestAsync<UpdateEntityPermissionResponse>(req, "UpdateEntityPermission")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2146,6 +2755,48 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 更新SQL脚本
+        /// </summary>
+        /// <param name="req"><see cref="UpdateQueryRequest"/></param>
+        /// <returns><see cref="UpdateQueryResponse"/></returns>
+        public Task<UpdateQueryResponse> UpdateQuery(UpdateQueryRequest req)
+        {
+            return InternalRequestAsync<UpdateQueryResponse>(req, "UpdateQuery");
+        }
+
+        /// <summary>
+        /// 更新SQL脚本
+        /// </summary>
+        /// <param name="req"><see cref="UpdateQueryRequest"/></param>
+        /// <returns><see cref="UpdateQueryResponse"/></returns>
+        public UpdateQueryResponse UpdateQuerySync(UpdateQueryRequest req)
+        {
+            return InternalRequestAsync<UpdateQueryResponse>(req, "UpdateQuery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新定时任务（PATCH 语义，只传需要更新的字段）。SkillIds/ModelId 变化会在下次执行时重建沙箱 Runtime；MCPIds 变化仅刷新 prompt 软引导，不重建 Runtime。三态字段（SkillIds、MCPIds）：不传保持原值、传空串清空、传非空覆盖。
+        /// </summary>
+        /// <param name="req"><see cref="UpdateScheduledTaskRequest"/></param>
+        /// <returns><see cref="UpdateScheduledTaskResponse"/></returns>
+        public Task<UpdateScheduledTaskResponse> UpdateScheduledTask(UpdateScheduledTaskRequest req)
+        {
+            return InternalRequestAsync<UpdateScheduledTaskResponse>(req, "UpdateScheduledTask");
+        }
+
+        /// <summary>
+        /// 更新定时任务（PATCH 语义，只传需要更新的字段）。SkillIds/ModelId 变化会在下次执行时重建沙箱 Runtime；MCPIds 变化仅刷新 prompt 软引导，不重建 Runtime。三态字段（SkillIds、MCPIds）：不传保持原值、传空串清空、传非空覆盖。
+        /// </summary>
+        /// <param name="req"><see cref="UpdateScheduledTaskRequest"/></param>
+        /// <returns><see cref="UpdateScheduledTaskResponse"/></returns>
+        public UpdateScheduledTaskResponse UpdateScheduledTaskSync(UpdateScheduledTaskRequest req)
+        {
+            return InternalRequestAsync<UpdateScheduledTaskResponse>(req, "UpdateScheduledTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改schema信息
         /// 使用场景：修改schema的注释，按需传入NewComment字段
         /// 前置条件：schema必须存在
@@ -2217,6 +2868,27 @@ namespace TencentCloud.Databuddy.V20260715
         public UpdateTableColumnResponse UpdateTableColumnSync(UpdateTableColumnRequest req)
         {
             return InternalRequestAsync<UpdateTableColumnResponse>(req, "UpdateTableColumn")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改标签基本信息和标签值。
+        /// </summary>
+        /// <param name="req"><see cref="UpdateTagsRequest"/></param>
+        /// <returns><see cref="UpdateTagsResponse"/></returns>
+        public Task<UpdateTagsResponse> UpdateTags(UpdateTagsRequest req)
+        {
+            return InternalRequestAsync<UpdateTagsResponse>(req, "UpdateTags");
+        }
+
+        /// <summary>
+        /// 修改标签基本信息和标签值。
+        /// </summary>
+        /// <param name="req"><see cref="UpdateTagsRequest"/></param>
+        /// <returns><see cref="UpdateTagsResponse"/></returns>
+        public UpdateTagsResponse UpdateTagsSync(UpdateTagsRequest req)
+        {
+            return InternalRequestAsync<UpdateTagsResponse>(req, "UpdateTags")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

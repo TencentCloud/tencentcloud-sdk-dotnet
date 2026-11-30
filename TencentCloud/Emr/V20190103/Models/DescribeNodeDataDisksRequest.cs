@@ -25,44 +25,43 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// EMR集群实例ID
+        /// <p>EMR集群实例ID</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 节点CVM实例Id列表
+        /// <p>节点CVM实例Id列表</p>
         /// </summary>
         [JsonProperty("CvmInstanceIds")]
         public string[] CvmInstanceIds{ get; set; }
 
         /// <summary>
-        /// 查询云盘的过滤条件
+        /// <p>查询云盘的过滤条件</p>
         /// </summary>
         [JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
-        /// 模糊搜索
+        /// <p>模糊搜索</p>
         /// </summary>
         [JsonProperty("InnerSearch")]
         public string InnerSearch{ get; set; }
 
         /// <summary>
-        /// 每页返回数量，默认值为100，最大值为100。
+        /// <p>每页返回数量，默认值为100，最大值为100。</p>
         /// </summary>
         [JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// 数据偏移值
+        /// <p>数据偏移值</p>
         /// </summary>
         [JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 场景值：
-        /// ModifyDiskExtraPerformance ：调整数据盘额外性能
+        /// <p>场景值：<br>ModifyDiskExtraPerformance ：调整数据盘额外性能</p>
         /// </summary>
         [JsonProperty("Scene")]
         public string Scene{ get; set; }

@@ -28,7 +28,7 @@ namespace TencentCloud.Emr.V20190103
 
        private const string endpoint = "emr.tencentcloudapi.com";
        private const string version = "2019-01-03";
-       private const string sdkVersion = "SDK_NET_3.0.1541";
+       private const string sdkVersion = "SDK_NET_3.0.1546";
 
         /// <summary>
         /// Client constructor.
@@ -92,6 +92,27 @@ namespace TencentCloud.Emr.V20190103
         public AddNodeResourceConfigResponse AddNodeResourceConfigSync(AddNodeResourceConfigRequest req)
         {
             return InternalRequestAsync<AddNodeResourceConfigResponse>(req, "AddNodeResourceConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 生成集群脚本任务
+        /// </summary>
+        /// <param name="req"><see cref="AddShellScriptTaskRequest"/></param>
+        /// <returns><see cref="AddShellScriptTaskResponse"/></returns>
+        public Task<AddShellScriptTaskResponse> AddShellScriptTask(AddShellScriptTaskRequest req)
+        {
+            return InternalRequestAsync<AddShellScriptTaskResponse>(req, "AddShellScriptTask");
+        }
+
+        /// <summary>
+        /// 生成集群脚本任务
+        /// </summary>
+        /// <param name="req"><see cref="AddShellScriptTaskRequest"/></param>
+        /// <returns><see cref="AddShellScriptTaskResponse"/></returns>
+        public AddShellScriptTaskResponse AddShellScriptTaskSync(AddShellScriptTaskRequest req)
+        {
+            return InternalRequestAsync<AddShellScriptTaskResponse>(req, "AddShellScriptTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

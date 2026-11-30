@@ -37,7 +37,7 @@ namespace TencentCloud.Teo.V20220901.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>模型服务需要监听的端口。仅支持 1-65535 之间的整数。</p>
+        /// <p>模型服务监听端口。</p><p>取值范围：[1024, 9999]</p>
         /// </summary>
         [JsonProperty("ListenPort")]
         public long? ListenPort{ get; set; }

@@ -66,6 +66,12 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         [JsonProperty("AccountId")]
         public string AccountId{ get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [JsonProperty("MemoryEnabled")]
+        public bool? MemoryEnabled{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -79,6 +85,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "Manifest", this.Manifest);
             this.SetParamArrayObj(map, prefix + "ConnectorSet.", this.ConnectorSet);
             this.SetParamSimple(map, prefix + "AccountId", this.AccountId);
+            this.SetParamSimple(map, prefix + "MemoryEnabled", this.MemoryEnabled);
         }
     }
 }

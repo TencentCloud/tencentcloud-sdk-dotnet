@@ -143,6 +143,13 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         [JsonProperty("AccountId")]
         public string AccountId{ get; set; }
 
+        /// <summary>
+        /// 记忆开关。仅本企业自建的 Agent 下发，推送给本企业的 Agent 不下发；字段缺失 = 状态未知，不得当作关闭
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("MemoryEnabled")]
+        public bool? MemoryEnabled{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -166,6 +173,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "PublicApiUrl", this.PublicApiUrl);
             this.SetParamSimple(map, prefix + "CreatorUin", this.CreatorUin);
             this.SetParamSimple(map, prefix + "AccountId", this.AccountId);
+            this.SetParamSimple(map, prefix + "MemoryEnabled", this.MemoryEnabled);
         }
     }
 }

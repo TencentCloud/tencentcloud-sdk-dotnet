@@ -25,79 +25,79 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 脚本在COS上路径，已废弃
+        /// <p>脚本在COS上路径，已废弃</p>
         /// </summary>
         [JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
-        /// 执行脚本参数
+        /// <p>执行脚本参数</p>
         /// </summary>
         [JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
-        /// COS的Bucket名称，已废弃
+        /// <p>COS的Bucket名称，已废弃</p>
         /// </summary>
         [JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
-        /// COS的Region名称，已废弃
+        /// <p>COS的Region名称，已废弃</p>
         /// </summary>
         [JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// COS的Domain数据，已废弃
+        /// <p>COS的Domain数据，已废弃</p>
         /// </summary>
         [JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
-        /// 执行顺序
+        /// <p>执行顺序</p>
         /// </summary>
         [JsonProperty("RunOrder")]
         public long? RunOrder{ get; set; }
 
         /// <summary>
-        /// resourceAfter 或 clusterAfter
+        /// <p>resourceAfter 或 clusterAfter</p>
         /// </summary>
         [JsonProperty("WhenRun")]
         public string WhenRun{ get; set; }
 
         /// <summary>
-        /// 脚本文件名，已废弃
+        /// <p>脚本文件名，已废弃</p>
         /// </summary>
         [JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
         /// <summary>
-        /// 脚本的cos地址
+        /// <p>脚本的cos地址</p>
         /// </summary>
         [JsonProperty("CosFileURI")]
         public string CosFileURI{ get; set; }
 
         /// <summary>
-        /// cos的SecretId
+        /// <p>cos的SecretId</p>
         /// </summary>
         [JsonProperty("CosSecretId")]
         public string CosSecretId{ get; set; }
 
         /// <summary>
-        /// Cos的SecretKey
+        /// <p>Cos的SecretKey</p>
         /// </summary>
         [JsonProperty("CosSecretKey")]
         public string CosSecretKey{ get; set; }
 
         /// <summary>
-        /// cos的appid，已废弃
+        /// <p>cos的appid，已废弃</p>
         /// </summary>
         [JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
-        /// 备注
+        /// <p>备注</p>
         /// </summary>
         [JsonProperty("Remark")]
         public string Remark{ get; set; }

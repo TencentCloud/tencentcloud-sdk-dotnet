@@ -25,161 +25,161 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// 智能加速配置。
+        /// <p>智能加速配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("SmartRouting")]
         public SmartRoutingParameters SmartRouting{ get; set; }
 
         /// <summary>
-        /// 缓存过期时间配置。
+        /// <p>缓存过期时间配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Cache")]
         public CacheConfigParameters Cache{ get; set; }
 
         /// <summary>
-        /// 浏览器缓存配置。
+        /// <p>浏览器缓存配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("MaxAge")]
         public MaxAgeParameters MaxAge{ get; set; }
 
         /// <summary>
-        /// 节点缓存键配置。
+        /// <p>节点缓存键配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("CacheKey")]
         public CacheKeyConfigParameters CacheKey{ get; set; }
 
         /// <summary>
-        /// 缓存预刷新配置。
+        /// <p>缓存预刷新配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("CachePrefresh")]
         public CachePrefreshParameters CachePrefresh{ get; set; }
 
         /// <summary>
-        /// 离线缓存配置。
+        /// <p>离线缓存配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("OfflineCache")]
         public OfflineCacheParameters OfflineCache{ get; set; }
 
         /// <summary>
-        /// 智能压缩配置。
+        /// <p>智能压缩配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Compression")]
         public CompressionParameters Compression{ get; set; }
 
         /// <summary>
-        /// 访问协议强制 HTTPS 跳转配置。
+        /// <p>访问协议强制 HTTPS 跳转配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ForceRedirectHTTPS")]
         public ForceRedirectHTTPSParameters ForceRedirectHTTPS{ get; set; }
 
         /// <summary>
-        /// HSTS 相关配置。
+        /// <p>HSTS 相关配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("HSTS")]
         public HSTSParameters HSTS{ get; set; }
 
         /// <summary>
-        /// TLS 相关配置。
+        /// <p>TLS 相关配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("TLSConfig")]
         public TLSConfigParameters TLSConfig{ get; set; }
 
         /// <summary>
-        /// OCSP 装订配置。
+        /// <p>OCSP 装订配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("OCSPStapling")]
         public OCSPStaplingParameters OCSPStapling{ get; set; }
 
         /// <summary>
-        /// HTTP2 相关配置。
+        /// <p>HTTP2 相关配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("HTTP2")]
         public HTTP2Parameters HTTP2{ get; set; }
 
         /// <summary>
-        /// QUIC 访问配置。
+        /// <p>QUIC 访问配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("QUIC")]
         public QUICParameters QUIC{ get; set; }
 
         /// <summary>
-        /// HTTP2 回源配置。
+        /// <p>HTTP2 回源配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("UpstreamHTTP2")]
         public UpstreamHTTP2Parameters UpstreamHTTP2{ get; set; }
 
         /// <summary>
-        /// IPv6 访问配置。
+        /// <p>IPv6 访问配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("IPv6")]
         public IPv6Parameters IPv6{ get; set; }
 
         /// <summary>
-        /// WebSocket 配置。
+        /// <p>WebSocket 配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("WebSocket")]
         public WebSocketParameters WebSocket{ get; set; }
 
         /// <summary>
-        /// POST 请求传输配置。
+        /// <p>POST 请求传输配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("PostMaxSize")]
         public PostMaxSizeParameters PostMaxSize{ get; set; }
 
         /// <summary>
-        /// 客户端 IP 回源请求头配置。
+        /// <p>客户端 IP 回源请求头配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ClientIPHeader")]
         public ClientIPHeaderParameters ClientIPHeader{ get; set; }
 
         /// <summary>
-        /// 回源时是否携带客户端 IP 所属地域信息的配置。
+        /// <p>回源时是否携带客户端 IP 所属地域信息的配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ClientIPCountry")]
         public ClientIPCountryParameters ClientIPCountry{ get; set; }
 
         /// <summary>
-        /// gRPC 协议支持配置。
+        /// <p>gRPC 协议支持配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Grpc")]
         public GrpcParameters Grpc{ get; set; }
 
         /// <summary>
-        /// 网络错误日志记录配置。
+        /// <p>网络错误日志记录配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("NetworkErrorLogging")]
         public NetworkErrorLoggingParameters NetworkErrorLogging{ get; set; }
 
         /// <summary>
-        /// 中国大陆加速优化配置。
+        /// <p>中国大陆加速优化配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("AccelerateMainland")]
         public AccelerateMainlandParameters AccelerateMainland{ get; set; }
 
         /// <summary>
-        /// 标准 Debug 配置。
+        /// <p>标准 Debug 配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("StandardDebug")]

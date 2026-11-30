@@ -25,7 +25,7 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 缩容流程ID。
+        /// <p>缩容流程ID。</p>
         /// </summary>
         [JsonProperty("FlowId")]
         public long? FlowId{ get; set; }

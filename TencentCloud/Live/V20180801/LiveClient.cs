@@ -28,7 +28,7 @@ namespace TencentCloud.Live.V20180801
 
        private const string endpoint = "live.tencentcloudapi.com";
        private const string version = "2018-08-01";
-       private const string sdkVersion = "SDK_NET_3.0.1545";
+       private const string sdkVersion = "SDK_NET_3.0.1546";
 
         /// <summary>
         /// Client constructor.
@@ -585,6 +585,27 @@ namespace TencentCloud.Live.V20180801
         public CreateCommonMixStreamResponse CreateCommonMixStreamSync(CreateCommonMixStreamRequest req)
         {
             return InternalRequestAsync<CreateCommonMixStreamResponse>(req, "CreateCommonMixStream")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建单个字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="CreateCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="CreateCustomDictTemplateResponse"/></returns>
+        public Task<CreateCustomDictTemplateResponse> CreateCustomDictTemplate(CreateCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateCustomDictTemplateResponse>(req, "CreateCustomDictTemplate");
+        }
+
+        /// <summary>
+        /// 创建单个字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="CreateCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="CreateCustomDictTemplateResponse"/></returns>
+        public CreateCustomDictTemplateResponse CreateCustomDictTemplateSync(CreateCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateCustomDictTemplateResponse>(req, "CreateCustomDictTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1241,6 +1262,27 @@ namespace TencentCloud.Live.V20180801
         public CreateScreenshotTaskResponse CreateScreenshotTaskSync(CreateScreenshotTaskRequest req)
         {
             return InternalRequestAsync<CreateScreenshotTaskResponse>(req, "CreateScreenshotTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建单个字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="CreateSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="CreateSubtitleTemplateResponse"/></returns>
+        public Task<CreateSubtitleTemplateResponse> CreateSubtitleTemplate(CreateSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateSubtitleTemplateResponse>(req, "CreateSubtitleTemplate");
+        }
+
+        /// <summary>
+        /// 创建单个字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="CreateSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="CreateSubtitleTemplateResponse"/></returns>
+        public CreateSubtitleTemplateResponse CreateSubtitleTemplateSync(CreateSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateSubtitleTemplateResponse>(req, "CreateSubtitleTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2630,6 +2672,48 @@ namespace TencentCloud.Live.V20180801
         public DescribeConcurrentRecordStreamNumResponse DescribeConcurrentRecordStreamNumSync(DescribeConcurrentRecordStreamNumRequest req)
         {
             return InternalRequestAsync<DescribeConcurrentRecordStreamNumResponse>(req, "DescribeConcurrentRecordStreamNum")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取单个字幕热词模板。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="DescribeCustomDictTemplateResponse"/></returns>
+        public Task<DescribeCustomDictTemplateResponse> DescribeCustomDictTemplate(DescribeCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomDictTemplateResponse>(req, "DescribeCustomDictTemplate");
+        }
+
+        /// <summary>
+        /// 获取单个字幕热词模板。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="DescribeCustomDictTemplateResponse"/></returns>
+        public DescribeCustomDictTemplateResponse DescribeCustomDictTemplateSync(DescribeCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomDictTemplateResponse>(req, "DescribeCustomDictTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 返回当前用户的字幕热词模板列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomDictTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeCustomDictTemplatesResponse"/></returns>
+        public Task<DescribeCustomDictTemplatesResponse> DescribeCustomDictTemplates(DescribeCustomDictTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomDictTemplatesResponse>(req, "DescribeCustomDictTemplates");
+        }
+
+        /// <summary>
+        /// 返回当前用户的字幕热词模板列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomDictTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeCustomDictTemplatesResponse"/></returns>
+        public DescribeCustomDictTemplatesResponse DescribeCustomDictTemplatesSync(DescribeCustomDictTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomDictTemplatesResponse>(req, "DescribeCustomDictTemplates")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -4528,6 +4612,48 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
+        /// 获取单个字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="DescribeSubtitleTemplateResponse"/></returns>
+        public Task<DescribeSubtitleTemplateResponse> DescribeSubtitleTemplate(DescribeSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<DescribeSubtitleTemplateResponse>(req, "DescribeSubtitleTemplate");
+        }
+
+        /// <summary>
+        /// 获取单个字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="DescribeSubtitleTemplateResponse"/></returns>
+        public DescribeSubtitleTemplateResponse DescribeSubtitleTemplateSync(DescribeSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<DescribeSubtitleTemplateResponse>(req, "DescribeSubtitleTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 返回当前用户的字幕模板列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSubtitleTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeSubtitleTemplatesResponse"/></returns>
+        public Task<DescribeSubtitleTemplatesResponse> DescribeSubtitleTemplates(DescribeSubtitleTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeSubtitleTemplatesResponse>(req, "DescribeSubtitleTemplates");
+        }
+
+        /// <summary>
+        /// 返回当前用户的字幕模板列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSubtitleTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeSubtitleTemplatesResponse"/></returns>
+        public DescribeSubtitleTemplatesResponse DescribeSubtitleTemplatesSync(DescribeSubtitleTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeSubtitleTemplatesResponse>(req, "DescribeSubtitleTemplates")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 前提调用 DescribeTimeShiftStreamList 获得请求必要参数。查询指定范围内的时移流录制详情，最大支持24小时范围查询。
         /// </summary>
         /// <param name="req"><see cref="DescribeTimeShiftRecordDetailRequest"/></param>
@@ -4997,6 +5123,27 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
+        /// 新增自定义词库模板。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="ModifyCustomDictTemplateResponse"/></returns>
+        public Task<ModifyCustomDictTemplateResponse> ModifyCustomDictTemplate(ModifyCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifyCustomDictTemplateResponse>(req, "ModifyCustomDictTemplate");
+        }
+
+        /// <summary>
+        /// 新增自定义词库模板。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="ModifyCustomDictTemplateResponse"/></returns>
+        public ModifyCustomDictTemplateResponse ModifyCustomDictTemplateSync(ModifyCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifyCustomDictTemplateResponse>(req, "ModifyCustomDictTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 调用该接口，用于修改数字人(包括AIGC数字人)直播间。
         /// </summary>
         /// <param name="req"><see cref="ModifyLiveAvatarRoomRequest"/></param>
@@ -5398,6 +5545,27 @@ namespace TencentCloud.Live.V20180801
         public ModifyPullStreamStatusResponse ModifyPullStreamStatusSync(ModifyPullStreamStatusRequest req)
         {
             return InternalRequestAsync<ModifyPullStreamStatusResponse>(req, "ModifyPullStreamStatus")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="ModifySubtitleTemplateRequest"/></param>
+        /// <returns><see cref="ModifySubtitleTemplateResponse"/></returns>
+        public Task<ModifySubtitleTemplateResponse> ModifySubtitleTemplate(ModifySubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifySubtitleTemplateResponse>(req, "ModifySubtitleTemplate");
+        }
+
+        /// <summary>
+        /// 修改字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="ModifySubtitleTemplateRequest"/></param>
+        /// <returns><see cref="ModifySubtitleTemplateResponse"/></returns>
+        public ModifySubtitleTemplateResponse ModifySubtitleTemplateSync(ModifySubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifySubtitleTemplateResponse>(req, "ModifySubtitleTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

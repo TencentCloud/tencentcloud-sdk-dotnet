@@ -25,40 +25,40 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 实例ID
+        /// <p>实例ID</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 销毁资源列表
+        /// <p>销毁资源列表</p>
         /// </summary>
         [JsonProperty("CvmInstanceIds")]
         public string[] CvmInstanceIds{ get; set; }
 
         /// <summary>
-        /// 销毁节点类型取值范围：
-        ///   <li>MASTER</li>
-        ///   <li>TASK</li>
-        ///   <li>CORE</li>
-        ///   <li>ROUTER</li>
+        /// <p>销毁节点类型取值范围：<br>  <li>MASTER</li><br>  <li>TASK</li><br>  <li>CORE</li><br>  <li>ROUTER</li></p>
         /// </summary>
         [JsonProperty("NodeFlag")]
         public string NodeFlag{ get; set; }
 
         /// <summary>
-        /// 优雅缩容开关
-        ///   <li>true:开启</li>
-        ///   <li>false:不开启</li>
+        /// <p>优雅缩容开关<br>  <li>true:开启</li><br>  <li>false:不开启</li></p>
         /// </summary>
         [JsonProperty("GraceDownFlag")]
         public bool? GraceDownFlag{ get; set; }
 
         /// <summary>
-        /// 优雅缩容等待时间,时间范围60到1800  单位秒
+        /// <p>优雅缩容等待时间,时间范围60到1800  单位秒</p>
         /// </summary>
         [JsonProperty("GraceDownTime")]
         public long? GraceDownTime{ get; set; }
+
+        /// <summary>
+        /// <p>节点缩容前脚本</p>
+        /// </summary>
+        [JsonProperty("PreScaleInScriptConfig")]
+        public PreScaleInScriptConfig PreScaleInScriptConfig{ get; set; }
 
 
         /// <summary>
@@ -71,6 +71,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "NodeFlag", this.NodeFlag);
             this.SetParamSimple(map, prefix + "GraceDownFlag", this.GraceDownFlag);
             this.SetParamSimple(map, prefix + "GraceDownTime", this.GraceDownTime);
+            this.SetParamObj(map, prefix + "PreScaleInScriptConfig.", this.PreScaleInScriptConfig);
         }
     }
 }

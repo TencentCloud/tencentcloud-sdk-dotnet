@@ -216,6 +216,12 @@ namespace TencentCloud.Emr.V20190103.Models
         [JsonProperty("PartitionNumber")]
         public long? PartitionNumber{ get; set; }
 
+        /// <summary>
+        /// <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+        /// </summary>
+        [JsonProperty("NodeType")]
+        public string NodeType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -254,6 +260,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamObj(map, prefix + "NodeMarks.", this.NodeMarks);
             this.SetParamSimple(map, prefix + "WarehouseName", this.WarehouseName);
             this.SetParamSimple(map, prefix + "PartitionNumber", this.PartitionNumber);
+            this.SetParamSimple(map, prefix + "NodeType", this.NodeType);
         }
     }
 }

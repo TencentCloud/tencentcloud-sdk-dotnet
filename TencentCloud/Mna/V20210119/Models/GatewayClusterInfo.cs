@@ -60,6 +60,18 @@ namespace TencentCloud.Mna.V20210119.Models
         [JsonProperty("GatewayList")]
         public GatewayInfo[] GatewayList{ get; set; }
 
+        /// <summary>
+        /// <p>集群是否被禁用0：正常，1:禁用</p>
+        /// </summary>
+        [JsonProperty("ManualIsolated")]
+        public ulong? ManualIsolated{ get; set; }
+
+        /// <summary>
+        /// <p>集群是否可用</p><p>枚举值：</p><ul><li>0： 可用</li><li>1： 不可用</li></ul>
+        /// </summary>
+        [JsonProperty("Available")]
+        public ulong? Available{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -72,6 +84,8 @@ namespace TencentCloud.Mna.V20210119.Models
             this.SetParamSimple(map, prefix + "PublicIp", this.PublicIp);
             this.SetParamSimple(map, prefix + "InstanceCount", this.InstanceCount);
             this.SetParamArrayObj(map, prefix + "GatewayList.", this.GatewayList);
+            this.SetParamSimple(map, prefix + "ManualIsolated", this.ManualIsolated);
+            this.SetParamSimple(map, prefix + "Available", this.Available);
         }
     }
 }

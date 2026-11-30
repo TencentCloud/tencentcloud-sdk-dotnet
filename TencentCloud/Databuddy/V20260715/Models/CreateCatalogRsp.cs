@@ -31,6 +31,12 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [JsonProperty("CatalogId")]
         public string CatalogId{ get; set; }
 
+        /// <summary>
+        /// 采集任务是否正常配置：仅确认任务已持久化时为 true；未开启、创建失败或无法确认时为 false。不包含首次执行结果，目录创建结果不受该字段影响。
+        /// </summary>
+        [JsonProperty("MetaCollectTaskConfigured")]
+        public bool? MetaCollectTaskConfigured{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -38,6 +44,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "CatalogId", this.CatalogId);
+            this.SetParamSimple(map, prefix + "MetaCollectTaskConfigured", this.MetaCollectTaskConfigured);
         }
     }
 }

@@ -49,6 +49,12 @@ namespace TencentCloud.Teo.V20220901.Models
         [JsonProperty("EnvironmentVariables")]
         public InferenceEnvironmentVariable[] EnvironmentVariables{ get; set; }
 
+        /// <summary>
+        /// <p>容器健康检查配置。</p>
+        /// </summary>
+        [JsonProperty("HealthCheckConfig")]
+        public InferenceHealthCheckConfig HealthCheckConfig{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -59,6 +65,7 @@ namespace TencentCloud.Teo.V20220901.Models
             this.SetParamObj(map, prefix + "TcrRepositoryConfig.", this.TcrRepositoryConfig);
             this.SetParamSimple(map, prefix + "StartupCommand", this.StartupCommand);
             this.SetParamArrayObj(map, prefix + "EnvironmentVariables.", this.EnvironmentVariables);
+            this.SetParamObj(map, prefix + "HealthCheckConfig.", this.HealthCheckConfig);
         }
     }
 }

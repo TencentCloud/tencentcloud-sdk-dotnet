@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{9606A5AB-94D6-3512-9394-9CFA341DBB7D}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1545</VersionPrefix>
+    <VersionPrefix>3.0.1546</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -151,6 +151,8 @@
     <Compile Include="V20180801\Models\CreateCasterResponse.cs" />
     <Compile Include="V20180801\Models\CreateCommonMixStreamRequest.cs" />
     <Compile Include="V20180801\Models\CreateCommonMixStreamResponse.cs" />
+    <Compile Include="V20180801\Models\CreateCustomDictTemplateRequest.cs" />
+    <Compile Include="V20180801\Models\CreateCustomDictTemplateResponse.cs" />
     <Compile Include="V20180801\Models\CreateLiveAvatarCloneFigureRequest.cs" />
     <Compile Include="V20180801\Models\CreateLiveAvatarCloneFigureResponse.cs" />
     <Compile Include="V20180801\Models\CreateLiveAvatarRoomRequest.cs" />
@@ -203,6 +205,8 @@
     <Compile Include="V20180801\Models\CreateSceneVideoTaskResponse.cs" />
     <Compile Include="V20180801\Models\CreateScreenshotTaskRequest.cs" />
     <Compile Include="V20180801\Models\CreateScreenshotTaskResponse.cs" />
+    <Compile Include="V20180801\Models\CreateSubtitleTemplateRequest.cs" />
+    <Compile Include="V20180801\Models\CreateSubtitleTemplateResponse.cs" />
     <Compile Include="V20180801\Models\CreateVideoRedrawTaskRequest.cs" />
     <Compile Include="V20180801\Models\CreateVideoRedrawTaskResponse.cs" />
     <Compile Include="V20180801\Models\DayStreamPlayInfo.cs" />
@@ -335,6 +339,10 @@
     <Compile Include="V20180801\Models\DescribeCasterUserStatusResponse.cs" />
     <Compile Include="V20180801\Models\DescribeConcurrentRecordStreamNumRequest.cs" />
     <Compile Include="V20180801\Models\DescribeConcurrentRecordStreamNumResponse.cs" />
+    <Compile Include="V20180801\Models\DescribeCustomDictTemplateRequest.cs" />
+    <Compile Include="V20180801\Models\DescribeCustomDictTemplateResponse.cs" />
+    <Compile Include="V20180801\Models\DescribeCustomDictTemplatesRequest.cs" />
+    <Compile Include="V20180801\Models\DescribeCustomDictTemplatesResponse.cs" />
     <Compile Include="V20180801\Models\DescribeDeliverBandwidthListRequest.cs" />
     <Compile Include="V20180801\Models\DescribeDeliverBandwidthListResponse.cs" />
     <Compile Include="V20180801\Models\DescribeDeliverLogDownListRequest.cs" />
@@ -507,6 +515,10 @@
     <Compile Include="V20180801\Models\DescribeStreamPlayInfoListResponse.cs" />
     <Compile Include="V20180801\Models\DescribeStreamPushInfoListRequest.cs" />
     <Compile Include="V20180801\Models\DescribeStreamPushInfoListResponse.cs" />
+    <Compile Include="V20180801\Models\DescribeSubtitleTemplateRequest.cs" />
+    <Compile Include="V20180801\Models\DescribeSubtitleTemplateResponse.cs" />
+    <Compile Include="V20180801\Models\DescribeSubtitleTemplatesRequest.cs" />
+    <Compile Include="V20180801\Models\DescribeSubtitleTemplatesResponse.cs" />
     <Compile Include="V20180801\Models\DescribeTimeShiftRecordDetailRequest.cs" />
     <Compile Include="V20180801\Models\DescribeTimeShiftRecordDetailResponse.cs" />
     <Compile Include="V20180801\Models\DescribeTimeShiftStreamListRequest.cs" />
@@ -539,6 +551,7 @@
     <Compile Include="V20180801\Models\GenerateLiveAvatarScriptBroadcastResponse.cs" />
     <Compile Include="V20180801\Models\GroupProIspDataInfo.cs" />
     <Compile Include="V20180801\Models\HlsSpecialParam.cs" />
+    <Compile Include="V20180801\Models\HotWordsTemplate.cs" />
     <Compile Include="V20180801\Models\HttpCodeInfo.cs" />
     <Compile Include="V20180801\Models\HttpCodeValue.cs" />
     <Compile Include="V20180801\Models\HttpStatusData.cs" />
@@ -574,6 +587,8 @@
     <Compile Include="V20180801\Models\ModifyCasterOutputInfoResponse.cs" />
     <Compile Include="V20180801\Models\ModifyCasterRequest.cs" />
     <Compile Include="V20180801\Models\ModifyCasterResponse.cs" />
+    <Compile Include="V20180801\Models\ModifyCustomDictTemplateRequest.cs" />
+    <Compile Include="V20180801\Models\ModifyCustomDictTemplateResponse.cs" />
     <Compile Include="V20180801\Models\ModifyLiveAvatarRoomRequest.cs" />
     <Compile Include="V20180801\Models\ModifyLiveAvatarRoomResponse.cs" />
     <Compile Include="V20180801\Models\ModifyLiveAvatarScriptRequest.cs" />
@@ -612,6 +627,8 @@
     <Compile Include="V20180801\Models\ModifyPullStreamConfigResponse.cs" />
     <Compile Include="V20180801\Models\ModifyPullStreamStatusRequest.cs" />
     <Compile Include="V20180801\Models\ModifyPullStreamStatusResponse.cs" />
+    <Compile Include="V20180801\Models\ModifySubtitleTemplateRequest.cs" />
+    <Compile Include="V20180801\Models\ModifySubtitleTemplateResponse.cs" />
     <Compile Include="V20180801\Models\MonitorStreamPlayInfo.cs" />
     <Compile Include="V20180801\Models\OriginStreamCustomizationRule.cs" />
     <Compile Include="V20180801\Models\OutputStatisticsDataInfo.cs" />
@@ -690,6 +707,7 @@
     <Compile Include="V20180801\Models\StreamEventInfo.cs" />
     <Compile Include="V20180801\Models\StreamNameInfo.cs" />
     <Compile Include="V20180801\Models\StreamOnlineInfo.cs" />
+    <Compile Include="V20180801\Models\SubtitleTemplate.cs" />
     <Compile Include="V20180801\Models\SwitchAvatarEditingSceneRequest.cs" />
     <Compile Include="V20180801\Models\SwitchAvatarEditingSceneResponse.cs" />
     <Compile Include="V20180801\Models\SwitchBackupStreamRequest.cs" />
@@ -699,6 +717,7 @@
     <Compile Include="V20180801\Models\TaskDurationInfo.cs" />
     <Compile Include="V20180801\Models\TaskStatusInfo.cs" />
     <Compile Include="V20180801\Models\TemplateInfo.cs" />
+    <Compile Include="V20180801\Models\TermPhrase.cs" />
     <Compile Include="V20180801\Models\TimeShiftBillData.cs" />
     <Compile Include="V20180801\Models\TimeShiftRecord.cs" />
     <Compile Include="V20180801\Models\TimeShiftStreamInfo.cs" />

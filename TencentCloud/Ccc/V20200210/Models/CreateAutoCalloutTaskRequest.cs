@@ -156,6 +156,12 @@ namespace TencentCloud.Ccc.V20200210.Models
         [JsonProperty("ConcurrencyLimit")]
         public long? ConcurrencyLimit{ get; set; }
 
+        /// <summary>
+        /// <p>国际节假日设置，暂支持以下18个国家和地区：巴西、美国、日本、埃及、菲律宾、马来西亚、西班牙、墨西哥、中国澳门、沙特阿拉伯、印尼、泰国、越南、新加坡、尼日利亚、中国香港、韩国、葡萄牙，使用此字段时AvailableWorkTimeConfig字段中DayType只能设置为EveryDay或Custom。</p>
+        /// </summary>
+        [JsonProperty("HolidaySetting")]
+        public HolidaySetting HolidaySetting{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -184,6 +190,7 @@ namespace TencentCloud.Ccc.V20200210.Models
             this.SetParamArrayObj(map, prefix + "AvailableWorkTimeConfig.", this.AvailableWorkTimeConfig);
             this.SetParamArrayObj(map, prefix + "TriggerStrategy.", this.TriggerStrategy);
             this.SetParamSimple(map, prefix + "ConcurrencyLimit", this.ConcurrencyLimit);
+            this.SetParamObj(map, prefix + "HolidaySetting.", this.HolidaySetting);
         }
     }
 }

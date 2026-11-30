@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{D86DC2B3-8DC2-3479-84C4-A4A6F240C352}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1545</VersionPrefix>
+    <VersionPrefix>3.0.1546</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -653,7 +653,12 @@
     <Compile Include="V20220901\Models\InferenceHardwareConfig.cs" />
     <Compile Include="V20220901\Models\InferenceHardwareConfigForModify.cs" />
     <Compile Include="V20220901\Models\InferenceHardwareSpecification.cs" />
+    <Compile Include="V20220901\Models\InferenceHealthCheckConfig.cs" />
     <Compile Include="V20220901\Models\InferenceManualInstanceConfig.cs" />
+    <Compile Include="V20220901\Models\InferenceProbe.cs" />
+    <Compile Include="V20220901\Models\InferenceProbeGRPCConfig.cs" />
+    <Compile Include="V20220901\Models\InferenceProbeHTTPGetConfig.cs" />
+    <Compile Include="V20220901\Models\InferenceProbeTCPSocketConfig.cs" />
     <Compile Include="V20220901\Models\InferenceResourceConfig.cs" />
     <Compile Include="V20220901\Models\InferenceResourceConfigForModify.cs" />
     <Compile Include="V20220901\Models\InferenceScalingPolicy.cs" />

@@ -43,7 +43,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         public string ReqKey{ get; set; }
 
         /// <summary>
-        /// <p>postgresql可选参数配置，不传默认发货1c2g独享pg</p>
+        /// <p>postgresql可选参数配置，不传默认发货1c2g标准pg</p>
         /// </summary>
         [JsonProperty("PGConfig")]
         public PGConfig PGConfig{ get; set; }
