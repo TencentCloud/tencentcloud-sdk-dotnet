@@ -25,91 +25,67 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 字幕压制模块背景配置开关，0关闭，1开启，默认0
+        /// <p>字幕压制模块背景配置开关，0关闭，1开启，默认0</p>
         /// </summary>
         [JsonProperty("SubtitleBoardConfigSwitch")]
         public long? SubtitleBoardConfigSwitch{ get; set; }
 
         /// <summary>
-        /// 字幕背景底板的x轴坐标位置；支持像素和百分比格式：
-        /// 
-        /// - 像素：Npx，N范围：[-4096,4096]。
-        /// - 百分百：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。
-        /// 
-        /// 默认值：0px。
-        /// 注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：
-        /// ![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
+        /// <p>字幕背景底板的x轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[-4096,4096]。- 百分比：N%，N范围：[-100,100]；例如10%表示字幕背景底板x坐标=10%*源视频宽度。默认值：0px。注意：坐标轴原点位于源视频的中轴线底部，字幕底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
         /// </summary>
         [JsonProperty("BoardX")]
         public long? BoardX{ get; set; }
 
         /// <summary>
-        /// BoardX单位, 0 像素，1百分比，默认为0，像素
+        /// <p>BoardX单位, 0 像素，1百分比，默认为0，像素</p>
         /// </summary>
         [JsonProperty("BoardXUnit")]
         public long? BoardXUnit{ get; set; }
 
         /// <summary>
-        /// 字幕背景底板的y轴坐标位置；支持像素和百分比格式：
-        /// 
-        /// - 像素：Npx，N范围：[0,4096]。
-        /// - 百分百：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。
-        /// 
-        /// 不传表示不开启字幕背景底板。
-        /// 注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：
-        /// ![image](https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png)
+        /// <p>字幕背景底板的y轴坐标位置；支持像素和百分比格式：- 像素：Npx，N范围：[0,4096]。- 百分比：N%，N范围：[0,100]；例如10%表示字幕背景底板y坐标=10%*源视频高度。不传表示不开启字幕背景底板。注意：坐标轴原点位于源视频的中轴线底部，字幕背景底板的基准点在其中轴线底部，参考下图：<img src="https://ie-mps-1258344699.cos.ap-nanjing.tencentcos.cn/common/cloud/mps-demo/102_ai_subtitle/subtitle_style.png" alt="image"></p>
         /// </summary>
         [JsonProperty("BoardY")]
         public long? BoardY{ get; set; }
 
         /// <summary>
-        /// BoardY单位, 0 像素，1百分比，默认为0，像素
+        /// <p>BoardY单位, 0 像素，1百分比，默认为0，像素</p>
         /// </summary>
         [JsonProperty("BoardYUnit")]
         public long? BoardYUnit{ get; set; }
 
         /// <summary>
-        /// 底板的宽度，正整数。
-        /// - 代表像素时，取值范围：[0,4096]。
-        /// - 代表百分数时，[0, 100]。
-        /// 开启底板且不填此值时，默认源视频宽像素的90%。
+        /// <p>底板的宽度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认源视频宽像素的90%。</li></ul>
         /// </summary>
         [JsonProperty("BoardWidth")]
         public long? BoardWidth{ get; set; }
 
         /// <summary>
-        /// 底板的宽度单位，0 像素，1百分比，默认为0，像素
+        /// <p>底板的宽度单位，0 像素，1百分比，默认为0，像素</p>
         /// </summary>
         [JsonProperty("BoardWidthUnit")]
         public long? BoardWidthUnit{ get; set; }
 
         /// <summary>
-        /// 底板的高度，正整数。
-        /// - 代表像素时，取值范围：[0,4096]。
-        /// - 代表百分数时，[0, 100]。
-        /// 开启底板且不填此值时，默认为源视频高像素的15%。
+        /// <p>底板的高度，正整数。</p><ul><li>代表像素时，取值范围：[0,4096]。</li><li>代表百分数时，[0, 100]。<br>开启底板且不填此值时，默认为源视频高像素的15%。</li></ul>
         /// </summary>
         [JsonProperty("BoardHeight")]
         public long? BoardHeight{ get; set; }
 
         /// <summary>
-        /// 底板的高度单位，0 像素，1百分比，默认为0，像素
+        /// <p>底板的高度单位，0 像素，1百分比，默认为0，像素</p>
         /// </summary>
         [JsonProperty("BoardHeightUnit")]
         public long? BoardHeightUnit{ get; set; }
 
         /// <summary>
-        /// 底板颜色。格式：0xRRGGBB，
-        /// 默认值：0x000000（黑色）。
+        /// <p>底板颜色。格式：0xRRGGBB，<br>默认值：0x000000（黑色）。</p>
         /// </summary>
         [JsonProperty("BoardColor")]
         public string BoardColor{ get; set; }
 
         /// <summary>
-        /// 字幕背景板透明度，取值范围：[0, 1]
-        /// <li>0：完全透明</li>
-        /// <li>1：完全不透明</li>
-        /// 默认值：0.8。
+        /// <p>字幕背景板透明度，取值范围：[0, 1]</p><li>0：完全透明</li><li>1：完全不透明</li>默认值：0.8。
         /// </summary>
         [JsonProperty("BoardAlpha")]
         public float? BoardAlpha{ get; set; }

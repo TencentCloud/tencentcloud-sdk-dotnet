@@ -91,6 +91,24 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         public string AccountId{ get; set; }
 
         /// <summary>
+        /// 创建人 UIN（建号时落库的 SubAccountUin；主账号自建时为主账号 Uin）。未记录时缺省
+        /// </summary>
+        [JsonProperty("CreatorUin")]
+        public string CreatorUin{ get; set; }
+
+        /// <summary>
+        /// 记忆开关。读路径恒下发（含 false）；字段缺失 = 状态未知，不得当作关闭。仅 DescribeAgent 读路径填充，CreateAgent / ModifyAgent 回显不下发
+        /// </summary>
+        [JsonProperty("MemoryEnabled")]
+        public bool? MemoryEnabled{ get; set; }
+
+        /// <summary>
+        /// Agent 进化开关，口径同 MemoryEnabled。当前只存标志，不产生外部副作用
+        /// </summary>
+        [JsonProperty("MemoryEvolutionEnabled")]
+        public bool? MemoryEvolutionEnabled{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -113,6 +131,9 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamArrayObj(map, prefix + "RoutingSet.", this.RoutingSet);
             this.SetParamObj(map, prefix + "A2AConfig.", this.A2AConfig);
             this.SetParamSimple(map, prefix + "AccountId", this.AccountId);
+            this.SetParamSimple(map, prefix + "CreatorUin", this.CreatorUin);
+            this.SetParamSimple(map, prefix + "MemoryEnabled", this.MemoryEnabled);
+            this.SetParamSimple(map, prefix + "MemoryEvolutionEnabled", this.MemoryEvolutionEnabled);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

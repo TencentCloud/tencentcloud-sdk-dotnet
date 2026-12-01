@@ -25,57 +25,55 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 录制模板唯一标识。
+        /// <p>录制模板唯一标识。</p>
         /// </summary>
         [JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
-        /// HLS 配置参数
+        /// <p>HLS 配置参数</p>
         /// </summary>
         [JsonProperty("HLSConfigure")]
         public HLSConfigureInfo HLSConfigure{ get; set; }
 
         /// <summary>
-        /// MP4配置参数
+        /// <p>MP4配置参数</p>
         /// </summary>
         [JsonProperty("MP4Configure")]
         public MP4ConfigureInfo MP4Configure{ get; set; }
 
         /// <summary>
-        /// 录制模板名称。
+        /// <p>录制模板名称。</p>
         /// </summary>
         [JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 模板描述信息。
+        /// <p>模板描述信息。</p>
         /// </summary>
         [JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
-        /// 模板类型，取值：
-        /// <li>Preset：系统预置模板；</li>
-        /// <li>Custom：用户自定义模板。</li>
+        /// <p>模板类型，取值：</p><li>Preset：系统预置模板；</li><li>Custom：用户自定义模板。</li>
         /// </summary>
         [JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+        /// <p>模板创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+        /// <p>模板最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
         /// </summary>
         [JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// 录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。
+        /// <p>录制类型，取值为video（音视频录制）、audio（纯音频录制）、auto（自动探测）。</p>
         /// </summary>
         [JsonProperty("RecordType")]
         public string RecordType{ get; set; }

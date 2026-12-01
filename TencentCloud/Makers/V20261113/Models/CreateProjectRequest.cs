@@ -144,6 +144,12 @@ namespace TencentCloud.Makers.V20261113.Models
         [JsonProperty("CodingProjectId")]
         public long? CodingProjectId{ get; set; }
 
+        /// <summary>
+        /// <p>构建规格</p><p>枚举值：</p><ul><li>standard： 4C6G，默认档，所有套餐可用</li><li>enhanced： 8C14G，专业版及以上可用；低配套餐声明时按 standard 处理并提示升级</li></ul>
+        /// </summary>
+        [JsonProperty("BuildMachine")]
+        public string BuildMachine{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -170,6 +176,7 @@ namespace TencentCloud.Makers.V20261113.Models
             this.SetParamArrayObj(map, prefix + "EnvVars.", this.EnvVars);
             this.SetParamSimple(map, prefix + "Namespace", this.Namespace);
             this.SetParamSimple(map, prefix + "CodingProjectId", this.CodingProjectId);
+            this.SetParamSimple(map, prefix + "BuildMachine", this.BuildMachine);
         }
     }
 }

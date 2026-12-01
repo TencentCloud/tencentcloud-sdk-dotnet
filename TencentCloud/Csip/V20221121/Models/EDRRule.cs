@@ -258,6 +258,36 @@ namespace TencentCloud.Csip.V20221121.Models
         [JsonProperty("K8sApiRule")]
         public RuleContentK8sAPI K8sApiRule{ get; set; }
 
+        /// <summary>
+        /// <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+        /// </summary>
+        [JsonProperty("ContainerEscapeRules")]
+        public RuleContentContainerEscape ContainerEscapeRules{ get; set; }
+
+        /// <summary>
+        /// <p>内存马扫描白名单内容</p>
+        /// </summary>
+        [JsonProperty("MemShellScanRule")]
+        public RuleContentMemShellScan MemShellScanRule{ get; set; }
+
+        /// <summary>
+        /// <p>漏洞防御和内存马注入白名单内容</p>
+        /// </summary>
+        [JsonProperty("RaspAllowRule")]
+        public RuleContentRaspAllow RaspAllowRule{ get; set; }
+
+        /// <summary>
+        /// <p>直接选择的容器节点列表</p>
+        /// </summary>
+        [JsonProperty("ContainerNodeInstanceIDs")]
+        public string[] ContainerNodeInstanceIDs{ get; set; }
+
+        /// <summary>
+        /// <p>直接选择的超级节点列表</p>
+        /// </summary>
+        [JsonProperty("SuperNodeUniqueIDs")]
+        public string[] SuperNodeUniqueIDs{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -303,6 +333,11 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamArrayObj(map, prefix + "TagItems.", this.TagItems);
             this.SetParamObj(map, prefix + "FileOperationRules.", this.FileOperationRules);
             this.SetParamObj(map, prefix + "K8sApiRule.", this.K8sApiRule);
+            this.SetParamObj(map, prefix + "ContainerEscapeRules.", this.ContainerEscapeRules);
+            this.SetParamObj(map, prefix + "MemShellScanRule.", this.MemShellScanRule);
+            this.SetParamObj(map, prefix + "RaspAllowRule.", this.RaspAllowRule);
+            this.SetParamArraySimple(map, prefix + "ContainerNodeInstanceIDs.", this.ContainerNodeInstanceIDs);
+            this.SetParamArraySimple(map, prefix + "SuperNodeUniqueIDs.", this.SuperNodeUniqueIDs);
         }
     }
 }

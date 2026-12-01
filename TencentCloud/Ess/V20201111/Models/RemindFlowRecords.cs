@@ -25,21 +25,19 @@ namespace TencentCloud.Ess.V20201111.Models
     {
         
         /// <summary>
-        /// 合同流程是否可以催办：
-        /// true - 可以，false - 不可以。
-        /// 若无法催办，将返回RemindMessage以解释原因。
+        /// <p>合同流程是否可以催办：<br>true - 可以，false - 不可以。<br>若无法催办，将返回RemindMessage以解释原因。</p>
         /// </summary>
         [JsonProperty("CanRemind")]
         public bool? CanRemind{ get; set; }
 
         /// <summary>
-        /// 合同流程ID，为32位字符串。
+        /// <p>合同流程ID，为32位字符串。</p>
         /// </summary>
         [JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
-        /// 在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。
+        /// <p>在合同流程无法催办的情况下，系统将返回RemindMessage以阐述原因。</p>
         /// </summary>
         [JsonProperty("RemindMessage")]
         public string RemindMessage{ get; set; }

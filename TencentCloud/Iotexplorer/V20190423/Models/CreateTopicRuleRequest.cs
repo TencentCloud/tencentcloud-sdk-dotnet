@@ -25,16 +25,22 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
     {
         
         /// <summary>
-        /// 规则名称
+        /// <p>规则名称</p>
         /// </summary>
         [JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
-        /// 规则内容
+        /// <p>规则内容</p>
         /// </summary>
         [JsonProperty("TopicRulePayload")]
         public TopicRulePayload TopicRulePayload{ get; set; }
+
+        /// <summary>
+        /// <p>实例id</p>
+        /// </summary>
+        [JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
 
 
         /// <summary>
@@ -44,6 +50,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         {
             this.SetParamSimple(map, prefix + "RuleName", this.RuleName);
             this.SetParamObj(map, prefix + "TopicRulePayload.", this.TopicRulePayload);
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
         }
     }
 }

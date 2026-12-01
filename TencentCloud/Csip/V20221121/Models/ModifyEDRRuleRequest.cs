@@ -67,7 +67,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
+        /// <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network,k8s_api-K8s API/K8s API,vul_def 应用防护-漏洞防御,memshell_inject 应用防护-内存马注入,memshell_scan 应用防护-内存马扫描</p><p>枚举值：</p><ul><li>md5： 文件 MD5，文件查杀-恶意文件</li><li>custom_file：  自定义文件（文件名/目录正则），文件查杀-恶意文件</li><li>cmdline： 高危命令/反弹 Shell/本地提权</li><li>dns： 恶意域名，恶意请求</li><li>ip_inbound： 入站 IP，暴破/网络攻击/异常登录</li><li>ip_outbound： 出站 IP，恶意请求</li><li>process_network： 进程网络（进程 + 目标 IP/端口），反弹shell</li><li>k8s_api： K8s API 异常请求，仅集群范围</li><li>file_operation： 文件操作，高危命令-文件监控</li><li>vul_def： 应用防护-漏洞防御</li><li>memshell_inject： 应用防护-内存马注入</li><li>memshell_scan： 应用防护-内存马扫描</li></ul>
         /// </summary>
         [JsonProperty("ContentType")]
         public string ContentType{ get; set; }
@@ -228,6 +228,36 @@ namespace TencentCloud.Csip.V20221121.Models
         [JsonProperty("K8sApiRule")]
         public RuleContentK8sAPI K8sApiRule{ get; set; }
 
+        /// <summary>
+        /// <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
+        /// </summary>
+        [JsonProperty("ContainerEscapeRules")]
+        public RuleContentContainerEscape ContainerEscapeRules{ get; set; }
+
+        /// <summary>
+        /// <p>内存马扫描白名单内容</p>
+        /// </summary>
+        [JsonProperty("MemShellScanRule")]
+        public RuleContentMemShellScan MemShellScanRule{ get; set; }
+
+        /// <summary>
+        /// <p>漏洞防御和内存马注入白名单内容</p>
+        /// </summary>
+        [JsonProperty("RaspAllowRule")]
+        public RuleContentRaspAllow RaspAllowRule{ get; set; }
+
+        /// <summary>
+        /// <p>容器高级配置-直接选择容器节点</p>
+        /// </summary>
+        [JsonProperty("ContainerNodeInstanceIDsWithAppId")]
+        public InstanceIDWithAppIdItem[] ContainerNodeInstanceIDsWithAppId{ get; set; }
+
+        /// <summary>
+        /// <p>容器高级配置-直接选择超级节点</p>
+        /// </summary>
+        [JsonProperty("SuperNodeUniqueIDsWithAppId")]
+        public SuperNodeWithAppIdItem[] SuperNodeUniqueIDsWithAppId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -268,6 +298,11 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamArrayObj(map, prefix + "ConditionMatches.", this.ConditionMatches);
             this.SetParamObj(map, prefix + "FileOperationRules.", this.FileOperationRules);
             this.SetParamObj(map, prefix + "K8sApiRule.", this.K8sApiRule);
+            this.SetParamObj(map, prefix + "ContainerEscapeRules.", this.ContainerEscapeRules);
+            this.SetParamObj(map, prefix + "MemShellScanRule.", this.MemShellScanRule);
+            this.SetParamObj(map, prefix + "RaspAllowRule.", this.RaspAllowRule);
+            this.SetParamArrayObj(map, prefix + "ContainerNodeInstanceIDsWithAppId.", this.ContainerNodeInstanceIDsWithAppId);
+            this.SetParamArrayObj(map, prefix + "SuperNodeUniqueIDsWithAppId.", this.SuperNodeUniqueIDsWithAppId);
         }
     }
 }

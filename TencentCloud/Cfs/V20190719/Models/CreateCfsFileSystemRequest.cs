@@ -85,6 +85,12 @@ namespace TencentCloud.Cfs.V20190719.Models
         public bool? Encrypted{ get; set; }
 
         /// <summary>
+        /// <p>加密密钥 ID</p><p>仅通用系列文件系统加密时必须指定。通用系列文件系统加密为白名单功能，且非所有地域均支持，如需使用请提交工单申请。</p>
+        /// </summary>
+        [JsonProperty("KmsKeyId")]
+        public string KmsKeyId{ get; set; }
+
+        /// <summary>
         /// <p>文件系统标签</p>
         /// </summary>
         [JsonProperty("ResourceTags")]
@@ -166,6 +172,7 @@ namespace TencentCloud.Cfs.V20190719.Models
             this.SetParamSimple(map, prefix + "MountIP", this.MountIP);
             this.SetParamSimple(map, prefix + "FsName", this.FsName);
             this.SetParamSimple(map, prefix + "Encrypted", this.Encrypted);
+            this.SetParamSimple(map, prefix + "KmsKeyId", this.KmsKeyId);
             this.SetParamArrayObj(map, prefix + "ResourceTags.", this.ResourceTags);
             this.SetParamSimple(map, prefix + "ClientToken", this.ClientToken);
             this.SetParamSimple(map, prefix + "CcnId", this.CcnId);

@@ -25,13 +25,13 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 符合过滤条件的记录总数。
+        /// <p>符合过滤条件的记录总数。</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
-        /// 指定时间点截图模板详情列表。
+        /// <p>指定时间点截图模板详情列表。</p>
         /// </summary>
         [JsonProperty("SnapshotByTimeOffsetTemplateSet")]
         public SnapshotByTimeOffsetTemplate[] SnapshotByTimeOffsetTemplateSet{ get; set; }

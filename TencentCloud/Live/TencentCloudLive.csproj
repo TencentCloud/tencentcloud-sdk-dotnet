@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{9606A5AB-94D6-3512-9394-9CFA341DBB7D}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1546</VersionPrefix>
+    <VersionPrefix>3.0.1547</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -139,6 +139,8 @@
     <Compile Include="V20180801\Models\CreateAuditTemplateResponse.cs" />
     <Compile Include="V20180801\Models\CreateAvatarEditingLiveRequest.cs" />
     <Compile Include="V20180801\Models\CreateAvatarEditingLiveResponse.cs" />
+    <Compile Include="V20180801\Models\CreateAvatarRealtimeSessionRequest.cs" />
+    <Compile Include="V20180801\Models\CreateAvatarRealtimeSessionResponse.cs" />
     <Compile Include="V20180801\Models\CreateCasterInputPushUrlRequest.cs" />
     <Compile Include="V20180801\Models\CreateCasterInputPushUrlResponse.cs" />
     <Compile Include="V20180801\Models\CreateCasterPgmFromPvwRequest.cs" />
@@ -307,6 +309,8 @@
     <Compile Include="V20180801\Models\DescribeAuditTemplatesResponse.cs" />
     <Compile Include="V20180801\Models\DescribeAvatarEditingLiveRequest.cs" />
     <Compile Include="V20180801\Models\DescribeAvatarEditingLiveResponse.cs" />
+    <Compile Include="V20180801\Models\DescribeAvatarRealtimeSessionRequest.cs" />
+    <Compile Include="V20180801\Models\DescribeAvatarRealtimeSessionResponse.cs" />
     <Compile Include="V20180801\Models\DescribeBackupStreamListRequest.cs" />
     <Compile Include="V20180801\Models\DescribeBackupStreamListResponse.cs" />
     <Compile Include="V20180801\Models\DescribeBillBandwidthAndFluxListRequest.cs" />
@@ -559,7 +563,10 @@
     <Compile Include="V20180801\Models\IngestStatisticsDataInfo.cs" />
     <Compile Include="V20180801\Models\InsertTaskTemporaryFilesRequest.cs" />
     <Compile Include="V20180801\Models\InsertTaskTemporaryFilesResponse.cs" />
+    <Compile Include="V20180801\Models\InterruptAvatarRealtimeRequest.cs" />
+    <Compile Include="V20180801\Models\InterruptAvatarRealtimeResponse.cs" />
     <Compile Include="V20180801\Models\LiveAvatarCloneFigureInfo.cs" />
+    <Compile Include="V20180801\Models\LiveAvatarMaterials.cs" />
     <Compile Include="V20180801\Models\LiveCertDomainInfo.cs" />
     <Compile Include="V20180801\Models\LiveDomainCertBindings.cs" />
     <Compile Include="V20180801\Models\LiveEnhanceInfo.cs" />
@@ -670,6 +677,8 @@
     <Compile Include="V20180801\Models\SceneVideoReferenceImageInfo.cs" />
     <Compile Include="V20180801\Models\SceneVideoReferenceVideoInfo.cs" />
     <Compile Include="V20180801\Models\ScreenshotTask.cs" />
+    <Compile Include="V20180801\Models\SendAvatarRealtimeTextRequest.cs" />
+    <Compile Include="V20180801\Models\SendAvatarRealtimeTextResponse.cs" />
     <Compile Include="V20180801\Models\SendLiveCloudEffectRequest.cs" />
     <Compile Include="V20180801\Models\SendLiveCloudEffectResponse.cs" />
     <Compile Include="V20180801\Models\SendTemporaryScriptToAvatarRoomRequest.cs" />
@@ -686,6 +695,8 @@
     <Compile Include="V20180801\Models\StartLiveSubtitleResponse.cs" />
     <Compile Include="V20180801\Models\StopAvatarEditingLiveRequest.cs" />
     <Compile Include="V20180801\Models\StopAvatarEditingLiveResponse.cs" />
+    <Compile Include="V20180801\Models\StopAvatarRealtimeSessionRequest.cs" />
+    <Compile Include="V20180801\Models\StopAvatarRealtimeSessionResponse.cs" />
     <Compile Include="V20180801\Models\StopCasterPgmRequest.cs" />
     <Compile Include="V20180801\Models\StopCasterPgmResponse.cs" />
     <Compile Include="V20180801\Models\StopCasterPvwRequest.cs" />
@@ -710,6 +721,8 @@
     <Compile Include="V20180801\Models\SubtitleTemplate.cs" />
     <Compile Include="V20180801\Models\SwitchAvatarEditingSceneRequest.cs" />
     <Compile Include="V20180801\Models\SwitchAvatarEditingSceneResponse.cs" />
+    <Compile Include="V20180801\Models\SwitchAvatarRealtimePromptRequest.cs" />
+    <Compile Include="V20180801\Models\SwitchAvatarRealtimePromptResponse.cs" />
     <Compile Include="V20180801\Models\SwitchBackupStreamRequest.cs" />
     <Compile Include="V20180801\Models\SwitchBackupStreamResponse.cs" />
     <Compile Include="V20180801\Models\SwitchCasterToEmergencyRequest.cs" />

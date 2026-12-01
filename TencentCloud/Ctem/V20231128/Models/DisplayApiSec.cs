@@ -96,6 +96,12 @@ namespace TencentCloud.Ctem.V20231128.Models
         [JsonProperty("AggregationCount")]
         public long? AggregationCount{ get; set; }
 
+        /// <summary>
+        /// <p>最近复测时间</p>
+        /// </summary>
+        [JsonProperty("LastCheckTime")]
+        public string LastCheckTime{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -114,6 +120,7 @@ namespace TencentCloud.Ctem.V20231128.Models
             this.SetParamSimple(map, prefix + "Response", this.Response);
             this.SetParamSimple(map, prefix + "IsRiskAPI", this.IsRiskAPI);
             this.SetParamSimple(map, prefix + "AggregationCount", this.AggregationCount);
+            this.SetParamSimple(map, prefix + "LastCheckTime", this.LastCheckTime);
         }
     }
 }

@@ -25,7 +25,7 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 热词库 id
+        /// <p>热词库 id</p>
         /// </summary>
         [JsonProperty("HotwordsId")]
         public string HotwordsId{ get; set; }

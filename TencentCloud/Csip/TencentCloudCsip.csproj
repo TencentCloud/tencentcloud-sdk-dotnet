@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1536</VersionPrefix>
+    <VersionPrefix>3.0.1547</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -749,10 +749,44 @@
     <Compile Include="V20221121\Models\DescribeCWPExposuresResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPLicenseBindScheduleRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCWPLicenseBindScheduleResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineAppsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineAppsResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineCoreModulesRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineCoreModulesResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineDatabasesRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineDatabasesResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachineDetailRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachineDetailResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineEnvsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineEnvsResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineInitServicesRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineInitServicesResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineJarsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineJarsResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachineOsListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachineOsListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachinePlanTasksRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachinePlanTasksResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachinePortsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachinePortsResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineProcessRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineProcessResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineSystemPkgsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineSystemPkgsResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineSystemsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineSystemsResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineUsersRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineUsersResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineVersionStatisticsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineVersionStatisticsResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineWebAppsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineWebAppsResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineWebFramesRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineWebFramesResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineWebLocationsRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineWebLocationsResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineWebServicesRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPMachineWebServicesResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachinesRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCWPMachinesResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPOrderListRequest.cs" />
@@ -1403,6 +1437,8 @@
     <Compile Include="V20221121\Models\DescribeVpcAssetsResponse.cs" />
     <Compile Include="V20221121\Models\DescribeVulComponentRelateHostRequest.cs" />
     <Compile Include="V20221121\Models\DescribeVulComponentRelateHostResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeVulFixRecommendListRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeVulFixRecommendListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeVulFixTaskDetailRequest.cs" />
     <Compile Include="V20221121\Models\DescribeVulFixTaskDetailResponse.cs" />
     <Compile Include="V20221121\Models\DescribeVulFixTaskListRequest.cs" />
@@ -1654,11 +1690,28 @@
     <Compile Include="V20221121\Models\LoginWhitePlace.cs" />
     <Compile Include="V20221121\Models\LoginWhitePlaceInput.cs" />
     <Compile Include="V20221121\Models\Machine.cs" />
+    <Compile Include="V20221121\Models\MachineApp.cs" />
+    <Compile Include="V20221121\Models\MachineBaseInfo.cs" />
     <Compile Include="V20221121\Models\MachineClearHistory.cs" />
+    <Compile Include="V20221121\Models\MachineCoreModule.cs" />
+    <Compile Include="V20221121\Models\MachineDatabase.cs" />
     <Compile Include="V20221121\Models\MachineDetail.cs" />
+    <Compile Include="V20221121\Models\MachineEnv.cs" />
     <Compile Include="V20221121\Models\MachineExtraInfo.cs" />
+    <Compile Include="V20221121\Models\MachineInitService.cs" />
+    <Compile Include="V20221121\Models\MachineJar.cs" />
     <Compile Include="V20221121\Models\MachineLoginType.cs" />
+    <Compile Include="V20221121\Models\MachinePlanTask.cs" />
+    <Compile Include="V20221121\Models\MachinePort.cs" />
+    <Compile Include="V20221121\Models\MachineProcess.cs" />
+    <Compile Include="V20221121\Models\MachineSystem.cs" />
+    <Compile Include="V20221121\Models\MachineSystemPkg.cs" />
     <Compile Include="V20221121\Models\MachineTag.cs" />
+    <Compile Include="V20221121\Models\MachineUser.cs" />
+    <Compile Include="V20221121\Models\MachineWebApp.cs" />
+    <Compile Include="V20221121\Models\MachineWebFrame.cs" />
+    <Compile Include="V20221121\Models\MachineWebLocation.cs" />
+    <Compile Include="V20221121\Models\MachineWebService.cs" />
     <Compile Include="V20221121\Models\MiniTagItem.cs" />
     <Compile Include="V20221121\Models\ModifyAILinkSettingRequest.cs" />
     <Compile Include="V20221121\Models\ModifyAILinkSettingResponse.cs" />
@@ -1971,10 +2024,13 @@
     <Compile Include="V20221121\Models\RoleInfo.cs" />
     <Compile Include="V20221121\Models\RouteInfo.cs" />
     <Compile Include="V20221121\Models\RuleContentCmdLine.cs" />
+    <Compile Include="V20221121\Models\RuleContentContainerEscape.cs" />
     <Compile Include="V20221121\Models\RuleContentFileOperation.cs" />
     <Compile Include="V20221121\Models\RuleContentK8sAPI.cs" />
+    <Compile Include="V20221121\Models\RuleContentMemShellScan.cs" />
     <Compile Include="V20221121\Models\RuleContentProcessInfo.cs" />
     <Compile Include="V20221121\Models\RuleContentProcessNetwork.cs" />
+    <Compile Include="V20221121\Models\RuleContentRaspAllow.cs" />
     <Compile Include="V20221121\Models\RuleStatisticsItem.cs" />
     <Compile Include="V20221121\Models\SCFAliasInfo.cs" />
     <Compile Include="V20221121\Models\SCFFunctionInfo.cs" />
@@ -2044,6 +2100,7 @@
     <Compile Include="V20221121\Models\StopVulScanTaskResponse.cs" />
     <Compile Include="V20221121\Models\SubUserInfo.cs" />
     <Compile Include="V20221121\Models\SubnetAsset.cs" />
+    <Compile Include="V20221121\Models\SuperNodeWithAppIdItem.cs" />
     <Compile Include="V20221121\Models\SyncDspmAssetsRequest.cs" />
     <Compile Include="V20221121\Models\SyncDspmAssetsResponse.cs" />
     <Compile Include="V20221121\Models\SyncDspmUsersRequest.cs" />
@@ -2136,6 +2193,7 @@
     <Compile Include="V20221121\Models\VulComponentSummary.cs" />
     <Compile Include="V20221121\Models\VulDetailInfo.cs" />
     <Compile Include="V20221121\Models\VulFixItem.cs" />
+    <Compile Include="V20221121\Models\VulFixRecommendItem.cs" />
     <Compile Include="V20221121\Models\VulFixStatusItem.cs" />
     <Compile Include="V20221121\Models\VulFixSummaryItem.cs" />
     <Compile Include="V20221121\Models\VulFixTaskDetailItem.cs" />

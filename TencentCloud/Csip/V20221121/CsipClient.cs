@@ -28,7 +28,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1536";
+       private const string sdkVersion = "SDK_NET_3.0.1547";
 
         /// <summary>
         /// Client constructor.
@@ -5451,6 +5451,69 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 主机资产指纹-软件应用列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineAppsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineAppsResponse"/></returns>
+        public Task<DescribeCWPMachineAppsResponse> DescribeCWPMachineApps(DescribeCWPMachineAppsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineAppsResponse>(req, "DescribeCWPMachineApps");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-软件应用列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineAppsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineAppsResponse"/></returns>
+        public DescribeCWPMachineAppsResponse DescribeCWPMachineAppsSync(DescribeCWPMachineAppsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineAppsResponse>(req, "DescribeCWPMachineApps")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-内核模块列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineCoreModulesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineCoreModulesResponse"/></returns>
+        public Task<DescribeCWPMachineCoreModulesResponse> DescribeCWPMachineCoreModules(DescribeCWPMachineCoreModulesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineCoreModulesResponse>(req, "DescribeCWPMachineCoreModules");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-内核模块列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineCoreModulesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineCoreModulesResponse"/></returns>
+        public DescribeCWPMachineCoreModulesResponse DescribeCWPMachineCoreModulesSync(DescribeCWPMachineCoreModulesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineCoreModulesResponse>(req, "DescribeCWPMachineCoreModules")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-数据库列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineDatabasesResponse"/></returns>
+        public Task<DescribeCWPMachineDatabasesResponse> DescribeCWPMachineDatabases(DescribeCWPMachineDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineDatabasesResponse>(req, "DescribeCWPMachineDatabases");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-数据库列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineDatabasesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineDatabasesResponse"/></returns>
+        public DescribeCWPMachineDatabasesResponse DescribeCWPMachineDatabasesSync(DescribeCWPMachineDatabasesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineDatabasesResponse>(req, "DescribeCWPMachineDatabases")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 主机详情
         /// </summary>
         /// <param name="req"><see cref="DescribeCWPMachineDetailRequest"/></param>
@@ -5472,6 +5535,69 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 主机资产指纹-环境变量列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineEnvsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineEnvsResponse"/></returns>
+        public Task<DescribeCWPMachineEnvsResponse> DescribeCWPMachineEnvs(DescribeCWPMachineEnvsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineEnvsResponse>(req, "DescribeCWPMachineEnvs");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-环境变量列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineEnvsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineEnvsResponse"/></returns>
+        public DescribeCWPMachineEnvsResponse DescribeCWPMachineEnvsSync(DescribeCWPMachineEnvsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineEnvsResponse>(req, "DescribeCWPMachineEnvs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-启动服务列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineInitServicesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineInitServicesResponse"/></returns>
+        public Task<DescribeCWPMachineInitServicesResponse> DescribeCWPMachineInitServices(DescribeCWPMachineInitServicesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineInitServicesResponse>(req, "DescribeCWPMachineInitServices");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-启动服务列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineInitServicesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineInitServicesResponse"/></returns>
+        public DescribeCWPMachineInitServicesResponse DescribeCWPMachineInitServicesSync(DescribeCWPMachineInitServicesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineInitServicesResponse>(req, "DescribeCWPMachineInitServices")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Jar包列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineJarsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineJarsResponse"/></returns>
+        public Task<DescribeCWPMachineJarsResponse> DescribeCWPMachineJars(DescribeCWPMachineJarsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineJarsResponse>(req, "DescribeCWPMachineJars");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Jar包列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineJarsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineJarsResponse"/></returns>
+        public DescribeCWPMachineJarsResponse DescribeCWPMachineJarsSync(DescribeCWPMachineJarsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineJarsResponse>(req, "DescribeCWPMachineJars")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询可筛选操作系统列表.
         /// </summary>
         /// <param name="req"><see cref="DescribeCWPMachineOsListRequest"/></param>
@@ -5489,6 +5615,237 @@ namespace TencentCloud.Csip.V20221121
         public DescribeCWPMachineOsListResponse DescribeCWPMachineOsListSync(DescribeCWPMachineOsListRequest req)
         {
             return InternalRequestAsync<DescribeCWPMachineOsListResponse>(req, "DescribeCWPMachineOsList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-计划任务列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachinePlanTasksRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachinePlanTasksResponse"/></returns>
+        public Task<DescribeCWPMachinePlanTasksResponse> DescribeCWPMachinePlanTasks(DescribeCWPMachinePlanTasksRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachinePlanTasksResponse>(req, "DescribeCWPMachinePlanTasks");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-计划任务列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachinePlanTasksRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachinePlanTasksResponse"/></returns>
+        public DescribeCWPMachinePlanTasksResponse DescribeCWPMachinePlanTasksSync(DescribeCWPMachinePlanTasksRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachinePlanTasksResponse>(req, "DescribeCWPMachinePlanTasks")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-端口
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachinePortsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachinePortsResponse"/></returns>
+        public Task<DescribeCWPMachinePortsResponse> DescribeCWPMachinePorts(DescribeCWPMachinePortsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachinePortsResponse>(req, "DescribeCWPMachinePorts");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-端口
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachinePortsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachinePortsResponse"/></returns>
+        public DescribeCWPMachinePortsResponse DescribeCWPMachinePortsSync(DescribeCWPMachinePortsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachinePortsResponse>(req, "DescribeCWPMachinePorts")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-进程列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineProcessRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineProcessResponse"/></returns>
+        public Task<DescribeCWPMachineProcessResponse> DescribeCWPMachineProcess(DescribeCWPMachineProcessRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineProcessResponse>(req, "DescribeCWPMachineProcess");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-进程列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineProcessRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineProcessResponse"/></returns>
+        public DescribeCWPMachineProcessResponse DescribeCWPMachineProcessSync(DescribeCWPMachineProcessRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineProcessResponse>(req, "DescribeCWPMachineProcess")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-系统安装包列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineSystemPkgsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineSystemPkgsResponse"/></returns>
+        public Task<DescribeCWPMachineSystemPkgsResponse> DescribeCWPMachineSystemPkgs(DescribeCWPMachineSystemPkgsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineSystemPkgsResponse>(req, "DescribeCWPMachineSystemPkgs");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-系统安装包列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineSystemPkgsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineSystemPkgsResponse"/></returns>
+        public DescribeCWPMachineSystemPkgsResponse DescribeCWPMachineSystemPkgsSync(DescribeCWPMachineSystemPkgsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineSystemPkgsResponse>(req, "DescribeCWPMachineSystemPkgs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-资源监控列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineSystemsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineSystemsResponse"/></returns>
+        public Task<DescribeCWPMachineSystemsResponse> DescribeCWPMachineSystems(DescribeCWPMachineSystemsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineSystemsResponse>(req, "DescribeCWPMachineSystems");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-资源监控列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineSystemsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineSystemsResponse"/></returns>
+        public DescribeCWPMachineSystemsResponse DescribeCWPMachineSystemsSync(DescribeCWPMachineSystemsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineSystemsResponse>(req, "DescribeCWPMachineSystems")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineUsersRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineUsersResponse"/></returns>
+        public Task<DescribeCWPMachineUsersResponse> DescribeCWPMachineUsers(DescribeCWPMachineUsersRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineUsersResponse>(req, "DescribeCWPMachineUsers");
+        }
+
+        /// <summary>
+        /// 主机列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineUsersRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineUsersResponse"/></returns>
+        public DescribeCWPMachineUsersResponse DescribeCWPMachineUsersSync(DescribeCWPMachineUsersRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineUsersResponse>(req, "DescribeCWPMachineUsers")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 统计主机防护版本数量
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineVersionStatisticsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineVersionStatisticsResponse"/></returns>
+        public Task<DescribeCWPMachineVersionStatisticsResponse> DescribeCWPMachineVersionStatistics(DescribeCWPMachineVersionStatisticsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineVersionStatisticsResponse>(req, "DescribeCWPMachineVersionStatistics");
+        }
+
+        /// <summary>
+        /// 统计主机防护版本数量
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineVersionStatisticsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineVersionStatisticsResponse"/></returns>
+        public DescribeCWPMachineVersionStatisticsResponse DescribeCWPMachineVersionStatisticsSync(DescribeCWPMachineVersionStatisticsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineVersionStatisticsResponse>(req, "DescribeCWPMachineVersionStatistics")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Web应用列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebAppsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebAppsResponse"/></returns>
+        public Task<DescribeCWPMachineWebAppsResponse> DescribeCWPMachineWebApps(DescribeCWPMachineWebAppsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebAppsResponse>(req, "DescribeCWPMachineWebApps");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Web应用列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebAppsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebAppsResponse"/></returns>
+        public DescribeCWPMachineWebAppsResponse DescribeCWPMachineWebAppsSync(DescribeCWPMachineWebAppsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebAppsResponse>(req, "DescribeCWPMachineWebApps")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Web框架列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebFramesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebFramesResponse"/></returns>
+        public Task<DescribeCWPMachineWebFramesResponse> DescribeCWPMachineWebFrames(DescribeCWPMachineWebFramesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebFramesResponse>(req, "DescribeCWPMachineWebFrames");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Web框架列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebFramesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebFramesResponse"/></returns>
+        public DescribeCWPMachineWebFramesResponse DescribeCWPMachineWebFramesSync(DescribeCWPMachineWebFramesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebFramesResponse>(req, "DescribeCWPMachineWebFrames")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Web站点列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebLocationsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebLocationsResponse"/></returns>
+        public Task<DescribeCWPMachineWebLocationsResponse> DescribeCWPMachineWebLocations(DescribeCWPMachineWebLocationsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebLocationsResponse>(req, "DescribeCWPMachineWebLocations");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Web站点列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebLocationsRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebLocationsResponse"/></returns>
+        public DescribeCWPMachineWebLocationsResponse DescribeCWPMachineWebLocationsSync(DescribeCWPMachineWebLocationsRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebLocationsResponse>(req, "DescribeCWPMachineWebLocations")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Web应用列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebServicesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebServicesResponse"/></returns>
+        public Task<DescribeCWPMachineWebServicesResponse> DescribeCWPMachineWebServices(DescribeCWPMachineWebServicesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebServicesResponse>(req, "DescribeCWPMachineWebServices");
+        }
+
+        /// <summary>
+        /// 主机资产指纹-Web应用列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPMachineWebServicesRequest"/></param>
+        /// <returns><see cref="DescribeCWPMachineWebServicesResponse"/></returns>
+        public DescribeCWPMachineWebServicesResponse DescribeCWPMachineWebServicesSync(DescribeCWPMachineWebServicesRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPMachineWebServicesResponse>(req, "DescribeCWPMachineWebServices")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12295,6 +12652,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeVulComponentRelateHostResponse DescribeVulComponentRelateHostSync(DescribeVulComponentRelateHostRequest req)
         {
             return InternalRequestAsync<DescribeVulComponentRelateHostResponse>(req, "DescribeVulComponentRelateHost")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询与当前待修复漏洞处于「相同资产 + 相同组件」范围内、且支持一键修复的其他漏洞，用于在用户提交修复任务前引导其合并下发，减少同一资产重复创建快照与修复任务排队。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVulFixRecommendListRequest"/></param>
+        /// <returns><see cref="DescribeVulFixRecommendListResponse"/></returns>
+        public Task<DescribeVulFixRecommendListResponse> DescribeVulFixRecommendList(DescribeVulFixRecommendListRequest req)
+        {
+            return InternalRequestAsync<DescribeVulFixRecommendListResponse>(req, "DescribeVulFixRecommendList");
+        }
+
+        /// <summary>
+        /// 查询与当前待修复漏洞处于「相同资产 + 相同组件」范围内、且支持一键修复的其他漏洞，用于在用户提交修复任务前引导其合并下发，减少同一资产重复创建快照与修复任务排队。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVulFixRecommendListRequest"/></param>
+        /// <returns><see cref="DescribeVulFixRecommendListResponse"/></returns>
+        public DescribeVulFixRecommendListResponse DescribeVulFixRecommendListSync(DescribeVulFixRecommendListRequest req)
+        {
+            return InternalRequestAsync<DescribeVulFixRecommendListResponse>(req, "DescribeVulFixRecommendList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

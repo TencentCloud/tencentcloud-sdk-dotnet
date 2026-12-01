@@ -49,7 +49,7 @@ namespace TencentCloud.Mps.V20190612.Models
         public string Category{ get; set; }
 
         /// <summary>
-        /// <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>famale： 女</li></ul>
+        /// <p>性别</p><p>枚举值：</p><ul><li>male： 男</li><li>female： 女</li></ul>
         /// </summary>
         [JsonProperty("Gender")]
         public string Gender{ get; set; }

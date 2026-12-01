@@ -28,7 +28,7 @@ namespace TencentCloud.Cfs.V20190719
 
        private const string endpoint = "cfs.tencentcloudapi.com";
        private const string version = "2019-07-19";
-       private const string sdkVersion = "SDK_NET_3.0.1537";
+       private const string sdkVersion = "SDK_NET_3.0.1547";
 
         /// <summary>
         /// Client constructor.
@@ -71,6 +71,27 @@ namespace TencentCloud.Cfs.V20190719
         public ApplyPathLifecyclePolicyResponse ApplyPathLifecyclePolicySync(ApplyPathLifecyclePolicyRequest req)
         {
             return InternalRequestAsync<ApplyPathLifecyclePolicyResponse>(req, "ApplyPathLifecyclePolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 绑定访问凭证
+        /// </summary>
+        /// <param name="req"><see cref="BindAccessCertRequest"/></param>
+        /// <returns><see cref="BindAccessCertResponse"/></returns>
+        public Task<BindAccessCertResponse> BindAccessCert(BindAccessCertRequest req)
+        {
+            return InternalRequestAsync<BindAccessCertResponse>(req, "BindAccessCert");
+        }
+
+        /// <summary>
+        /// 绑定访问凭证
+        /// </summary>
+        /// <param name="req"><see cref="BindAccessCertRequest"/></param>
+        /// <returns><see cref="BindAccessCertResponse"/></returns>
+        public BindAccessCertResponse BindAccessCertSync(BindAccessCertRequest req)
+        {
+            return InternalRequestAsync<BindAccessCertResponse>(req, "BindAccessCert")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -369,6 +390,27 @@ namespace TencentCloud.Cfs.V20190719
         }
 
         /// <summary>
+        /// 删除访问凭证
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAccessCertRequest"/></param>
+        /// <returns><see cref="DeleteAccessCertResponse"/></returns>
+        public Task<DeleteAccessCertResponse> DeleteAccessCert(DeleteAccessCertRequest req)
+        {
+            return InternalRequestAsync<DeleteAccessCertResponse>(req, "DeleteAccessCert");
+        }
+
+        /// <summary>
+        /// 删除访问凭证
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAccessCertRequest"/></param>
+        /// <returns><see cref="DeleteAccessCertResponse"/></returns>
+        public DeleteAccessCertResponse DeleteAccessCertSync(DeleteAccessCertRequest req)
+        {
+            return InternalRequestAsync<DeleteAccessCertResponse>(req, "DeleteAccessCert")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除指定自动删除策略
         /// </summary>
         /// <param name="req"><see cref="DeleteAutoDeletePolicyRequest"/></param>
@@ -600,6 +642,27 @@ namespace TencentCloud.Cfs.V20190719
         public DeleteUserQuotaResponse DeleteUserQuotaSync(DeleteUserQuotaRequest req)
         {
             return InternalRequestAsync<DeleteUserQuotaResponse>(req, "DeleteUserQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询访问凭证列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAccessCertsRequest"/></param>
+        /// <returns><see cref="DescribeAccessCertsResponse"/></returns>
+        public Task<DescribeAccessCertsResponse> DescribeAccessCerts(DescribeAccessCertsRequest req)
+        {
+            return InternalRequestAsync<DescribeAccessCertsResponse>(req, "DescribeAccessCerts");
+        }
+
+        /// <summary>
+        /// 查询访问凭证列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAccessCertsRequest"/></param>
+        /// <returns><see cref="DescribeAccessCertsResponse"/></returns>
+        public DescribeAccessCertsResponse DescribeAccessCertsSync(DescribeAccessCertsRequest req)
+        {
+            return InternalRequestAsync<DescribeAccessCertsResponse>(req, "DescribeAccessCerts")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1051,6 +1114,27 @@ namespace TencentCloud.Cfs.V20190719
         }
 
         /// <summary>
+        /// 下载访问凭证
+        /// </summary>
+        /// <param name="req"><see cref="DownloadAccessCertRequest"/></param>
+        /// <returns><see cref="DownloadAccessCertResponse"/></returns>
+        public Task<DownloadAccessCertResponse> DownloadAccessCert(DownloadAccessCertRequest req)
+        {
+            return InternalRequestAsync<DownloadAccessCertResponse>(req, "DownloadAccessCert");
+        }
+
+        /// <summary>
+        /// 下载访问凭证
+        /// </summary>
+        /// <param name="req"><see cref="DownloadAccessCertRequest"/></param>
+        /// <returns><see cref="DownloadAccessCertResponse"/></returns>
+        public DownloadAccessCertResponse DownloadAccessCertSync(DownloadAccessCertRequest req)
+        {
+            return InternalRequestAsync<DownloadAccessCertResponse>(req, "DownloadAccessCert")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改自动删除策略名称或清理路径
         /// </summary>
         /// <param name="req"><see cref="ModifyAutoDeletePolicyRequest"/></param>
@@ -1307,6 +1391,27 @@ namespace TencentCloud.Cfs.V20190719
         }
 
         /// <summary>
+        /// 解绑访问凭证
+        /// </summary>
+        /// <param name="req"><see cref="UnbindAccessCertRequest"/></param>
+        /// <returns><see cref="UnbindAccessCertResponse"/></returns>
+        public Task<UnbindAccessCertResponse> UnbindAccessCert(UnbindAccessCertRequest req)
+        {
+            return InternalRequestAsync<UnbindAccessCertResponse>(req, "UnbindAccessCert");
+        }
+
+        /// <summary>
+        /// 解绑访问凭证
+        /// </summary>
+        /// <param name="req"><see cref="UnbindAccessCertRequest"/></param>
+        /// <returns><see cref="UnbindAccessCertResponse"/></returns>
+        public UnbindAccessCertResponse UnbindAccessCertSync(UnbindAccessCertRequest req)
+        {
+            return InternalRequestAsync<UnbindAccessCertResponse>(req, "UnbindAccessCert")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 解除文件系统绑定的快照策略
         /// </summary>
         /// <param name="req"><see cref="UnbindAutoSnapshotPolicyRequest"/></param>
@@ -1324,6 +1429,27 @@ namespace TencentCloud.Cfs.V20190719
         public UnbindAutoSnapshotPolicyResponse UnbindAutoSnapshotPolicySync(UnbindAutoSnapshotPolicyRequest req)
         {
             return InternalRequestAsync<UnbindAutoSnapshotPolicyResponse>(req, "UnbindAutoSnapshotPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新访问凭证描述信息
+        /// </summary>
+        /// <param name="req"><see cref="UpdateAccessCertRequest"/></param>
+        /// <returns><see cref="UpdateAccessCertResponse"/></returns>
+        public Task<UpdateAccessCertResponse> UpdateAccessCert(UpdateAccessCertRequest req)
+        {
+            return InternalRequestAsync<UpdateAccessCertResponse>(req, "UpdateAccessCert");
+        }
+
+        /// <summary>
+        /// 更新访问凭证描述信息
+        /// </summary>
+        /// <param name="req"><see cref="UpdateAccessCertRequest"/></param>
+        /// <returns><see cref="UpdateAccessCertResponse"/></returns>
+        public UpdateAccessCertResponse UpdateAccessCertSync(UpdateAccessCertRequest req)
+        {
+            return InternalRequestAsync<UpdateAccessCertResponse>(req, "UpdateAccessCert")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

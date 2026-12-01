@@ -25,34 +25,40 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
     {
         
         /// <summary>
-        /// 规则名称。
+        /// <p>规则名称。</p>
         /// </summary>
         [JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
-        /// 规则的SQL语句，如： SELECT * FROM 'pid/dname/event'，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==
+        /// <p>规则的SQL语句，如： SELECT * FROM &#39;pid/dname/event&#39;，然后对其进行base64编码，得：U0VMRUNUICogRlJPTSAncGlkL2RuYW1lL2V2ZW50Jw==</p>
         /// </summary>
         [JsonProperty("Sql")]
         public string Sql{ get; set; }
 
         /// <summary>
-        /// 规则描述。
+        /// <p>规则描述。</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 行为的JSON字符串。
+        /// <p>行为的JSON字符串。</p>
         /// </summary>
         [JsonProperty("Actions")]
         public string Actions{ get; set; }
 
         /// <summary>
-        /// 是否禁用规则
+        /// <p>是否禁用规则</p>
         /// </summary>
         [JsonProperty("RuleDisabled")]
         public bool? RuleDisabled{ get; set; }
+
+        /// <summary>
+        /// <p>实例id</p>
+        /// </summary>
+        [JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
 
 
         /// <summary>
@@ -65,6 +71,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamSimple(map, prefix + "Actions", this.Actions);
             this.SetParamSimple(map, prefix + "RuleDisabled", this.RuleDisabled);
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
         }
     }
 }

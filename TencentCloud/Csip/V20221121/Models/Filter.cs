@@ -25,43 +25,43 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 查询数量限制
+        /// <p>查询数量限制</p>
         /// </summary>
         [JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// 查询偏移位置
+        /// <p>查询偏移位置</p>
         /// </summary>
         [JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// 排序采用升序还是降序 升:asc 降 desc
+        /// <p>排序采用升序还是降序 升:asc 降 desc</p>
         /// </summary>
         [JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// 需排序的字段
+        /// <p>需排序的字段</p>
         /// </summary>
         [JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
-        /// 过滤的列及内容
+        /// <p>过滤的列及内容</p>
         /// </summary>
         [JsonProperty("Filters")]
         public WhereFilter[] Filters{ get; set; }
 
         /// <summary>
-        /// 可填无， 日志使用查询时间
+        /// <p>可填无， 日志使用查询时间</p>
         /// </summary>
         [JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// 可填无， 日志使用查询时间
+        /// <p>可填无， 日志使用查询时间</p>
         /// </summary>
         [JsonProperty("EndTime")]
         public string EndTime{ get; set; }

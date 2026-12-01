@@ -25,28 +25,34 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// 监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。
+        /// <p>监听的工蜂事件标识，原值传递，1 至 20 个，如 push、merge_request。</p>
         /// </summary>
         [JsonProperty("EventList")]
         public string[] EventList{ get; set; }
 
         /// <summary>
-        /// 工蜂项目 ID 或项目路径，不能为空。
+        /// <p>工蜂项目 ID 或项目路径，不能为空。</p>
         /// </summary>
         [JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// 分支规则列表，最多 20 个；空表示全部分支。
+        /// <p>分支规则列表，最多 20 个；空表示全部分支。</p>
         /// </summary>
         [JsonProperty("BranchRuleList")]
         public string[] BranchRuleList{ get; set; }
 
         /// <summary>
-        /// 合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。
+        /// <p>合并请求动作标识，最多 20 个；监听 merge_request 时必填，如 open、merge。</p>
         /// </summary>
         [JsonProperty("MRActionList")]
         public string[] MRActionList{ get; set; }
+
+        /// <summary>
+        /// <p>项目名称</p>
+        /// </summary>
+        [JsonProperty("ProjectName")]
+        public string ProjectName{ get; set; }
 
 
         /// <summary>
@@ -58,6 +64,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "ProjectId", this.ProjectId);
             this.SetParamArraySimple(map, prefix + "BranchRuleList.", this.BranchRuleList);
             this.SetParamArraySimple(map, prefix + "MRActionList.", this.MRActionList);
+            this.SetParamSimple(map, prefix + "ProjectName", this.ProjectName);
         }
     }
 }

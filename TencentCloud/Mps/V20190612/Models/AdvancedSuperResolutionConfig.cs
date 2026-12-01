@@ -25,70 +25,55 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 能力配置开关，可选值：
-        /// <li>ON：开启；</li>
-        /// <li>OFF：关闭。</li>
-        /// 默认值：ON。
+        /// <p>能力配置开关，可选值：</p><li>ON：开启；</li><li>OFF：关闭。</li>默认值：ON。
         /// </summary>
         [JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
-        /// 类型，可选值：
-        /// <li>standard：通用超分</li>
-        /// <li>super：高级超分super版。</li>
-        /// <li>ultra：高级超分ultra版。</li>
-        /// 默认值：standard。
+        /// <p>高级超分类型。</p><p>枚举值：</p><ul><li>standard： 通用超分</li><li>super： 高级超分super版</li><li>ultra： 高级超分ultra版</li><li>fidelity： 高级超分fidelity版</li><li>fidelity_v2： 高级超分fidelity_v2版</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// 输出图片模式，默认percent。
-        /// <li> aspect: 超分至指定宽高的较大矩形。</li>
-        /// <li> fixed: 超分至固定宽高，强制缩放。</li>
-        /// <li> percent: 超分倍率，可以为小数。</li>
+        /// <p>输出图片模式，默认percent。</p><li> aspect: 超分至指定宽高的较大矩形。</li><li> fixed: 超分至固定宽高，强制缩放。</li><li> percent: 超分倍率，可以为小数。</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
-        /// 超分倍率，可以为小数。
-        /// 注意：当Mode等于percent时使用。
+        /// <p>超分倍率，可以为小数。<br>注意：当Mode等于percent时使用。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Percent")]
         public float? Percent{ get; set; }
 
         /// <summary>
-        /// 目标图片宽度，不能超过4096。
-        /// 注意：当Mode等于aspect或fixed时，优先使用此配置。
+        /// <p>目标图片宽度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
-        /// 目标图片高度，不能超过4096。
-        /// 注意：当Mode等于aspect或fixed时，优先使用此配置。
+        /// <p>目标图片高度，不能超过4096。<br>注意：当Mode等于aspect或fixed时，优先使用此配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
-        /// 目标图片长边长度，不能超过4096。
-        /// 注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+        /// <p>目标图片长边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("LongSide")]
         public long? LongSide{ get; set; }
 
         /// <summary>
-        /// 目标图片短边长度，不能超过4096。
-        /// 注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。
+        /// <p>目标图片短边长度，不能超过4096。<br>注意：当Mode等于aspect或fixed，且未配置Width和Height字段时使用此配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ShortSide")]

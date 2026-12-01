@@ -25,13 +25,13 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
     {
         
         /// <summary>
-        /// 规则总数量
+        /// <p>规则总数量</p>
         /// </summary>
         [JsonProperty("TotalCnt")]
         public long? TotalCnt{ get; set; }
 
         /// <summary>
-        /// 规则列表
+        /// <p>规则列表</p>
         /// </summary>
         [JsonProperty("Rules")]
         public TopicRuleInfo[] Rules{ get; set; }

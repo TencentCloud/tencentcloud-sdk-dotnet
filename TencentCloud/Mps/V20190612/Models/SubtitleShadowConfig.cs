@@ -25,31 +25,31 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 文字阴影配置开关，0关闭，1开启，默认0
+        /// <p>文字阴影配置开关，0关闭，1开启，默认0</p>
         /// </summary>
         [JsonProperty("SubtitleShadowConfigSwitch")]
         public long? SubtitleShadowConfigSwitch{ get; set; }
 
         /// <summary>
-        /// 阴影宽度，默认单位像素，底层默认值为0，无阴影
+        /// <p>阴影宽度，默认单位像素，底层默认值为0，无阴影</p>
         /// </summary>
         [JsonProperty("ShadowWidth")]
         public float? ShadowWidth{ get; set; }
 
         /// <summary>
-        /// 阴影宽度单位， 0 像素，1百分比，默认为0，像素
+        /// <p>阴影宽度单位， 0 像素，1百分比，默认为0，像素</p>
         /// </summary>
         [JsonProperty("ShadowWidthUnit")]
         public long? ShadowWidthUnit{ get; set; }
 
         /// <summary>
-        /// 阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）
+        /// <p>阴影颜色。6位16进制RGB。不填默认黑色（有设置阴影的情况下）</p>
         /// </summary>
         [JsonProperty("ShadowColor")]
         public string ShadowColor{ get; set; }
 
         /// <summary>
-        /// 阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）
+        /// <p>阴影透明度。(0，1] 正浮点数。不填默认1，完全不透明（有设置阴影的情况下）</p>
         /// </summary>
         [JsonProperty("ShadowAlpha")]
         public float? ShadowAlpha{ get; set; }

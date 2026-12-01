@@ -25,13 +25,13 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 调用后端接口名称。
+        /// <p>调用后端接口名称。</p>
         /// </summary>
         [JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
-        /// 接口参数，具体参数格式调用时与后端协调。
+        /// <p>接口参数，具体参数格式调用时与后端协调。</p>
         /// </summary>
         [JsonProperty("FunctionArg")]
         public string FunctionArg{ get; set; }

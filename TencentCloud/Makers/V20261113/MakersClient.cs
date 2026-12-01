@@ -28,7 +28,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1544";
+       private const string sdkVersion = "SDK_NET_3.0.1547";
 
         /// <summary>
         /// Client constructor.
@@ -75,6 +75,27 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 取消 Pending 或 Process 状态的部署。
+        /// </summary>
+        /// <param name="req"><see cref="CancelDeploymentRequest"/></param>
+        /// <returns><see cref="CancelDeploymentResponse"/></returns>
+        public Task<CancelDeploymentResponse> CancelDeployment(CancelDeploymentRequest req)
+        {
+            return InternalRequestAsync<CancelDeploymentResponse>(req, "CancelDeployment");
+        }
+
+        /// <summary>
+        /// 取消 Pending 或 Process 状态的部署。
+        /// </summary>
+        /// <param name="req"><see cref="CancelDeploymentRequest"/></param>
+        /// <returns><see cref="CancelDeploymentResponse"/></returns>
+        public CancelDeploymentResponse CancelDeploymentSync(CancelDeploymentRequest req)
+        {
+            return InternalRequestAsync<CancelDeploymentResponse>(req, "CancelDeployment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 创建部署。上传制品时 ViaMeta 和 Provider 传 Upload，TempBucketPath 传已上传对象的路径。
         /// </summary>
         /// <param name="req"><see cref="CreateDeploymentRequest"/></param>
@@ -113,6 +134,27 @@ namespace TencentCloud.Makers.V20261113
         public CreateProjectResponse CreateProjectSync(CreateProjectRequest req)
         {
             return InternalRequestAsync<CreateProjectResponse>(req, "CreateProject")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 为租户签发子 API Token（Type 为 tenant）。子 Token 只能访问 TenantId 相同的项目。同一租户只有一个子 Token，再次签发会按新的 Expired 续期并返回同一个 Token。可用 DeleteTokens 接口按 TenantId 删除。
+        /// </summary>
+        /// <param name="req"><see cref="CreateTenantTokenRequest"/></param>
+        /// <returns><see cref="CreateTenantTokenResponse"/></returns>
+        public Task<CreateTenantTokenResponse> CreateTenantToken(CreateTenantTokenRequest req)
+        {
+            return InternalRequestAsync<CreateTenantTokenResponse>(req, "CreateTenantToken");
+        }
+
+        /// <summary>
+        /// 为租户签发子 API Token（Type 为 tenant）。子 Token 只能访问 TenantId 相同的项目。同一租户只有一个子 Token，再次签发会按新的 Expired 续期并返回同一个 Token。可用 DeleteTokens 接口按 TenantId 删除。
+        /// </summary>
+        /// <param name="req"><see cref="CreateTenantTokenRequest"/></param>
+        /// <returns><see cref="CreateTenantTokenResponse"/></returns>
+        public CreateTenantTokenResponse CreateTenantTokenSync(CreateTenantTokenRequest req)
+        {
+            return InternalRequestAsync<CreateTenantTokenResponse>(req, "CreateTenantToken")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -197,6 +239,27 @@ namespace TencentCloud.Makers.V20261113
         public DeleteProjectEnvsResponse DeleteProjectEnvsSync(DeleteProjectEnvsRequest req)
         {
             return InternalRequestAsync<DeleteProjectEnvsResponse>(req, "DeleteProjectEnvs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 按 TokenId 删除 API Token，或按 TenantId 作废该租户下的全部子 Token。TokenIds、TenantId 至少传一个。没有匹配的 Token 时返回 FailedOperation。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteTokensRequest"/></param>
+        /// <returns><see cref="DeleteTokensResponse"/></returns>
+        public Task<DeleteTokensResponse> DeleteTokens(DeleteTokensRequest req)
+        {
+            return InternalRequestAsync<DeleteTokensResponse>(req, "DeleteTokens");
+        }
+
+        /// <summary>
+        /// 按 TokenId 删除 API Token，或按 TenantId 作废该租户下的全部子 Token。TokenIds、TenantId 至少传一个。没有匹配的 Token 时返回 FailedOperation。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteTokensRequest"/></param>
+        /// <returns><see cref="DeleteTokensResponse"/></returns>
+        public DeleteTokensResponse DeleteTokensSync(DeleteTokensRequest req)
+        {
+            return InternalRequestAsync<DeleteTokensResponse>(req, "DeleteTokens")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -407,6 +470,27 @@ namespace TencentCloud.Makers.V20261113
         public ModifyZoneCustomDomainEnvResponse ModifyZoneCustomDomainEnvSync(ModifyZoneCustomDomainEnvRequest req)
         {
             return InternalRequestAsync<ModifyZoneCustomDomainEnvResponse>(req, "ModifyZoneCustomDomainEnv")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 把生产环境切到指定的历史部署：预设域名和 Production 自定义域名指向它，并设为当前生产版本。只能切到 Env 为 Production 且 Status 为 Success 的部署，否则返回 ResourceNotFound。
+        /// </summary>
+        /// <param name="req"><see cref="RevertDeploymentRequest"/></param>
+        /// <returns><see cref="RevertDeploymentResponse"/></returns>
+        public Task<RevertDeploymentResponse> RevertDeployment(RevertDeploymentRequest req)
+        {
+            return InternalRequestAsync<RevertDeploymentResponse>(req, "RevertDeployment");
+        }
+
+        /// <summary>
+        /// 把生产环境切到指定的历史部署：预设域名和 Production 自定义域名指向它，并设为当前生产版本。只能切到 Env 为 Production 且 Status 为 Success 的部署，否则返回 ResourceNotFound。
+        /// </summary>
+        /// <param name="req"><see cref="RevertDeploymentRequest"/></param>
+        /// <returns><see cref="RevertDeploymentResponse"/></returns>
+        public RevertDeploymentResponse RevertDeploymentSync(RevertDeploymentRequest req)
+        {
+            return InternalRequestAsync<RevertDeploymentResponse>(req, "RevertDeployment")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

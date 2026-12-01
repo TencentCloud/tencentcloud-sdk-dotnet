@@ -30,6 +30,12 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [JsonProperty("AnalysisSpaceId")]
         public string AnalysisSpaceId{ get; set; }
 
+        /// <summary>
+        /// <p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
+        /// </summary>
+        [JsonProperty("PrepareStatus")]
+        public string PrepareStatus{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -37,6 +43,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "AnalysisSpaceId", this.AnalysisSpaceId);
+            this.SetParamSimple(map, prefix + "PrepareStatus", this.PrepareStatus);
         }
     }
 }

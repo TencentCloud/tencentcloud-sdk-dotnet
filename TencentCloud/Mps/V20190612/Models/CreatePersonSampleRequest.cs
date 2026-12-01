@@ -53,9 +53,7 @@ namespace TencentCloud.Mps.V20190612.Models
         public string[] FaceContents{ get; set; }
 
         /// <summary>
-        /// 素材标签
-        /// <li>数组长度限制：20 个标签；</li>
-        /// <li>单个标签长度限制：128 个字符。</li>
+        /// 素材标签<li>数组长度限制：20 个标签；</li><li>单个标签长度限制：128 个字符。</li>
         /// </summary>
         [JsonProperty("Tags")]
         public string[] Tags{ get; set; }

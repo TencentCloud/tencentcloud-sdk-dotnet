@@ -25,16 +25,22 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// 监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。
+        /// <p>监听的 TAPD 事件标识，原值传递，1 至 20 个，如 story::create、bug::update。</p>
         /// </summary>
         [JsonProperty("EventList")]
         public string[] EventList{ get; set; }
 
         /// <summary>
-        /// TAPD 项目 ID，不能为空。
+        /// <p>TAPD 项目 ID，不能为空。</p>
         /// </summary>
         [JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
+
+        /// <summary>
+        /// <p>项目名称</p>
+        /// </summary>
+        [JsonProperty("ProjectName")]
+        public string ProjectName{ get; set; }
 
 
         /// <summary>
@@ -44,6 +50,7 @@ namespace TencentCloud.Adp.V20260520.Models
         {
             this.SetParamArraySimple(map, prefix + "EventList.", this.EventList);
             this.SetParamSimple(map, prefix + "ProjectId", this.ProjectId);
+            this.SetParamSimple(map, prefix + "ProjectName", this.ProjectName);
         }
     }
 }

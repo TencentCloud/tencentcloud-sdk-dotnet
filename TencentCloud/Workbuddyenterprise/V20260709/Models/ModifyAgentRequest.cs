@@ -25,28 +25,40 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
     {
         
         /// <summary>
-        /// Agent 业务 ID
+        /// <p>Agent 业务 ID</p>
         /// </summary>
         [JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
-        /// Agent 名称（可选，仅传递需要更新的字段）
+        /// <p>Agent 名称（可选，仅传递需要更新的字段）</p>
         /// </summary>
         [JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
-        /// Agent 描述（可选）
+        /// <p>Agent 描述（可选）</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 头像 URL（可选）
+        /// <p>头像 URL（可选）</p>
         /// </summary>
         [JsonProperty("AvatarUrl")]
         public string AvatarUrl{ get; set; }
+
+        /// <summary>
+        /// <p>agent记忆功能开关</p>
+        /// </summary>
+        [JsonProperty("MemoryEnabled")]
+        public bool? MemoryEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>agent记忆进化开关</p>
+        /// </summary>
+        [JsonProperty("MemoryEvolutionEnabled")]
+        public bool? MemoryEvolutionEnabled{ get; set; }
 
 
         /// <summary>
@@ -58,6 +70,8 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "AgentName", this.AgentName);
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamSimple(map, prefix + "AvatarUrl", this.AvatarUrl);
+            this.SetParamSimple(map, prefix + "MemoryEnabled", this.MemoryEnabled);
+            this.SetParamSimple(map, prefix + "MemoryEvolutionEnabled", this.MemoryEvolutionEnabled);
         }
     }
 }

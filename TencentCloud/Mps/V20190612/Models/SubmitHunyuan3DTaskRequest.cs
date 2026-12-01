@@ -25,6 +25,12 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
+        /// <p>指定模型特定版本号。默认使用系统当前所支持的3.1稳定版本</p><p>枚举值：</p><ul><li>3.1： 混元v3.1</li><li>3.6： 混元v3.6</li></ul>
+        /// </summary>
+        [JsonProperty("ModelVersion")]
+        public string ModelVersion{ get; set; }
+
+        /// <summary>
         /// <p>文生 3D 的提示词</p><p>入参限制：最长 1024 utf-8 字符</p>
         /// </summary>
         [JsonProperty("Prompt")]
@@ -102,6 +108,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ModelVersion", this.ModelVersion);
             this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
             this.SetParamSimple(map, prefix + "ImageUrl", this.ImageUrl);
             this.SetParamArrayObj(map, prefix + "MultiViewImages.", this.MultiViewImages);

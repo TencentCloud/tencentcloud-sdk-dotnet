@@ -25,7 +25,7 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 编排唯一表示。
+        /// <p>编排唯一标识。</p>
         /// </summary>
         [JsonProperty("ScheduleId")]
         public long? ScheduleId{ get; set; }

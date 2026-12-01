@@ -25,90 +25,88 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 工作流 ID。
+        /// <p>工作流 ID。</p>
         /// </summary>
         [JsonProperty("WorkflowId")]
         public long? WorkflowId{ get; set; }
 
         /// <summary>
-        /// 工作流名称。
+        /// <p>工作流名称。</p>
         /// </summary>
         [JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
-        /// 工作流状态，取值范围：
-        /// <li>Enabled：已启用，</li>
-        /// <li>Disabled：已禁用。</li>
+        /// <p>工作流状态，取值范围：</p><li>Enabled：已启用，</li><li>Disabled：已禁用。</li>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。
+        /// <p>工作流绑定的输入规则，当上传视频命中该规则到该对象时即触发工作流。</p>
         /// </summary>
         [JsonProperty("Trigger")]
         public WorkflowTrigger Trigger{ get; set; }
 
         /// <summary>
-        /// 媒体处理的文件输出存储位置。
+        /// <p>媒体处理的文件输出存储位置。</p>
         /// </summary>
         [JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
-        /// 媒体处理类型任务参数。
+        /// <p>媒体处理类型任务参数。</p>
         /// </summary>
         [JsonProperty("MediaProcessTask")]
         public MediaProcessTaskInput MediaProcessTask{ get; set; }
 
         /// <summary>
-        /// 视频内容审核类型任务参数。
+        /// <p>视频内容审核类型任务参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("AiContentReviewTask")]
         public AiContentReviewTaskInput AiContentReviewTask{ get; set; }
 
         /// <summary>
-        /// 视频内容分析类型任务参数。
+        /// <p>视频内容分析类型任务参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("AiAnalysisTask")]
         public AiAnalysisTaskInput AiAnalysisTask{ get; set; }
 
         /// <summary>
-        /// 视频内容识别类型任务参数。
+        /// <p>视频内容识别类型任务参数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("AiRecognitionTask")]
         public AiRecognitionTaskInput AiRecognitionTask{ get; set; }
 
         /// <summary>
-        /// 任务的事件通知信息，不填代表不获取事件通知。
+        /// <p>任务的事件通知信息，不填代表不获取事件通知。</p>
         /// </summary>
         [JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
         /// <summary>
-        /// 任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+        /// <p>任务流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
         /// </summary>
         [JsonProperty("TaskPriority")]
         public long? TaskPriority{ get; set; }
 
         /// <summary>
-        /// 媒体处理生成的文件输出的目标目录，如`/movie/201907/`。
+        /// <p>媒体处理生成的文件输出的目标目录，如<code>/movie/201907/</code>。</p>
         /// </summary>
         [JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
-        /// 工作流创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+        /// <p>工作流创建时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 工作流最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
+        /// <p>工作流最后修改时间，使用 <a href="https://cloud.tencent.com/document/product/862/37710#52">ISO 日期格式</a>。</p>
         /// </summary>
         [JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }

@@ -102,6 +102,24 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
+        /// <summary>
+        /// 健康度汇总（2026-11），用于列表页健康状态标签。
+        /// </summary>
+        [JsonProperty("Health")]
+        public AnalysisAgentHealth Health{ get; set; }
+
+        /// <summary>
+        /// <p>数据资产准备状态：READY / PREPARING / FAILED；PREPARING 时前端应禁用对话等入口</p>
+        /// </summary>
+        [JsonProperty("PrepareStatus")]
+        public string PrepareStatus{ get; set; }
+
+        /// <summary>
+        /// <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+        /// </summary>
+        [JsonProperty("PrepareError")]
+        public string PrepareError{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -120,6 +138,9 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "Avatar", this.Avatar);
             this.SetParamSimple(map, prefix + "UpdateUserUin", this.UpdateUserUin);
             this.SetParamSimple(map, prefix + "ModifyTime", this.ModifyTime);
+            this.SetParamObj(map, prefix + "Health.", this.Health);
+            this.SetParamSimple(map, prefix + "PrepareStatus", this.PrepareStatus);
+            this.SetParamSimple(map, prefix + "PrepareError", this.PrepareError);
         }
     }
 }

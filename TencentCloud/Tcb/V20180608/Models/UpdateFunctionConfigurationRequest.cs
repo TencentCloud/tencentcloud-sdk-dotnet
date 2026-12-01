@@ -138,12 +138,6 @@ namespace TencentCloud.Tcb.V20180608.Models
         [JsonProperty("IgnoreSysLog")]
         public string IgnoreSysLog{ get; set; }
 
-        /// <summary>
-        /// <p>固定IP配置</p>
-        /// </summary>
-        [JsonProperty("EipConfig")]
-        public FunctionEipConfigFixed[] EipConfig{ get; set; }
-
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -169,7 +163,6 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamSimple(map, prefix + "InitTimeout", this.InitTimeout);
             this.SetParamSimple(map, prefix + "DnsCache", this.DnsCache);
             this.SetParamSimple(map, prefix + "IgnoreSysLog", this.IgnoreSysLog);
-            this.SetParamArrayObj(map, prefix + "EipConfig.", this.EipConfig);
         }
     }
 }

@@ -108,6 +108,12 @@ namespace TencentCloud.Emr.V20190103.Models
         [JsonProperty("NodeGroupId")]
         public string NodeGroupId{ get; set; }
 
+        /// <summary>
+        /// <p>节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+        /// </summary>
+        [JsonProperty("NodeType")]
+        public string NodeType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -128,6 +134,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "ComputeResourceId", this.ComputeResourceId);
             this.SetParamSimple(map, prefix + "HardwareResourceType", this.HardwareResourceType);
             this.SetParamSimple(map, prefix + "NodeGroupId", this.NodeGroupId);
+            this.SetParamSimple(map, prefix + "NodeType", this.NodeType);
         }
     }
 }

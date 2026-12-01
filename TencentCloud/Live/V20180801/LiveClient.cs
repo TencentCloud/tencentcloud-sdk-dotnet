@@ -28,7 +28,7 @@ namespace TencentCloud.Live.V20180801
 
        private const string endpoint = "live.tencentcloudapi.com";
        private const string version = "2018-08-01";
-       private const string sdkVersion = "SDK_NET_3.0.1546";
+       private const string sdkVersion = "SDK_NET_3.0.1547";
 
         /// <summary>
         /// Client constructor.
@@ -453,6 +453,27 @@ namespace TencentCloud.Live.V20180801
         public CreateAvatarEditingLiveResponse CreateAvatarEditingLiveSync(CreateAvatarEditingLiveRequest req)
         {
             return InternalRequestAsync<CreateAvatarEditingLiveResponse>(req, "CreateAvatarEditingLive")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于创建数字人直播间。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAvatarRealtimeSessionRequest"/></param>
+        /// <returns><see cref="CreateAvatarRealtimeSessionResponse"/></returns>
+        public Task<CreateAvatarRealtimeSessionResponse> CreateAvatarRealtimeSession(CreateAvatarRealtimeSessionRequest req)
+        {
+            return InternalRequestAsync<CreateAvatarRealtimeSessionResponse>(req, "CreateAvatarRealtimeSession");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于创建数字人直播间。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAvatarRealtimeSessionRequest"/></param>
+        /// <returns><see cref="CreateAvatarRealtimeSessionResponse"/></returns>
+        public CreateAvatarRealtimeSessionResponse CreateAvatarRealtimeSessionSync(CreateAvatarRealtimeSessionRequest req)
+        {
+            return InternalRequestAsync<CreateAvatarRealtimeSessionResponse>(req, "CreateAvatarRealtimeSession")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2326,6 +2347,27 @@ namespace TencentCloud.Live.V20180801
         public DescribeAvatarEditingLiveResponse DescribeAvatarEditingLiveSync(DescribeAvatarEditingLiveRequest req)
         {
             return InternalRequestAsync<DescribeAvatarEditingLiveResponse>(req, "DescribeAvatarEditingLive")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，查询数字人直播间信息列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAvatarRealtimeSessionRequest"/></param>
+        /// <returns><see cref="DescribeAvatarRealtimeSessionResponse"/></returns>
+        public Task<DescribeAvatarRealtimeSessionResponse> DescribeAvatarRealtimeSession(DescribeAvatarRealtimeSessionRequest req)
+        {
+            return InternalRequestAsync<DescribeAvatarRealtimeSessionResponse>(req, "DescribeAvatarRealtimeSession");
+        }
+
+        /// <summary>
+        /// 调用该接口，查询数字人直播间信息列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAvatarRealtimeSessionRequest"/></param>
+        /// <returns><see cref="DescribeAvatarRealtimeSessionResponse"/></returns>
+        public DescribeAvatarRealtimeSessionResponse DescribeAvatarRealtimeSessionSync(DescribeAvatarRealtimeSessionRequest req)
+        {
+            return InternalRequestAsync<DescribeAvatarRealtimeSessionResponse>(req, "DescribeAvatarRealtimeSession")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -4949,6 +4991,27 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
+        /// 调用该接口，用于停止数字人直播间。
+        /// </summary>
+        /// <param name="req"><see cref="InterruptAvatarRealtimeRequest"/></param>
+        /// <returns><see cref="InterruptAvatarRealtimeResponse"/></returns>
+        public Task<InterruptAvatarRealtimeResponse> InterruptAvatarRealtime(InterruptAvatarRealtimeRequest req)
+        {
+            return InternalRequestAsync<InterruptAvatarRealtimeResponse>(req, "InterruptAvatarRealtime");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于停止数字人直播间。
+        /// </summary>
+        /// <param name="req"><see cref="InterruptAvatarRealtimeRequest"/></param>
+        /// <returns><see cref="InterruptAvatarRealtimeResponse"/></returns>
+        public InterruptAvatarRealtimeResponse InterruptAvatarRealtimeSync(InterruptAvatarRealtimeRequest req)
+        {
+            return InternalRequestAsync<InterruptAvatarRealtimeResponse>(req, "InterruptAvatarRealtime")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 更新关键词库信息，直播审核功能使用。
         /// </summary>
         /// <param name="req"><see cref="ModifyAuditKeywordLibRequest"/></param>
@@ -5664,6 +5727,27 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
+        /// 调用该接口，用于临时驱动数字人播报。
+        /// </summary>
+        /// <param name="req"><see cref="SendAvatarRealtimeTextRequest"/></param>
+        /// <returns><see cref="SendAvatarRealtimeTextResponse"/></returns>
+        public Task<SendAvatarRealtimeTextResponse> SendAvatarRealtimeText(SendAvatarRealtimeTextRequest req)
+        {
+            return InternalRequestAsync<SendAvatarRealtimeTextResponse>(req, "SendAvatarRealtimeText");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于临时驱动数字人播报。
+        /// </summary>
+        /// <param name="req"><see cref="SendAvatarRealtimeTextRequest"/></param>
+        /// <returns><see cref="SendAvatarRealtimeTextResponse"/></returns>
+        public SendAvatarRealtimeTextResponse SendAvatarRealtimeTextSync(SendAvatarRealtimeTextRequest req)
+        {
+            return InternalRequestAsync<SendAvatarRealtimeTextResponse>(req, "SendAvatarRealtimeText")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 使用该接口发送云端特效到线上正活跃的直播流，观众可在播放端看到特效从直播流画面中展示。
         /// </summary>
         /// <param name="req"><see cref="SendLiveCloudEffectRequest"/></param>
@@ -5807,6 +5891,27 @@ namespace TencentCloud.Live.V20180801
         public StopAvatarEditingLiveResponse StopAvatarEditingLiveSync(StopAvatarEditingLiveRequest req)
         {
             return InternalRequestAsync<StopAvatarEditingLiveResponse>(req, "StopAvatarEditingLive")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于停止数字人直播间。
+        /// </summary>
+        /// <param name="req"><see cref="StopAvatarRealtimeSessionRequest"/></param>
+        /// <returns><see cref="StopAvatarRealtimeSessionResponse"/></returns>
+        public Task<StopAvatarRealtimeSessionResponse> StopAvatarRealtimeSession(StopAvatarRealtimeSessionRequest req)
+        {
+            return InternalRequestAsync<StopAvatarRealtimeSessionResponse>(req, "StopAvatarRealtimeSession");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于停止数字人直播间。
+        /// </summary>
+        /// <param name="req"><see cref="StopAvatarRealtimeSessionRequest"/></param>
+        /// <returns><see cref="StopAvatarRealtimeSessionResponse"/></returns>
+        public StopAvatarRealtimeSessionResponse StopAvatarRealtimeSessionSync(StopAvatarRealtimeSessionRequest req)
+        {
+            return InternalRequestAsync<StopAvatarRealtimeSessionResponse>(req, "StopAvatarRealtimeSession")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -6019,6 +6124,27 @@ namespace TencentCloud.Live.V20180801
         public SwitchAvatarEditingSceneResponse SwitchAvatarEditingSceneSync(SwitchAvatarEditingSceneRequest req)
         {
             return InternalRequestAsync<SwitchAvatarEditingSceneResponse>(req, "SwitchAvatarEditingScene")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于临时驱动数字人播报。
+        /// </summary>
+        /// <param name="req"><see cref="SwitchAvatarRealtimePromptRequest"/></param>
+        /// <returns><see cref="SwitchAvatarRealtimePromptResponse"/></returns>
+        public Task<SwitchAvatarRealtimePromptResponse> SwitchAvatarRealtimePrompt(SwitchAvatarRealtimePromptRequest req)
+        {
+            return InternalRequestAsync<SwitchAvatarRealtimePromptResponse>(req, "SwitchAvatarRealtimePrompt");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于临时驱动数字人播报。
+        /// </summary>
+        /// <param name="req"><see cref="SwitchAvatarRealtimePromptRequest"/></param>
+        /// <returns><see cref="SwitchAvatarRealtimePromptResponse"/></returns>
+        public SwitchAvatarRealtimePromptResponse SwitchAvatarRealtimePromptSync(SwitchAvatarRealtimePromptRequest req)
+        {
+            return InternalRequestAsync<SwitchAvatarRealtimePromptResponse>(req, "SwitchAvatarRealtimePrompt")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

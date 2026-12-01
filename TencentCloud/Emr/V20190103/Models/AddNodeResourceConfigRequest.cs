@@ -25,64 +25,70 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 集群实例Id
+        /// <p>集群实例Id</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 节点类型 CORE TASK ROUTER
+        /// <p>节点类型 CORE TASK ROUTER</p>
         /// </summary>
         [JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
-        /// 资源详情
+        /// <p>资源详情</p>
         /// </summary>
         [JsonProperty("ResourceConfig")]
         public Resource ResourceConfig{ get; set; }
 
         /// <summary>
-        /// 付费模式
+        /// <p>付费模式</p>
         /// </summary>
         [JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
-        /// 是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置
+        /// <p>是否默认配置,DEFAULT,BACKUP,不填默认不是默认配置</p>
         /// </summary>
         [JsonProperty("IsDefault")]
         public string IsDefault{ get; set; }
 
         /// <summary>
-        /// 地域ID
+        /// <p>地域ID</p>
         /// </summary>
         [JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
-        /// 添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数
+        /// <p>添加多个规格时，第1个规格详情在ResourceConfig参数，第2-n个在MultipleResourceConfig参数</p>
         /// </summary>
         [JsonProperty("MultipleResourceConfig")]
         public Resource[] MultipleResourceConfig{ get; set; }
 
         /// <summary>
-        /// 类型为ComputeResource和EMR以及默认，默认为EMR
+        /// <p>类型为ComputeResource和EMR以及默认，默认为EMR</p>
         /// </summary>
         [JsonProperty("ResourceBaseType")]
         public string ResourceBaseType{ get; set; }
 
         /// <summary>
-        /// 计算资源id
+        /// <p>计算资源id</p>
         /// </summary>
         [JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
         /// <summary>
-        /// 硬件类型
+        /// <p>硬件类型</p>
         /// </summary>
         [JsonProperty("HardwareResourceType")]
         public string HardwareResourceType{ get; set; }
+
+        /// <summary>
+        /// <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
+        /// </summary>
+        [JsonProperty("NodeType")]
+        public string NodeType{ get; set; }
 
 
         /// <summary>
@@ -100,6 +106,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "ResourceBaseType", this.ResourceBaseType);
             this.SetParamSimple(map, prefix + "ComputeResourceId", this.ComputeResourceId);
             this.SetParamSimple(map, prefix + "HardwareResourceType", this.HardwareResourceType);
+            this.SetParamSimple(map, prefix + "NodeType", this.NodeType);
         }
     }
 }

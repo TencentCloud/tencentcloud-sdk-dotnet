@@ -90,6 +90,12 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
+        /// <summary>
+        /// <p>分析报告偏好（可选）：TRACEABLE=分析溯源，PRESENTATION=汇报与分享；未传表示不修改。</p>
+        /// </summary>
+        [JsonProperty("ReportStyle")]
+        public string ReportStyle{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -107,6 +113,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "WelcomeMessage", this.WelcomeMessage);
             this.SetParamSimple(map, prefix + "ShowSql", this.ShowSql);
             this.SetParamSimple(map, prefix + "Avatar", this.Avatar);
+            this.SetParamSimple(map, prefix + "ReportStyle", this.ReportStyle);
         }
     }
 }

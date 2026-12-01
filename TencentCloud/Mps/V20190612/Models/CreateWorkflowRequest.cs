@@ -25,62 +25,61 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 工作流名称，最多128字符。同一个用户该名称唯一。
+        /// <p>工作流名称，最多128字符。同一个用户该名称唯一。</p>
         /// </summary>
         [JsonProperty("WorkflowName")]
         public string WorkflowName{ get; set; }
 
         /// <summary>
-        /// 工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。
+        /// <p>工作流绑定的触发规则，当上传视频命中该规则到该对象时即触发工作流。</p>
         /// </summary>
         [JsonProperty("Trigger")]
         public WorkflowTrigger Trigger{ get; set; }
 
         /// <summary>
-        /// 媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。
+        /// <p>媒体处理的文件输出存储位置。不填则继承 Trigger 中的存储位置。</p>
         /// </summary>
         [JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
-        /// 媒体处理生成的文件输出的目标目录，必选以 / 开头和结尾，如`/movie/201907/`。
-        /// 如果不填，表示与触发文件所在的目录一致。
+        /// <p>媒体处理生成的文件输出的目标目录，必须以 / 开头和结尾。如<code>/movie/201907/</code>。<br>如果不填，表示与触发文件所在的目录一致。</p>
         /// </summary>
         [JsonProperty("OutputDir")]
         public string OutputDir{ get; set; }
 
         /// <summary>
-        /// 媒体处理类型任务参数。
+        /// <p>媒体处理类型任务参数。</p>
         /// </summary>
         [JsonProperty("MediaProcessTask")]
         public MediaProcessTaskInput MediaProcessTask{ get; set; }
 
         /// <summary>
-        /// 视频内容审核类型任务参数。
+        /// <p>视频内容审核类型任务参数。</p>
         /// </summary>
         [JsonProperty("AiContentReviewTask")]
         public AiContentReviewTaskInput AiContentReviewTask{ get; set; }
 
         /// <summary>
-        /// 视频内容分析类型任务参数。
+        /// <p>视频内容分析类型任务参数。</p>
         /// </summary>
         [JsonProperty("AiAnalysisTask")]
         public AiAnalysisTaskInput AiAnalysisTask{ get; set; }
 
         /// <summary>
-        /// 视频内容识别类型任务参数。
+        /// <p>视频内容识别类型任务参数。</p>
         /// </summary>
         [JsonProperty("AiRecognitionTask")]
         public AiRecognitionTaskInput AiRecognitionTask{ get; set; }
 
         /// <summary>
-        /// 任务的事件通知配置，不填代表不获取事件通知。
+        /// <p>任务的事件通知配置，不填代表不获取事件通知。</p>
         /// </summary>
         [JsonProperty("TaskNotifyConfig")]
         public TaskNotifyConfig TaskNotifyConfig{ get; set; }
 
         /// <summary>
-        /// 工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。
+        /// <p>工作流的优先级，数值越大优先级越高，取值范围是 -10 到 10，不填代表 0。</p>
         /// </summary>
         [JsonProperty("TaskPriority")]
         public long? TaskPriority{ get; set; }

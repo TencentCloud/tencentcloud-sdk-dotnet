@@ -37,6 +37,12 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string ModelId{ get; set; }
 
         /// <summary>
+        /// <p>服务类型。取值：TEXT_GENERATION（文本生成）、IMAGE_GENERATION（图片生成）、VIDEO_GENERATION（视频生成）。</p>
+        /// </summary>
+        [JsonProperty("ServiceType")]
+        public string ServiceType{ get; set; }
+
+        /// <summary>
         /// <p>计费方式。取值：FREE（免费体验）、TOKEN（按 Token 计费）、TPM（TPM 保障）、COMPUTE_UNIT（按算力单元计费）。</p>
         /// </summary>
         [JsonProperty("ChargeType")]
@@ -74,6 +80,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         {
             this.SetParamSimple(map, prefix + "EndpointName", this.EndpointName);
             this.SetParamSimple(map, prefix + "ModelId", this.ModelId);
+            this.SetParamSimple(map, prefix + "ServiceType", this.ServiceType);
             this.SetParamSimple(map, prefix + "ChargeType", this.ChargeType);
             this.SetParamSimple(map, prefix + "RPM", this.RPM);
             this.SetParamSimple(map, prefix + "TPM", this.TPM);

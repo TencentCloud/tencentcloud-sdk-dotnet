@@ -43,13 +43,13 @@ namespace TencentCloud.Csip.V20221121.Models
         public string AlertId{ get; set; }
 
         /// <summary>
-        /// <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API）</p>
+        /// <p>告警大类（英文枚举：VIRUS_TROJAN/ABNORMAL_LOGIN/HOST_BEHAVIOR/NETWORK_BEHAVIOR/LINK_ENGINE/K8S_API/APP_PROTECTION）</p><p>枚举值：</p><ul><li>VIRUS_TROJAN： 病毒木马</li><li>ABNORMAL_LOGIN： 异常登录</li><li>HOST_BEHAVIOR： 主机行为</li><li>NETWORK_BEHAVIOR： 网络行为</li><li>AI_LINK_ENGINE： 多行为攻击</li><li>K8S_API： K8s API 异常请求</li><li>APP_PROTECTION： 应用防护</li></ul>
         /// </summary>
         [JsonProperty("AlertCategory")]
         public string AlertCategory{ get; set; }
 
         /// <summary>
-        /// <p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK）</p>
+        /// <p>告警子类型（英文枚举：MALWARE_FILE/MALWARE_PROCESS/RISK_LOGIN/BRUTE_FORCE/DNS/BASH/PRIV_ESCALATION/REVERSE_SHELL/NET_ATTACK/VUL_DEFENCE/MEMORY_SHELL_INJECT/MEMORY_SHELL_SCAN/MULTI_BEHAVIOR_ATTACK/ABNORMAL_K8S_API_REQUEST）</p><p>枚举值：</p><ul><li>MALWARE_FILE： 恶意文件</li><li>MALWARE_PROCESS： 恶意进程</li><li>RISK_LOGIN： 异常登录</li><li>BRUTE_FORCE： 密码破解</li><li>MALICIOUS_REQUEST： 恶意请求</li><li>HIGH_RISK_COMMAND： 高危命令</li><li>PRIVILEGE_ESCALATION： 本地提权</li><li>REVERSE_SHELL： 反弹Shell</li><li>NETWORK_ATTACK： 网络攻击</li><li>VUL_DEFENSE： 漏洞防御</li><li>MEMORY_SHELL_INJECT： 内存马注入</li><li>MEMORY_SHELL_SCAN： 内存马扫描</li><li>MULTI_BEHAVIOR_ATTACK： 多行为攻击</li><li>ABNORMAL_K8S_API_REQUEST： K8s API 异常请求</li></ul>
         /// </summary>
         [JsonProperty("AlertSubType")]
         public string AlertSubType{ get; set; }
@@ -372,6 +372,18 @@ namespace TencentCloud.Csip.V20221121.Models
         [JsonProperty("PodUniqueId")]
         public string PodUniqueId{ get; set; }
 
+        /// <summary>
+        /// <p>应用防护漏洞名称/攻击类型</p>
+        /// </summary>
+        [JsonProperty("RaspAttackType")]
+        public string RaspAttackType{ get; set; }
+
+        /// <summary>
+        /// <p>Java 内存马类型展示名，仅 MEMORY_SHELL_SCAN返回</p>
+        /// </summary>
+        [JsonProperty("MemshellTypeName")]
+        public string MemshellTypeName{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -436,6 +448,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "PodWorkloadType", this.PodWorkloadType);
             this.SetParamSimple(map, prefix + "ClusterCaMD5", this.ClusterCaMD5);
             this.SetParamSimple(map, prefix + "PodUniqueId", this.PodUniqueId);
+            this.SetParamSimple(map, prefix + "RaspAttackType", this.RaspAttackType);
+            this.SetParamSimple(map, prefix + "MemshellTypeName", this.MemshellTypeName);
         }
     }
 }

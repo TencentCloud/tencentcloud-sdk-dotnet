@@ -90,6 +90,18 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
+        /// <summary>
+        /// <p>是否在后台准备数据资产（可选，默认 false）：true 时请求内只做参数校验，智能体置为 PREPARING 后立即返回，资源校验、写入和知识库同步在后台完成，前端轮询 GetAnalysisSpace 的 PrepareStatus；不传保持同步行为</p>
+        /// </summary>
+        [JsonProperty("AsyncPrepare")]
+        public bool? AsyncPrepare{ get; set; }
+
+        /// <summary>
+        /// <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。不传时按当前租户默认规则处理。</p>
+        /// </summary>
+        [JsonProperty("ReportStyle")]
+        public string ReportStyle{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -107,6 +119,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "HomepageImage", this.HomepageImage);
             this.SetParamSimple(map, prefix + "WelcomeMessage", this.WelcomeMessage);
             this.SetParamSimple(map, prefix + "Avatar", this.Avatar);
+            this.SetParamSimple(map, prefix + "AsyncPrepare", this.AsyncPrepare);
+            this.SetParamSimple(map, prefix + "ReportStyle", this.ReportStyle);
         }
     }
 }

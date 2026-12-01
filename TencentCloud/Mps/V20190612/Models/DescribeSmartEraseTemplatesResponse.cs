@@ -25,13 +25,13 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 符合过滤条件的记录总数。
+        /// <p>符合过滤条件的记录总数。</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
-        /// 智能擦除模板详情列表。
+        /// <p>智能擦除模板详情列表。</p>
         /// </summary>
         [JsonProperty("SmartEraseTemplateSet")]
         public SmartEraseTemplateItem[] SmartEraseTemplateSet{ get; set; }

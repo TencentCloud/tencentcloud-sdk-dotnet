@@ -25,49 +25,43 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 元素类型。取值有：
-        /// <li>Video：视频元素。</li>
-        /// <li>Audio：音频元素。</li>
-        /// <li>Image：图片元素。</li>
-        /// <li>Transition：转场元素。</li>
-        /// <li>Subtitle：字幕元素。</li>
-        /// <li>Empty：空白元素。</li>
+        /// <p>元素类型。取值有：</p><li>Video：视频元素。</li><li>Audio：音频元素。</li><li>Image：图片元素。</li><li>Transition：转场元素。</li><li>Subtitle：字幕元素。</li><li>Empty：空白元素。</li>
         /// </summary>
         [JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// 视频元素，当 Type = Video 时有效。
+        /// <p>视频元素，当 Type = Video 时有效。</p>
         /// </summary>
         [JsonProperty("Video")]
         public ComposeVideoItem Video{ get; set; }
 
         /// <summary>
-        /// 音频元素，当 Type = Audio 时有效。
+        /// <p>音频元素，当 Type = Audio 时有效。</p>
         /// </summary>
         [JsonProperty("Audio")]
         public ComposeAudioItem Audio{ get; set; }
 
         /// <summary>
-        /// 图片元素，当 Type = Image 时有效。
+        /// <p>图片元素，当 Type = Image 时有效。</p>
         /// </summary>
         [JsonProperty("Image")]
         public ComposeImageItem Image{ get; set; }
 
         /// <summary>
-        /// 转场元素，当 Type = Transition 时有效。
+        /// <p>转场元素，当 Type = Transition 时有效。</p>
         /// </summary>
         [JsonProperty("Transition")]
         public ComposeTransitionItem Transition{ get; set; }
 
         /// <summary>
-        /// 字幕元素，当 Type = Subtitle 是有效。
+        /// <p>字幕元素，当&nbsp;Type = Subtitle 时有效。</p>
         /// </summary>
         [JsonProperty("Subtitle")]
         public ComposeSubtitleItem Subtitle{ get; set; }
 
         /// <summary>
-        /// 空白元素，当 Type = Empty 时有效。用于时间轴的占位。
+        /// <p>空白元素，当 Type = Empty 时有效。用于时间轴的占位。</p>
         /// </summary>
         [JsonProperty("Empty")]
         public ComposeEmptyItem Empty{ get; set; }

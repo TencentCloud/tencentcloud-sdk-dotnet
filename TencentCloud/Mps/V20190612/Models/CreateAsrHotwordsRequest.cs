@@ -25,32 +25,31 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 0 临时热词 1 文件热词
+        /// <p>0 临时热词 1 文件热词</p>
         /// </summary>
         [JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
-        /// 热词库名称
+        /// <p>热词库名称</p>
         /// </summary>
         [JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 热词库文本，Type为 0 必选
+        /// <p>热词库文本，Type为 0 必选</p>
         /// </summary>
         [JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
-        /// 热词库文件的 base64 的内容，Type 为 1 必选
-        /// 
+        /// <p>热词库文件的 base64 的内容（可携带 data URI），Type 为 1 必选</p>
         /// </summary>
         [JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
-        /// 上传的文件名
+        /// <p>上传的文件名</p>
         /// </summary>
         [JsonProperty("FileName")]
         public string FileName{ get; set; }

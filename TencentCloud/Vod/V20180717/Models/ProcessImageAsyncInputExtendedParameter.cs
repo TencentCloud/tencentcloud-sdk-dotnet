@@ -25,10 +25,16 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// 输入模型的提示词。
+        /// <p>输入模型的提示词。</p>
         /// </summary>
         [JsonProperty("Prompts")]
         public string[] Prompts{ get; set; }
+
+        /// <summary>
+        /// <p>擦除蒙版。白色区域擦除，黑色区域保留。<br>仅在通用物体人物擦除模板中有效。</p>
+        /// </summary>
+        [JsonProperty("MaskInfo")]
+        public ImageMaskInfo MaskInfo{ get; set; }
 
 
         /// <summary>
@@ -37,6 +43,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArraySimple(map, prefix + "Prompts.", this.Prompts);
+            this.SetParamObj(map, prefix + "MaskInfo.", this.MaskInfo);
         }
     }
 }

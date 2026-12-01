@@ -48,6 +48,18 @@ namespace TencentCloud.Csip.V20221121.Models
         [JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
+        /// <summary>
+        /// <p>节点ID匹配字符串</p>
+        /// </summary>
+        [JsonProperty("NodeIDMatchString")]
+        public string NodeIDMatchString{ get; set; }
+
+        /// <summary>
+        /// <p>节点名称匹配字符串</p>
+        /// </summary>
+        [JsonProperty("NodeNameMatchString")]
+        public string NodeNameMatchString{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -58,6 +70,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "ImageNameMatchString", this.ImageNameMatchString);
             this.SetParamSimple(map, prefix + "ImageAddressMatchString", this.ImageAddressMatchString);
             this.SetParamSimple(map, prefix + "MatchType", this.MatchType);
+            this.SetParamSimple(map, prefix + "NodeIDMatchString", this.NodeIDMatchString);
+            this.SetParamSimple(map, prefix + "NodeNameMatchString", this.NodeNameMatchString);
         }
     }
 }

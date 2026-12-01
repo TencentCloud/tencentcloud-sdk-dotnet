@@ -97,7 +97,7 @@ namespace TencentCloud.Vrs.V20200824.Models
         public ulong? EnableVoiceEnhance{ get; set; }
 
         /// <summary>
-        /// <p>模型引擎，可选值：</p><ul><li><p>WXZL（默认）</p></li><li><p>YTLX_V2（新版）</p></li></ul><p>示例：YTLX_V2</p>
+        /// <p>模型引擎，可选值：- WXZL（默认）- YTLX_V2（新版）</p>
         /// </summary>
         [JsonProperty("EngineType")]
         public string EngineType{ get; set; }

@@ -28,7 +28,7 @@ namespace TencentCloud.Tokenhub.V20260322
 
        private const string endpoint = "tokenhub.tencentcloudapi.com";
        private const string version = "2026-03-22";
-       private const string sdkVersion = "SDK_NET_3.0.1546";
+       private const string sdkVersion = "SDK_NET_3.0.1547";
 
         /// <summary>
         /// Client constructor.
@@ -440,6 +440,31 @@ namespace TencentCloud.Tokenhub.V20260322
         public DescribeGlossaryEntriesResponse DescribeGlossaryEntriesSync(DescribeGlossaryEntriesRequest req)
         {
             return InternalRequestAsync<DescribeGlossaryEntriesResponse>(req, "DescribeGlossaryEntries")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询模型能力列表。
+        /// 
+        /// 支持查询所有能力或指定模型的能力列表，支持分页。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelCapabilityListRequest"/></param>
+        /// <returns><see cref="DescribeModelCapabilityListResponse"/></returns>
+        public Task<DescribeModelCapabilityListResponse> DescribeModelCapabilityList(DescribeModelCapabilityListRequest req)
+        {
+            return InternalRequestAsync<DescribeModelCapabilityListResponse>(req, "DescribeModelCapabilityList");
+        }
+
+        /// <summary>
+        /// 查询模型能力列表。
+        /// 
+        /// 支持查询所有能力或指定模型的能力列表，支持分页。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeModelCapabilityListRequest"/></param>
+        /// <returns><see cref="DescribeModelCapabilityListResponse"/></returns>
+        public DescribeModelCapabilityListResponse DescribeModelCapabilityListSync(DescribeModelCapabilityListRequest req)
+        {
+            return InternalRequestAsync<DescribeModelCapabilityListResponse>(req, "DescribeModelCapabilityList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
