@@ -25,85 +25,85 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// 语音:min
+        /// <p>语音:min</p>
         /// </summary>
         [JsonProperty("Voice")]
         public long? Voice{ get; set; }
 
         /// <summary>
-        /// 标清:min
+        /// <p>标清:min</p>
         /// </summary>
         [JsonProperty("SD")]
         public long? SD{ get; set; }
 
         /// <summary>
-        /// 高清:min
+        /// <p>高清:min</p>
         /// </summary>
         [JsonProperty("HD")]
         public long? HD{ get; set; }
 
         /// <summary>
-        /// 超高清:min
+        /// <p>超高清:min</p>
         /// </summary>
         [JsonProperty("FHD")]
         public long? FHD{ get; set; }
 
         /// <summary>
-        /// 2k:min
+        /// <p>2k:min</p>
         /// </summary>
         [JsonProperty("TwoK")]
         public long? TwoK{ get; set; }
 
         /// <summary>
-        /// 4k:min
+        /// <p>4k:min</p>
         /// </summary>
         [JsonProperty("FourK")]
         public long? FourK{ get; set; }
 
         /// <summary>
-        /// 在线时长:min 
+        /// <p>在线时长:min</p>
         /// </summary>
         [JsonProperty("Online")]
         public long? Online{ get; set; }
 
         /// <summary>
-        /// 多网标清:min
+        /// <p>多网标清:min</p>
         /// </summary>
         [JsonProperty("MultiSD")]
         public long? MultiSD{ get; set; }
 
         /// <summary>
-        /// 多网高清:min
+        /// <p>多网高清:min</p>
         /// </summary>
         [JsonProperty("MultiHD")]
         public long? MultiHD{ get; set; }
 
         /// <summary>
-        /// 多网超高清:min
+        /// <p>多网超高清:min</p>
         /// </summary>
         [JsonProperty("MultiFHD")]
         public long? MultiFHD{ get; set; }
 
         /// <summary>
-        /// 多网2k:min
+        /// <p>多网2k:min</p>
         /// </summary>
         [JsonProperty("MultiTwoK")]
         public long? MultiTwoK{ get; set; }
 
         /// <summary>
-        /// 多网4k:min
+        /// <p>多网4k:min</p>
         /// </summary>
         [JsonProperty("MultiFourK")]
         public long? MultiFourK{ get; set; }
 
         /// <summary>
-        /// 多网在线时长:min 
+        /// <p>多网在线时长:min</p>
         /// </summary>
         [JsonProperty("MultiOnline")]
         public long? MultiOnline{ get; set; }
 
         /// <summary>
-        /// 总抵扣时长:min 
+        /// <p>总抵扣时长:min</p>
         /// </summary>
         [JsonProperty("DeductDuration")]
         public long? DeductDuration{ get; set; }

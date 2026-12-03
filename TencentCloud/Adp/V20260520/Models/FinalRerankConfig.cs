@@ -25,7 +25,7 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// <p>模型名称</p>
+        /// 模型名称
         /// </summary>
         [JsonProperty("ModelName")]
         public string ModelName{ get; set; }

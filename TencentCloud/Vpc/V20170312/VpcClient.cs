@@ -28,7 +28,7 @@ namespace TencentCloud.Vpc.V20170312
 
        private const string endpoint = "vpc.tencentcloudapi.com";
        private const string version = "2017-03-12";
-       private const string sdkVersion = "SDK_NET_3.0.1542";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -6331,6 +6331,27 @@ namespace TencentCloud.Vpc.V20170312
         public DescribeVpnGatewaySslClientsResponse DescribeVpnGatewaySslClientsSync(DescribeVpnGatewaySslClientsRequest req)
         {
             return InternalRequestAsync<DescribeVpnGatewaySslClientsResponse>(req, "DescribeVpnGatewaySslClients")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口（DescribeVpnGatewaySslServerLogs）用于查询SSL-VPN-SERVER日志。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVpnGatewaySslServerLogsRequest"/></param>
+        /// <returns><see cref="DescribeVpnGatewaySslServerLogsResponse"/></returns>
+        public Task<DescribeVpnGatewaySslServerLogsResponse> DescribeVpnGatewaySslServerLogs(DescribeVpnGatewaySslServerLogsRequest req)
+        {
+            return InternalRequestAsync<DescribeVpnGatewaySslServerLogsResponse>(req, "DescribeVpnGatewaySslServerLogs");
+        }
+
+        /// <summary>
+        /// 本接口（DescribeVpnGatewaySslServerLogs）用于查询SSL-VPN-SERVER日志。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVpnGatewaySslServerLogsRequest"/></param>
+        /// <returns><see cref="DescribeVpnGatewaySslServerLogsResponse"/></returns>
+        public DescribeVpnGatewaySslServerLogsResponse DescribeVpnGatewaySslServerLogsSync(DescribeVpnGatewaySslServerLogsRequest req)
+        {
+            return InternalRequestAsync<DescribeVpnGatewaySslServerLogsResponse>(req, "DescribeVpnGatewaySslServerLogs")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -25,13 +25,13 @@ namespace TencentCloud.Mqtt.V20240516.Models
     {
         
         /// <summary>
-        /// 总数
+        /// <p>总数</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// 设备证书列表
+        /// <p>设备证书列表</p>
         /// </summary>
         [JsonProperty("Data")]
         public DeviceCertificateItem[] Data{ get; set; }

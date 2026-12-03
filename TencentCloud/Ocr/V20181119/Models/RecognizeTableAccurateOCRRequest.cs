@@ -48,6 +48,12 @@ namespace TencentCloud.Ocr.V20181119.Models
         [JsonProperty("UseNewModel")]
         public bool? UseNewModel{ get; set; }
 
+        /// <summary>
+        /// <p>是否输出单元格坐标。注：仅当UseNewModel=true时支持。</p><p>默认值：false</p>
+        /// </summary>
+        [JsonProperty("EnableTableCellCoord")]
+        public bool? EnableTableCellCoord{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -58,6 +64,7 @@ namespace TencentCloud.Ocr.V20181119.Models
             this.SetParamSimple(map, prefix + "ImageUrl", this.ImageUrl);
             this.SetParamSimple(map, prefix + "PdfPageNumber", this.PdfPageNumber);
             this.SetParamSimple(map, prefix + "UseNewModel", this.UseNewModel);
+            this.SetParamSimple(map, prefix + "EnableTableCellCoord", this.EnableTableCellCoord);
         }
     }
 }

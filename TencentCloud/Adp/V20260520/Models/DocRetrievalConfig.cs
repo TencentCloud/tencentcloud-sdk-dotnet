@@ -25,19 +25,19 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// <p>置信度阈值</p>
+        /// 置信度阈值
         /// </summary>
         [JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
-        /// <p>是否启用</p>
+        /// 是否启用
         /// </summary>
         [JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
-        /// <p>返回前 N 条</p>
+        /// 返回前 N 条
         /// </summary>
         [JsonProperty("TopN")]
         public ulong? TopN{ get; set; }

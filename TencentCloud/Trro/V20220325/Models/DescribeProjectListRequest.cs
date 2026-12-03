@@ -25,13 +25,13 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// 每页返回的最大项目数量，不填默认为10
+        /// <p>每页返回的最大项目数量，不填默认为10</p>
         /// </summary>
         [JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// 当前页码，不填默认为1（首页）
+        /// <p>当前页码，不填默认为1（首页）</p>
         /// </summary>
         [JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }

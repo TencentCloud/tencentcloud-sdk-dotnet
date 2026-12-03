@@ -48,6 +48,12 @@ namespace TencentCloud.Ess.V20201111.Models
         [JsonProperty("RuleIdConfig")]
         public RuleIdConfig RuleIdConfig{ get; set; }
 
+        /// <summary>
+        /// <p>视频核身认证失败次数上限</p><p>取值范围：[1, 10]</p><p>默认值：5</p><p>&lt;1（含 0、负数）或 &gt;10 → 回落默认 5，不报错</p>
+        /// </summary>
+        [JsonProperty("VideoVerifyTimesLimit")]
+        public ulong? VideoVerifyTimesLimit{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -58,6 +64,7 @@ namespace TencentCloud.Ess.V20201111.Models
             this.SetParamArrayObj(map, prefix + "IntentionQuestions.", this.IntentionQuestions);
             this.SetParamArrayObj(map, prefix + "IntentionActions.", this.IntentionActions);
             this.SetParamObj(map, prefix + "RuleIdConfig.", this.RuleIdConfig);
+            this.SetParamSimple(map, prefix + "VideoVerifyTimesLimit", this.VideoVerifyTimesLimit);
         }
     }
 }

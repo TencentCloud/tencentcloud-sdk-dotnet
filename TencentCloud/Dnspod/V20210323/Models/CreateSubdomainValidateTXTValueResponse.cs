@@ -31,7 +31,7 @@ namespace TencentCloud.Dnspod.V20210323.Models
         public string Domain{ get; set; }
 
         /// <summary>
-        /// <p>需要添加 TXT 记录的主机记录。</p>
+        /// <p>需要添加 TXT 记录的主机记录。</p><p>新增规范参数，建议优先使用SubDomain参数</p>
         /// </summary>
         [JsonProperty("Subdomain")]
         [System.Obsolete]
@@ -62,6 +62,12 @@ namespace TencentCloud.Dnspod.V20210323.Models
         public string SubDomain{ get; set; }
 
         /// <summary>
+        /// <p>TXT 记录到期时间</p><p>参数格式：时间格式：Y-m-d H:i</p>
+        /// </summary>
+        [JsonProperty("ExpireTime")]
+        public string ExpireTime{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -79,6 +85,7 @@ namespace TencentCloud.Dnspod.V20210323.Models
             this.SetParamSimple(map, prefix + "Value", this.Value);
             this.SetParamSimple(map, prefix + "ParentDomain", this.ParentDomain);
             this.SetParamSimple(map, prefix + "SubDomain", this.SubDomain);
+            this.SetParamSimple(map, prefix + "ExpireTime", this.ExpireTime);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

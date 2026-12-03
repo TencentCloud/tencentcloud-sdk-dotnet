@@ -402,6 +402,12 @@ namespace TencentCloud.Waf.V20180125.Models
         [JsonProperty("TagInfos")]
         public TagInfo[] TagInfos{ get; set; }
 
+        /// <summary>
+        /// <p>RCE QPS扩展包</p>
+        /// </summary>
+        [JsonProperty("RCEExtendPkg")]
+        public RCEExtendPkg RCEExtendPkg{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -471,6 +477,7 @@ namespace TencentCloud.Waf.V20180125.Models
             this.SetParamObj(map, prefix + "DedicatedIPPkg.", this.DedicatedIPPkg);
             this.SetParamSimple(map, prefix + "DedicatedIPCount", this.DedicatedIPCount);
             this.SetParamArrayObj(map, prefix + "TagInfos.", this.TagInfos);
+            this.SetParamObj(map, prefix + "RCEExtendPkg.", this.RCEExtendPkg);
         }
     }
 }

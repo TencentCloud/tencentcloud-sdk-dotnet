@@ -37,7 +37,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         public string DeviceCertificate{ get; set; }
 
         /// <summary>
-        /// <p>设备证书SN序列号，用于唯一标识一个设备证书</p>
+        /// <p>设备证书ID号，用于唯一标识一个设备证书</p>
         /// </summary>
         [JsonProperty("DeviceCertificateSn")]
         public string DeviceCertificateSn{ get; set; }
@@ -49,7 +49,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         public string DeviceCertificateCn{ get; set; }
 
         /// <summary>
-        /// <p>签发该证书的CA证书的序列号</p>
+        /// <p>签发该证书的CA证书的ID号</p>
         /// </summary>
         [JsonProperty("CaSn")]
         public string CaSn{ get; set; }

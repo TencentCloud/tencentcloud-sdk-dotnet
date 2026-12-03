@@ -25,13 +25,13 @@ namespace TencentCloud.Trabbit.V20230418.Models
     {
         
         /// <summary>
-        /// 返回vhost数量
+        /// <p>返回vhost数量</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// vhost详情列表
+        /// <p>vhost详情列表</p>
         /// </summary>
         [JsonProperty("VirtualHostList")]
         public RabbitMQVirtualHostInfo[] VirtualHostList{ get; set; }

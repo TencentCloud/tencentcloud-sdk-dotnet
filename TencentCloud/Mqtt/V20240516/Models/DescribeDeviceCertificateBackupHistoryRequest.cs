@@ -37,13 +37,13 @@ namespace TencentCloud.Mqtt.V20240516.Models
         public string Destination{ get; set; }
 
         /// <summary>
-        /// <p>CA证书的SN</p>
+        /// <p>CA证书的ID号</p>
         /// </summary>
         [JsonProperty("CaSn")]
         public string CaSn{ get; set; }
 
         /// <summary>
-        /// <p>设备证书的SN</p>
+        /// <p>设备证书的ID号</p>
         /// </summary>
         [JsonProperty("DeviceCertificateSn")]
         public string DeviceCertificateSn{ get; set; }

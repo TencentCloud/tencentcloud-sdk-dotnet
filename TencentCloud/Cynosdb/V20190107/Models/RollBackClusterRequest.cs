@@ -25,57 +25,55 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 集群ID
+        /// <p>集群ID</p>
         /// </summary>
         [JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// 回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档
+        /// <p>回档策略 timeRollback-按时间点回档 snapRollback-按备份文件回档</p>
         /// </summary>
         [JsonProperty("RollbackStrategy")]
         public string RollbackStrategy{ get; set; }
 
         /// <summary>
-        /// 备份文件ID。
-        /// 回档策略为按备份文件回档时必填。
+        /// <p>备份文件ID。<br>回档策略为按备份文件回档时必填。</p>
         /// </summary>
         [JsonProperty("RollbackId")]
         public ulong? RollbackId{ get; set; }
 
         /// <summary>
-        /// 期望回档时间。
-        /// 回档策略为timeRollback按时间点回档时必填。
+        /// <p>期望回档时间。<br>回档策略为timeRollback按时间点回档时必填。</p>
         /// </summary>
         [JsonProperty("ExpectTime")]
         public string ExpectTime{ get; set; }
 
         /// <summary>
-        /// 期望阈值（已废弃）
+        /// <p>期望阈值（已废弃）</p>
         /// </summary>
         [JsonProperty("ExpectTimeThresh")]
         public ulong? ExpectTimeThresh{ get; set; }
 
         /// <summary>
-        /// 回档数据库列表
+        /// <p>回档数据库列表</p>
         /// </summary>
         [JsonProperty("RollbackDatabases")]
         public RollbackDatabase[] RollbackDatabases{ get; set; }
 
         /// <summary>
-        /// 回档数据库表列表
+        /// <p>回档数据库表列表</p>
         /// </summary>
         [JsonProperty("RollbackTables")]
         public RollbackTable[] RollbackTables{ get; set; }
 
         /// <summary>
-        /// 按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）
+        /// <p>按时间点回档模式，full: 普通; db: 快速; table: 极速  （默认是普通）</p>
         /// </summary>
         [JsonProperty("RollbackMode")]
         public string RollbackMode{ get; set; }
 
         /// <summary>
-        /// 保险箱id
+        /// <p>保险箱id</p>
         /// </summary>
         [JsonProperty("VaultId")]
         public string VaultId{ get; set; }

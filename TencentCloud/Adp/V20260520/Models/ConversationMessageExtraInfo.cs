@@ -91,6 +91,12 @@ namespace TencentCloud.Adp.V20260520.Models
         public bool? CanRate{ get; set; }
 
         /// <summary>
+        /// <p>命令执行信息</p>
+        /// </summary>
+        [JsonProperty("CommandExecutionInfo")]
+        public CommandExecutionInfo[] CommandExecutionInfo{ get; set; }
+
+        /// <summary>
         /// <p>消息处理开始时间戳（毫秒）</p>
         /// </summary>
         [JsonProperty("EndTime")]
@@ -107,6 +113,18 @@ namespace TencentCloud.Adp.V20260520.Models
         /// </summary>
         [JsonProperty("IsModelGenerated")]
         public bool? IsModelGenerated{ get; set; }
+
+        /// <summary>
+        /// <p>是否是子 Agent 的消息</p>
+        /// </summary>
+        [JsonProperty("IsSubAgent")]
+        public bool? IsSubAgent{ get; set; }
+
+        /// <summary>
+        /// <p>是否是 Agent Team 模式下的 teammate 成员</p>
+        /// </summary>
+        [JsonProperty("IsTeammate")]
+        public bool? IsTeammate{ get; set; }
 
         /// <summary>
         /// <p>用户反馈标签列表</p>
@@ -133,22 +151,10 @@ namespace TencentCloud.Adp.V20260520.Models
         public string SubAgentRunId{ get; set; }
 
         /// <summary>
-        /// <p>是否是子 Agent 的消息</p>
-        /// </summary>
-        [JsonProperty("IsSubAgent")]
-        public bool? IsSubAgent{ get; set; }
-
-        /// <summary>
         /// <p>子 Agent 线程 ID</p>
         /// </summary>
         [JsonProperty("SubAgentThreadId")]
         public string SubAgentThreadId{ get; set; }
-
-        /// <summary>
-        /// <p>是否是 Agent Team 模式下的 teammate 成员</p>
-        /// </summary>
-        [JsonProperty("IsTeammate")]
-        public bool? IsTeammate{ get; set; }
 
         /// <summary>
         /// <p>Agent Team 模式下的 teammate 名称</p>
@@ -161,6 +167,12 @@ namespace TencentCloud.Adp.V20260520.Models
         /// </summary>
         [JsonProperty("WorkflowNodeName")]
         public string WorkflowNodeName{ get; set; }
+
+        /// <summary>
+        /// <p>工具描述</p>
+        /// </summary>
+        [JsonProperty("ToolDescription")]
+        public string ToolDescription{ get; set; }
 
 
         /// <summary>
@@ -179,18 +191,20 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "TraceId", this.TraceId);
             this.SetParamSimple(map, prefix + "CanFeedback", this.CanFeedback);
             this.SetParamSimple(map, prefix + "CanRate", this.CanRate);
+            this.SetParamArrayObj(map, prefix + "CommandExecutionInfo.", this.CommandExecutionInfo);
             this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
             this.SetParamSimple(map, prefix + "HasRead", this.HasRead);
             this.SetParamSimple(map, prefix + "IsModelGenerated", this.IsModelGenerated);
+            this.SetParamSimple(map, prefix + "IsSubAgent", this.IsSubAgent);
+            this.SetParamSimple(map, prefix + "IsTeammate", this.IsTeammate);
             this.SetParamArraySimple(map, prefix + "ReasonList.", this.ReasonList);
             this.SetParamSimple(map, prefix + "ReplyMethod", this.ReplyMethod);
             this.SetParamSimple(map, prefix + "Score", this.Score);
             this.SetParamSimple(map, prefix + "SubAgentRunId", this.SubAgentRunId);
-            this.SetParamSimple(map, prefix + "IsSubAgent", this.IsSubAgent);
             this.SetParamSimple(map, prefix + "SubAgentThreadId", this.SubAgentThreadId);
-            this.SetParamSimple(map, prefix + "IsTeammate", this.IsTeammate);
             this.SetParamSimple(map, prefix + "TeammateName", this.TeammateName);
             this.SetParamSimple(map, prefix + "WorkflowNodeName", this.WorkflowNodeName);
+            this.SetParamSimple(map, prefix + "ToolDescription", this.ToolDescription);
         }
     }
 }

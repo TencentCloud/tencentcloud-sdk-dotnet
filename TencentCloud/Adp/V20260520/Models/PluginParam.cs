@@ -25,28 +25,35 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// 参数配置是否隐藏不可见
+        /// <p>参数配置是否隐藏不可见</p>
         /// </summary>
         [JsonProperty("IsGlobalHidden")]
         public bool? IsGlobalHidden{ get; set; }
 
         /// <summary>
-        /// 参数是否必填
+        /// <p>参数是否必填</p>
         /// </summary>
         [JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
-        /// 参数名称
+        /// <p>参数名称</p>
         /// </summary>
         [JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 参数值
+        /// <p>参数值</p>
         /// </summary>
         [JsonProperty("Value")]
         public string Value{ get; set; }
+
+        /// <summary>
+        /// <p>默认值配置</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("DefaultValueConfig")]
+        public ParamValueConfig DefaultValueConfig{ get; set; }
 
 
         /// <summary>
@@ -58,6 +65,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "IsRequired", this.IsRequired);
             this.SetParamSimple(map, prefix + "Name", this.Name);
             this.SetParamSimple(map, prefix + "Value", this.Value);
+            this.SetParamObj(map, prefix + "DefaultValueConfig.", this.DefaultValueConfig);
         }
     }
 }

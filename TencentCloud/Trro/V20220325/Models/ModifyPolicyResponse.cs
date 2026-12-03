@@ -25,13 +25,13 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// 添加关联失败的现场设备ID列表
+        /// <p>添加关联失败的现场设备ID列表</p>
         /// </summary>
         [JsonProperty("FailedInsertIds")]
         public string[] FailedInsertIds{ get; set; }
 
         /// <summary>
-        /// 解除关联失败的现场设备ID列表
+        /// <p>解除关联失败的现场设备ID列表</p>
         /// </summary>
         [JsonProperty("FailedDeleteIds")]
         public string[] FailedDeleteIds{ get; set; }

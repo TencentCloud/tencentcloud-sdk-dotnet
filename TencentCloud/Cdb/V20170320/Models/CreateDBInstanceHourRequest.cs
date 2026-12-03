@@ -300,6 +300,12 @@ namespace TencentCloud.Cdb.V20170320.Models
         [JsonProperty("AutoStrategy")]
         public AutoStrategy AutoStrategy{ get; set; }
 
+        /// <summary>
+        /// <p>支持半同步自定义降级</p>
+        /// </summary>
+        [JsonProperty("SemiSyncAutoDegrade")]
+        public bool? SemiSyncAutoDegrade{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -352,6 +358,7 @@ namespace TencentCloud.Cdb.V20170320.Models
             this.SetParamSimple(map, prefix + "DestroyProtect", this.DestroyProtect);
             this.SetParamSimple(map, prefix + "FourthZone", this.FourthZone);
             this.SetParamObj(map, prefix + "AutoStrategy.", this.AutoStrategy);
+            this.SetParamSimple(map, prefix + "SemiSyncAutoDegrade", this.SemiSyncAutoDegrade);
         }
     }
 }

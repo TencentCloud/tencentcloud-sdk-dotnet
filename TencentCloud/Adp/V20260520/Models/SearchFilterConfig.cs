@@ -25,13 +25,13 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// <p>是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识</p>
+        /// 是否仅检索选中标签，true:仅检索带有选中标签的知识，false:同时检索带有选中标签和不带任何标签的知识
         /// </summary>
         [JsonProperty("OnlyRetrievalSelectedLabel")]
         public bool? OnlyRetrievalSelectedLabel{ get; set; }
 
         /// <summary>
-        /// <p>检索过滤</p>
+        /// 检索过滤
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("SearchFilter")]

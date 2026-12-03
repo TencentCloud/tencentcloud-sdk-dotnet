@@ -25,7 +25,7 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// <p>是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序</p>
+        /// 是否启用时效性检索，开启后检索结果会结合知识的有效时间进行排序
         /// </summary>
         [JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }

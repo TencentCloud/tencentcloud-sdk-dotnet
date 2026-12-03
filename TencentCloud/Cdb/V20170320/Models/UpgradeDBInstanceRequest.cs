@@ -150,6 +150,12 @@ namespace TencentCloud.Cdb.V20170320.Models
         [JsonProperty("FourthZone")]
         public string FourthZone{ get; set; }
 
+        /// <summary>
+        /// <p>支持半同步自定义降级</p>
+        /// </summary>
+        [JsonProperty("SemiSyncAutoDegrade")]
+        public bool? SemiSyncAutoDegrade{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -177,6 +183,7 @@ namespace TencentCloud.Cdb.V20170320.Models
             this.SetParamSimple(map, prefix + "CheckFastUpgradeReboot", this.CheckFastUpgradeReboot);
             this.SetParamSimple(map, prefix + "DataCheckSensitive", this.DataCheckSensitive);
             this.SetParamSimple(map, prefix + "FourthZone", this.FourthZone);
+            this.SetParamSimple(map, prefix + "SemiSyncAutoDegrade", this.SemiSyncAutoDegrade);
         }
     }
 }

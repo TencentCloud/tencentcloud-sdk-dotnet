@@ -91,6 +91,13 @@ namespace TencentCloud.Rum.V20210622.Models
         public string NormalizedPageUrl{ get; set; }
 
         /// <summary>
+        /// <p>来源页 URL；无来源页时省略</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("Referrer")]
+        public string Referrer{ get; set; }
+
+        /// <summary>
         /// <p>页面标题</p>
         /// </summary>
         [JsonProperty("PageTitle")]
@@ -248,6 +255,7 @@ namespace TencentCloud.Rum.V20210622.Models
             this.SetParamSimple(map, prefix + "DeviceId", this.DeviceId);
             this.SetParamSimple(map, prefix + "PageUrl", this.PageUrl);
             this.SetParamSimple(map, prefix + "NormalizedPageUrl", this.NormalizedPageUrl);
+            this.SetParamSimple(map, prefix + "Referrer", this.Referrer);
             this.SetParamSimple(map, prefix + "PageTitle", this.PageTitle);
             this.SetParamSimple(map, prefix + "Platform", this.Platform);
             this.SetParamSimple(map, prefix + "AppVersion", this.AppVersion);

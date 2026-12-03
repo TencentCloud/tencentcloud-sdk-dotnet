@@ -25,31 +25,31 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// 页码
+        /// <p>页码</p>
         /// </summary>
         [JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
-        /// 页面数量
+        /// <p>页面数量</p>
         /// </summary>
         [JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// projectId
+        /// <p>项目id</p>
         /// </summary>
         [JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// DeviceId
+        /// <p>设备id</p>
         /// </summary>
         [JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
-        /// license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
+        /// <p>license状态：0:未绑定；1:已绑定；2:已停服；3:已退费</p>
         /// </summary>
         [JsonProperty("Status")]
         public long? Status{ get; set; }

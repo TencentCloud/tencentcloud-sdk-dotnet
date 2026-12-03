@@ -28,7 +28,7 @@ namespace TencentCloud.Adp.V20260520
 
        private const string endpoint = "adp.tencentcloudapi.com";
        private const string version = "2026-05-20";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -2005,6 +2005,27 @@ namespace TencentCloud.Adp.V20260520
         public DescribeResourceSummaryResponse DescribeResourceSummarySync(DescribeResourceSummaryRequest req)
         {
             return InternalRequestAsync<DescribeResourceSummaryResponse>(req, "DescribeResourceSummary")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询账号资源详情，返回当前各项资源的配额与用量；每条用量均带资源类型（ResourceType）与计量单位（ResourceUnit），覆盖 PU、知识库存储容量、成员、共享知识库、空间、应用、云盘、专属并发、专属TPM、专属算力、应用接口QPM 等资源
+        /// </summary>
+        /// <param name="req"><see cref="DescribeResourceUsageListRequest"/></param>
+        /// <returns><see cref="DescribeResourceUsageListResponse"/></returns>
+        public Task<DescribeResourceUsageListResponse> DescribeResourceUsageList(DescribeResourceUsageListRequest req)
+        {
+            return InternalRequestAsync<DescribeResourceUsageListResponse>(req, "DescribeResourceUsageList");
+        }
+
+        /// <summary>
+        /// 查询账号资源详情，返回当前各项资源的配额与用量；每条用量均带资源类型（ResourceType）与计量单位（ResourceUnit），覆盖 PU、知识库存储容量、成员、共享知识库、空间、应用、云盘、专属并发、专属TPM、专属算力、应用接口QPM 等资源
+        /// </summary>
+        /// <param name="req"><see cref="DescribeResourceUsageListRequest"/></param>
+        /// <returns><see cref="DescribeResourceUsageListResponse"/></returns>
+        public DescribeResourceUsageListResponse DescribeResourceUsageListSync(DescribeResourceUsageListRequest req)
+        {
+            return InternalRequestAsync<DescribeResourceUsageListResponse>(req, "DescribeResourceUsageList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

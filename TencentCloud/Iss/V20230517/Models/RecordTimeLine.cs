@@ -25,22 +25,28 @@ namespace TencentCloud.Iss.V20230517.Models
     {
         
         /// <summary>
-        /// 时间片段开始时间，UTC秒数，例如：1662114146
+        /// <p>时间片段开始时间，UTC秒数，例如：1662114146</p>
         /// </summary>
         [JsonProperty("Begin")]
         public ulong? Begin{ get; set; }
 
         /// <summary>
-        /// 时间片段结束时间，UTC秒数，例如：1662114146
+        /// <p>时间片段结束时间，UTC秒数，例如：1662114146</p>
         /// </summary>
         [JsonProperty("End")]
         public ulong? End{ get; set; }
 
         /// <summary>
-        /// 对应时间片段的播放url
+        /// <p>对应时间片段的hls播放url</p>
         /// </summary>
         [JsonProperty("HlsUrl")]
         public string HlsUrl{ get; set; }
+
+        /// <summary>
+        /// <p>对应时间片段的flv播放url</p>
+        /// </summary>
+        [JsonProperty("FlvUrl")]
+        public string FlvUrl{ get; set; }
 
 
         /// <summary>
@@ -51,6 +57,7 @@ namespace TencentCloud.Iss.V20230517.Models
             this.SetParamSimple(map, prefix + "Begin", this.Begin);
             this.SetParamSimple(map, prefix + "End", this.End);
             this.SetParamSimple(map, prefix + "HlsUrl", this.HlsUrl);
+            this.SetParamSimple(map, prefix + "FlvUrl", this.FlvUrl);
         }
     }
 }

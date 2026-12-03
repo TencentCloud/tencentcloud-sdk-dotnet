@@ -25,25 +25,31 @@ namespace TencentCloud.Tione.V20211111.Models
     {
         
         /// <summary>
-        /// 存储桶
+        /// <p>存储桶</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
-        /// 所在地域
+        /// <p>所在地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// 路径列表，目前只支持单个
+        /// <p>路径列表，目前只支持单个</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Paths")]
         public string[] Paths{ get; set; }
+
+        /// <summary>
+        /// <p>COSFS 自定义挂载参数，用于覆盖 cosfs2 默认配置。</p>
+        /// </summary>
+        [JsonProperty("MountParams")]
+        public string MountParams{ get; set; }
 
 
         /// <summary>
@@ -54,6 +60,7 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "Bucket", this.Bucket);
             this.SetParamSimple(map, prefix + "Region", this.Region);
             this.SetParamArraySimple(map, prefix + "Paths.", this.Paths);
+            this.SetParamSimple(map, prefix + "MountParams", this.MountParams);
         }
     }
 }

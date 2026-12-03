@@ -217,6 +217,18 @@ namespace TencentCloud.Ess.V20201111.Models
         [JsonProperty("PinCode")]
         public string PinCode{ get; set; }
 
+        /// <summary>
+        /// <p>签署须知：签署前会弹窗让用户阅读，最长字数：500个中文字符</p>    <p>入参限制：仅在文件发起模式下生效，模板发起请在模板的签署人高级属性中配置。</p>
+        /// </summary>
+        [JsonProperty("SignInstructionContent")]
+        public string SignInstructionContent{ get; set; }
+
+        /// <summary>
+        /// <p>用于指定签署方签署合同的证书等级，<font color="red">仅个人签署方有效</font>。可传递以下值：  <ul><li><strong>BASIC</strong>：基础级（默认）；</li>  <li><strong>ADVANCED</strong>：高等级证书。</li></ul>注：  1. 企业签署方(0)、个人授权签(7)、个人PIN码签(10) 指定 ADVANCED 将被拒绝，返回「企业签署方，暂不支持高等级证书」。  2. <font color="red">合同组发起场景下，同一签署方在不同子合同中的证书等级必须一致</font>；不一致时整个合同组发起请求失败，返回「合同组中，同一个签署方，其签署证书等级要一致」。注意：不传（空字符串）与 BASIC 语义相同但会被判定为不一致，建议同一签署方在各子合同中保持写法统一。</p><p>枚举值：</p><ul><li>BASIC： 基础级证书</li><li>ADVANCED： 高等级证书</li></ul><p>默认值：BASIC</p>
+        /// </summary>
+        [JsonProperty("CertificateLevel")]
+        public string CertificateLevel{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -255,6 +267,8 @@ namespace TencentCloud.Ess.V20201111.Models
             this.SetParamSimple(map, prefix + "NotSaveContact", this.NotSaveContact);
             this.SetParamSimple(map, prefix + "ApproverEmail", this.ApproverEmail);
             this.SetParamSimple(map, prefix + "PinCode", this.PinCode);
+            this.SetParamSimple(map, prefix + "SignInstructionContent", this.SignInstructionContent);
+            this.SetParamSimple(map, prefix + "CertificateLevel", this.CertificateLevel);
         }
     }
 }

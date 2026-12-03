@@ -25,61 +25,61 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// <p>数据库检索配置</p>
+        /// 数据库检索配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DbRetrievalConfig")]
         public DBRetrievalConfig DbRetrievalConfig{ get; set; }
 
         /// <summary>
-        /// <p>文档检索配置</p>
+        /// 文档检索配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DocRetrievalConfig")]
         public DocRetrievalConfig DocRetrievalConfig{ get; set; }
 
         /// <summary>
-        /// <p>知识库 ID</p>
+        /// 知识库 ID
         /// </summary>
         [JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
-        /// <p>检索可选配置</p>
+        /// 检索可选配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("OptionConfig")]
         public RetrievalOption OptionConfig{ get; set; }
 
         /// <summary>
-        /// <p>QA 检索配置</p>
+        /// QA 检索配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("QaRetrievalConfig")]
         public QARetrievalConfig QaRetrievalConfig{ get; set; }
 
         /// <summary>
-        /// <p>rerank 配置</p>
+        /// rerank 配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("RerankConfig")]
         public RerankConfig RerankConfig{ get; set; }
 
         /// <summary>
-        /// <p>检索过滤配置</p>
+        /// 检索过滤配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("SearchFilterConfig")]
         public SearchFilterConfig SearchFilterConfig{ get; set; }
 
         /// <summary>
-        /// <p>检索策略：1=混合，2=语义，3=关键词，4=无<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></tbody></table></p>
+        /// 检索策略：1=混合，2=语义，3=关键词，4=无<table><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>SEARCH_STRATEGY_TYPE_UNKNOWN</td><td>0</td><td></td></tr><tr><td>SEARCH_STRATEGY_TYPE_MIXING</td><td>1</td><td>混合检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_SEMANTIC</td><td>2</td><td>语义检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_KEYWORD</td><td>3</td><td>关键词检索</td></tr><tr><td>SEARCH_STRATEGY_TYPE_NONE</td><td>4</td><td>无语义/向量检索</td></tr></table>
         /// </summary>
         [JsonProperty("StrategyType")]
         public long? StrategyType{ get; set; }
 
         /// <summary>
-        /// <p>text2sql 模型</p>
+        /// text2sql 模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("TextToSqlModel")]

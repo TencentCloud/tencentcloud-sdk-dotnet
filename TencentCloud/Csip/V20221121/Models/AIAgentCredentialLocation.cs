@@ -31,6 +31,12 @@ namespace TencentCloud.Csip.V20221121.Models
         public string InstanceID{ get; set; }
 
         /// <summary>
+        /// <p>实例名称</p>
+        /// </summary>
+        [JsonProperty("InstanceName")]
+        public string InstanceName{ get; set; }
+
+        /// <summary>
         /// <p>容器 ID</p>
         /// </summary>
         [JsonProperty("ContainerID")]
@@ -73,6 +79,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "InstanceID", this.InstanceID);
+            this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
             this.SetParamSimple(map, prefix + "ContainerID", this.ContainerID);
             this.SetParamSimple(map, prefix + "Path", this.Path);
             this.SetParamSimple(map, prefix + "Line", this.Line);

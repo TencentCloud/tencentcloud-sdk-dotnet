@@ -25,11 +25,18 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 图标擦除配置。
+        /// <p>图标擦除配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ImageEraseLogo")]
         public ImageEraseLogoConfig ImageEraseLogo{ get; set; }
+
+        /// <summary>
+        /// <p>通用图像物体擦除</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("ImageEraseObject")]
+        public ImageEraseObjectConfig ImageEraseObject{ get; set; }
 
 
         /// <summary>
@@ -38,6 +45,7 @@ namespace TencentCloud.Mps.V20190612.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamObj(map, prefix + "ImageEraseLogo.", this.ImageEraseLogo);
+            this.SetParamObj(map, prefix + "ImageEraseObject.", this.ImageEraseObject);
         }
     }
 }

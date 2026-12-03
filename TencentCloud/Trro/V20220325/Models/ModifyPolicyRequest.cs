@@ -25,31 +25,31 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// 修改权限配置的项目ID
+        /// <p>修改权限配置的项目ID</p>
         /// </summary>
         [JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// 修改权限配置的远端设备ID
+        /// <p>修改权限配置的远端设备ID</p>
         /// </summary>
         [JsonProperty("RemoteDeviceId")]
         public string RemoteDeviceId{ get; set; }
 
         /// <summary>
-        /// 权限修改涉及的现场设备ID数组
+        /// <p>权限修改涉及的现场设备ID数组</p>
         /// </summary>
         [JsonProperty("FieldDeviceIds")]
         public string[] FieldDeviceIds{ get; set; }
 
         /// <summary>
-        /// 修改的目标权限模式，black为黑名单，white为白名单
+        /// <p>修改的目标权限模式，black为黑名单，white为白名单</p>
         /// </summary>
         [JsonProperty("PolicyMode")]
         public string PolicyMode{ get; set; }
 
         /// <summary>
-        /// 修改模式，add为新增（添加现场设备I关联），remove为删除（解除现场设备关联），set为设置（更新现场设备关联）
+        /// <p>修改模式</p><p>枚举值：</p><ul><li>add： 新增（添加现场设备关联）</li><li>remove： 删除（解除现场设备关联）</li><li>set： 更新（更新现场设备关联）</li></ul>
         /// </summary>
         [JsonProperty("ModifyMode")]
         public string ModifyMode{ get; set; }

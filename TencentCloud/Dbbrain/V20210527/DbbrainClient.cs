@@ -28,7 +28,7 @@ namespace TencentCloud.Dbbrain.V20210527
 
        private const string endpoint = "dbbrain.tencentcloudapi.com";
        private const string version = "2021-05-27";
-       private const string sdkVersion = "SDK_NET_3.0.1537";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -449,6 +449,27 @@ namespace TencentCloud.Dbbrain.V20210527
         public CreateSqlFilterResponse CreateSqlFilterSync(CreateSqlFilterRequest req)
         {
             return InternalRequestAsync<CreateSqlFilterResponse>(req, "CreateSqlFilter")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建一个表空间数据刷新任务（扫描实例所有表空间信息，支持 MySQL 系列/MongoDB 等）。
+        /// </summary>
+        /// <param name="req"><see cref="CreateTableSpaceDataRefreshTaskV2Request"/></param>
+        /// <returns><see cref="CreateTableSpaceDataRefreshTaskV2Response"/></returns>
+        public Task<CreateTableSpaceDataRefreshTaskV2Response> CreateTableSpaceDataRefreshTaskV2(CreateTableSpaceDataRefreshTaskV2Request req)
+        {
+            return InternalRequestAsync<CreateTableSpaceDataRefreshTaskV2Response>(req, "CreateTableSpaceDataRefreshTaskV2");
+        }
+
+        /// <summary>
+        /// 创建一个表空间数据刷新任务（扫描实例所有表空间信息，支持 MySQL 系列/MongoDB 等）。
+        /// </summary>
+        /// <param name="req"><see cref="CreateTableSpaceDataRefreshTaskV2Request"/></param>
+        /// <returns><see cref="CreateTableSpaceDataRefreshTaskV2Response"/></returns>
+        public CreateTableSpaceDataRefreshTaskV2Response CreateTableSpaceDataRefreshTaskV2Sync(CreateTableSpaceDataRefreshTaskV2Request req)
+        {
+            return InternalRequestAsync<CreateTableSpaceDataRefreshTaskV2Response>(req, "CreateTableSpaceDataRefreshTaskV2")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1793,6 +1814,27 @@ namespace TencentCloud.Dbbrain.V20210527
         public DescribeSqlTemplateResponse DescribeSqlTemplateSync(DescribeSqlTemplateRequest req)
         {
             return InternalRequestAsync<DescribeSqlTemplateResponse>(req, "DescribeSqlTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询表空间数据刷新任务列表及状态。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTableSpaceDataRefreshTasksV2Request"/></param>
+        /// <returns><see cref="DescribeTableSpaceDataRefreshTasksV2Response"/></returns>
+        public Task<DescribeTableSpaceDataRefreshTasksV2Response> DescribeTableSpaceDataRefreshTasksV2(DescribeTableSpaceDataRefreshTasksV2Request req)
+        {
+            return InternalRequestAsync<DescribeTableSpaceDataRefreshTasksV2Response>(req, "DescribeTableSpaceDataRefreshTasksV2");
+        }
+
+        /// <summary>
+        /// 查询表空间数据刷新任务列表及状态。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTableSpaceDataRefreshTasksV2Request"/></param>
+        /// <returns><see cref="DescribeTableSpaceDataRefreshTasksV2Response"/></returns>
+        public DescribeTableSpaceDataRefreshTasksV2Response DescribeTableSpaceDataRefreshTasksV2Sync(DescribeTableSpaceDataRefreshTasksV2Request req)
+        {
+            return InternalRequestAsync<DescribeTableSpaceDataRefreshTasksV2Response>(req, "DescribeTableSpaceDataRefreshTasksV2")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

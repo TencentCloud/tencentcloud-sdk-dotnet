@@ -31,6 +31,12 @@ namespace TencentCloud.Csip.V20221121.Models
         public string Switch{ get; set; }
 
         /// <summary>
+        /// <p>主机自动扩容模式</p><p>枚举值：</p><ul><li>AUTO_REPURCHASE： 预付费自动加购</li><li>POSTPAY_ELASTIC： 后付费弹性</li></ul>
+        /// </summary>
+        [JsonProperty("Mode")]
+        public string Mode{ get; set; }
+
+        /// <summary>
         /// <p>扩容版本<br>枚举值：<br>PRO：专业版<br>ULTIMATE：旗舰版<br>补充说明：不传则不修改</p>
         /// </summary>
         [JsonProperty("ProtectType")]
@@ -55,6 +61,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "Switch", this.Switch);
+            this.SetParamSimple(map, prefix + "Mode", this.Mode);
             this.SetParamSimple(map, prefix + "ProtectType", this.ProtectType);
             this.SetParamSimple(map, prefix + "AssetRange", this.AssetRange);
             this.SetParamArraySimple(map, prefix + "TagIds.", this.TagIds);

@@ -186,6 +186,12 @@ namespace TencentCloud.Vpc.V20170312.Models
         [JsonProperty("ServiceLevelMode")]
         public ulong? ServiceLevelMode{ get; set; }
 
+        /// <summary>
+        /// <p>后付费计费状态</p><p>枚举值：</p><ul><li>NORMAL： 正常</li><li>ISOLATED： 隔离</li></ul>
+        /// </summary>
+        [JsonProperty("PostpaidBillingStatus")]
+        public string PostpaidBillingStatus{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -219,6 +225,7 @@ namespace TencentCloud.Vpc.V20170312.Models
             this.SetParamSimple(map, prefix + "RouteTablePolicyValueCommunityFlag", this.RouteTablePolicyValueCommunityFlag);
             this.SetParamSimple(map, prefix + "PolicyBasedRoutingFlag", this.PolicyBasedRoutingFlag);
             this.SetParamSimple(map, prefix + "ServiceLevelMode", this.ServiceLevelMode);
+            this.SetParamSimple(map, prefix + "PostpaidBillingStatus", this.PostpaidBillingStatus);
         }
     }
 }

@@ -185,6 +185,13 @@ namespace TencentCloud.Teo.V20220901.Models
         [JsonProperty("StandardDebug")]
         public StandardDebugParameters StandardDebug{ get; set; }
 
+        /// <summary>
+        /// <p>URL 规范化配置。</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("URLNormalization")]
+        public URLNormalizationParameters URLNormalization{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -214,6 +221,7 @@ namespace TencentCloud.Teo.V20220901.Models
             this.SetParamObj(map, prefix + "NetworkErrorLogging.", this.NetworkErrorLogging);
             this.SetParamObj(map, prefix + "AccelerateMainland.", this.AccelerateMainland);
             this.SetParamObj(map, prefix + "StandardDebug.", this.StandardDebug);
+            this.SetParamObj(map, prefix + "URLNormalization.", this.URLNormalization);
         }
     }
 }

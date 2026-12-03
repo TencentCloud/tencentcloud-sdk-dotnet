@@ -25,184 +25,190 @@ namespace TencentCloud.Trabbit.V20230418.Models
     {
         
         /// <summary>
-        /// 实例id
+        /// <p>实例id</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// Vhost参数
+        /// <p>Vhost参数</p>
         /// </summary>
         [JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
-        /// 队列名称
+        /// <p>队列名称</p>
         /// </summary>
         [JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
-        /// 队列类型,取值classic或quorum
+        /// <p>队列类型,取值classic或quorum</p>
         /// </summary>
         [JsonProperty("QueueType")]
         public string QueueType{ get; set; }
 
         /// <summary>
-        /// 在线消费者数量
+        /// <p>在线消费者数量</p>
         /// </summary>
         [JsonProperty("Consumers")]
         public long? Consumers{ get; set; }
 
         /// <summary>
-        /// 持久标记
+        /// <p>持久标记</p>
         /// </summary>
         [JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
-        /// 自动清除
+        /// <p>自动清除</p>
         /// </summary>
         [JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
-        /// 备注
+        /// <p>备注</p>
         /// </summary>
         [JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// MessageTTL参数,classic类型专用
+        /// <p>MessageTTL参数,classic类型专用</p>
         /// </summary>
         [JsonProperty("MessageTTL")]
         public long? MessageTTL{ get; set; }
 
         /// <summary>
-        /// AutoExpire参数
+        /// <p>AutoExpire参数</p>
         /// </summary>
         [JsonProperty("AutoExpire")]
         public long? AutoExpire{ get; set; }
 
         /// <summary>
-        /// MaxLength参数
+        /// <p>MaxLength参数</p>
         /// </summary>
         [JsonProperty("MaxLength")]
         public long? MaxLength{ get; set; }
 
         /// <summary>
-        /// MaxLengthBytes参数
+        /// <p>MaxLengthBytes参数</p>
         /// </summary>
         [JsonProperty("MaxLengthBytes")]
         public long? MaxLengthBytes{ get; set; }
 
         /// <summary>
-        /// DeliveryLimit参数,quorum类型专用
+        /// <p>DeliveryLimit参数,quorum类型专用</p>
         /// </summary>
         [JsonProperty("DeliveryLimit")]
         public long? DeliveryLimit{ get; set; }
 
         /// <summary>
-        /// OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx
+        /// <p>OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx</p>
         /// </summary>
         [JsonProperty("OverflowBehaviour")]
         public string OverflowBehaviour{ get; set; }
 
         /// <summary>
-        /// DeadLetterExchange参数
+        /// <p>DeadLetterExchange参数</p>
         /// </summary>
         [JsonProperty("DeadLetterExchange")]
         public string DeadLetterExchange{ get; set; }
 
         /// <summary>
-        /// DeadLetterRoutingKey参数
+        /// <p>DeadLetterRoutingKey参数</p>
         /// </summary>
         [JsonProperty("DeadLetterRoutingKey")]
         public string DeadLetterRoutingKey{ get; set; }
 
         /// <summary>
-        /// SingleActiveConsumer参数
+        /// <p>SingleActiveConsumer参数</p>
         /// </summary>
         [JsonProperty("SingleActiveConsumer")]
         public bool? SingleActiveConsumer{ get; set; }
 
         /// <summary>
-        /// MaximumPriority参数,classic类型专用
+        /// <p>MaximumPriority参数,classic类型专用</p>
         /// </summary>
         [JsonProperty("MaximumPriority")]
         public long? MaximumPriority{ get; set; }
 
         /// <summary>
-        /// LazyMode参数,classic类型专用
+        /// <p>LazyMode参数,classic类型专用</p>
         /// </summary>
         [JsonProperty("LazyMode")]
         public bool? LazyMode{ get; set; }
 
         /// <summary>
-        /// MasterLocator参数,classic类型专用
+        /// <p>MasterLocator参数,classic类型专用</p>
         /// </summary>
         [JsonProperty("MasterLocator")]
         public string MasterLocator{ get; set; }
 
         /// <summary>
-        /// MaxInMemoryLength参数,quorum类型专用
+        /// <p>MaxInMemoryLength参数,quorum类型专用</p>
         /// </summary>
         [JsonProperty("MaxInMemoryLength")]
         public long? MaxInMemoryLength{ get; set; }
 
         /// <summary>
-        /// MaxInMemoryBytes参数,quorum类型专用
+        /// <p>MaxInMemoryBytes参数,quorum类型专用</p>
         /// </summary>
         [JsonProperty("MaxInMemoryBytes")]
         public long? MaxInMemoryBytes{ get; set; }
 
         /// <summary>
-        /// 创建时间戳,单位秒
+        /// <p>创建时间戳,单位秒</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
-        /// 节点
+        /// <p>节点</p>
         /// </summary>
         [JsonProperty("Node")]
         public string Node{ get; set; }
 
         /// <summary>
-        /// 仲裁队列死信一致性策略
+        /// <p>仲裁队列死信一致性策略</p>
         /// </summary>
         [JsonProperty("DeadLetterStrategy")]
         public string DeadLetterStrategy{ get; set; }
 
         /// <summary>
-        /// 仲裁队列的领导者选举策略
+        /// <p>仲裁队列的领导者选举策略</p>
         /// </summary>
         [JsonProperty("QueueLeaderLocator")]
         public string QueueLeaderLocator{ get; set; }
 
         /// <summary>
-        /// 仲裁队列的初始副本组大小
+        /// <p>仲裁队列的初始副本组大小</p>
         /// </summary>
         [JsonProperty("QuorumInitialGroupSize")]
         public long? QuorumInitialGroupSize{ get; set; }
 
         /// <summary>
-        /// 是否为独占队列
+        /// <p>是否为独占队列</p>
         /// </summary>
         [JsonProperty("Exclusive")]
         public bool? Exclusive{ get; set; }
 
         /// <summary>
-        /// 生效的策略名
+        /// <p>生效的策略名</p>
         /// </summary>
         [JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
-        /// 扩展参数 key-value
+        /// <p>扩展参数 key-value</p>
         /// </summary>
         [JsonProperty("Arguments")]
         public string Arguments{ get; set; }
+
+        /// <summary>
+        /// <p>消费超时时间</p><p>单位：分</p><p>默认值：30</p>
+        /// </summary>
+        [JsonProperty("ConsumerTimeout")]
+        public long? ConsumerTimeout{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -246,6 +252,7 @@ namespace TencentCloud.Trabbit.V20230418.Models
             this.SetParamSimple(map, prefix + "Exclusive", this.Exclusive);
             this.SetParamSimple(map, prefix + "Policy", this.Policy);
             this.SetParamSimple(map, prefix + "Arguments", this.Arguments);
+            this.SetParamSimple(map, prefix + "ConsumerTimeout", this.ConsumerTimeout);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

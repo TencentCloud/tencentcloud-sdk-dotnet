@@ -42,6 +42,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [JsonProperty("Filters")]
         public EDRFilters[] Filters{ get; set; }
 
+        /// <summary>
+        /// <p>返回内容模式，可选，不传等价于 FULL</p><p>枚举值：</p><ul><li>FULL： 返回 TotalCount 与四个大类计数，全局模式另含 InstancesCount</li><li>TOTAL_ONLY： 只有 InstanceId 与 TotalCount 有值，其余计数字段恒为 0</li></ul>
+        /// </summary>
+        [JsonProperty("ResponseMode")]
+        public string ResponseMode{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -51,6 +57,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamArraySimple(map, prefix + "InstanceIds.", this.InstanceIds);
             this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
+            this.SetParamSimple(map, prefix + "ResponseMode", this.ResponseMode);
         }
     }
 }

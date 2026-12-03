@@ -70,6 +70,13 @@ namespace TencentCloud.Adp.V20260520.Models
         public ConversationFileInfo File{ get; set; }
 
         /// <summary>
+        /// <p>MCP-APP调用信息</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("McpApp")]
+        public ConversationMcpApp McpApp{ get; set; }
+
+        /// <summary>
         /// <p>选项卡列表</p>
         /// </summary>
         [JsonProperty("OptionCardList")]
@@ -160,11 +167,11 @@ namespace TencentCloud.Adp.V20260520.Models
         public string WorkflowInput{ get; set; }
 
         /// <summary>
-        /// <p>MCP-APP调用信息</p>
+        /// <p>安全输入组件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("McpApp")]
-        public ConversationMcpApp McpApp{ get; set; }
+        [JsonProperty("SecureInput")]
+        public ConversationSecureInput SecureInput{ get; set; }
 
 
         /// <summary>
@@ -179,6 +186,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "CustomVariablesData", this.CustomVariablesData);
             this.SetParamSimple(map, prefix + "EnterpriseCharts", this.EnterpriseCharts);
             this.SetParamObj(map, prefix + "File.", this.File);
+            this.SetParamObj(map, prefix + "McpApp.", this.McpApp);
             this.SetParamArraySimple(map, prefix + "OptionCardList.", this.OptionCardList);
             this.SetParamArraySimple(map, prefix + "OptionCards.", this.OptionCards);
             this.SetParamSimple(map, prefix + "OptionMode", this.OptionMode);
@@ -193,7 +201,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamObj(map, prefix + "Widget.", this.Widget);
             this.SetParamObj(map, prefix + "WidgetAction.", this.WidgetAction);
             this.SetParamSimple(map, prefix + "WorkflowInput", this.WorkflowInput);
-            this.SetParamObj(map, prefix + "McpApp.", this.McpApp);
+            this.SetParamObj(map, prefix + "SecureInput.", this.SecureInput);
         }
     }
 }

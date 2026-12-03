@@ -25,7 +25,7 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// <p>是否启用</p>
+        /// 是否启用
         /// </summary>
         [JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }

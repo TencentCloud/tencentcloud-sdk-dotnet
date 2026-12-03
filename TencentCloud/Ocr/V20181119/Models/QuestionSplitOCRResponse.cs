@@ -25,7 +25,7 @@ namespace TencentCloud.Ocr.V20181119.Models
     {
         
         /// <summary>
-        /// 检测到的文本信息
+        /// <p>检测到的文本信息</p>
         /// </summary>
         [JsonProperty("QuestionInfo")]
         public QuestionInfo[] QuestionInfo{ get; set; }

@@ -210,6 +210,12 @@ namespace TencentCloud.Cwp.V20180228.Models
         [JsonProperty("RecentLoginList")]
         public RecentLoginItem[] RecentLoginList{ get; set; }
 
+        /// <summary>
+        /// <p>机器类型</p>
+        /// </summary>
+        [JsonProperty("MachineType")]
+        public string MachineType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -247,6 +253,7 @@ namespace TencentCloud.Cwp.V20180228.Models
             this.SetParamSimple(map, prefix + "HarmDescribe", this.HarmDescribe);
             this.SetParamSimple(map, prefix + "SuggestScheme", this.SuggestScheme);
             this.SetParamArrayObj(map, prefix + "RecentLoginList.", this.RecentLoginList);
+            this.SetParamSimple(map, prefix + "MachineType", this.MachineType);
         }
     }
 }

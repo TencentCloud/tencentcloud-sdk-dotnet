@@ -28,7 +28,7 @@ namespace TencentCloud.Databuddy.V20260715
 
        private const string endpoint = "databuddy.tencentcloudapi.com";
        private const string version = "2026-07-15";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -782,6 +782,27 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
+        /// 删除语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="DeleteSemanticModelRequest"/></param>
+        /// <returns><see cref="DeleteSemanticModelResponse"/></returns>
+        public Task<DeleteSemanticModelResponse> DeleteSemanticModel(DeleteSemanticModelRequest req)
+        {
+            return InternalRequestAsync<DeleteSemanticModelResponse>(req, "DeleteSemanticModel");
+        }
+
+        /// <summary>
+        /// 删除语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="DeleteSemanticModelRequest"/></param>
+        /// <returns><see cref="DeleteSemanticModelResponse"/></returns>
+        public DeleteSemanticModelResponse DeleteSemanticModelSync(DeleteSemanticModelRequest req)
+        {
+            return InternalRequestAsync<DeleteSemanticModelResponse>(req, "DeleteSemanticModel")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除table
         /// </summary>
         /// <param name="req"><see cref="DeleteTableRequest"/></param>
@@ -925,6 +946,69 @@ namespace TencentCloud.Databuddy.V20260715
         public DeleteWorkspaceRoleResponse DeleteWorkspaceRoleSync(DeleteWorkspaceRoleRequest req)
         {
             return InternalRequestAsync<DeleteWorkspaceRoleResponse>(req, "DeleteWorkspaceRole")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 下线语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="DisableSemanticModelRequest"/></param>
+        /// <returns><see cref="DisableSemanticModelResponse"/></returns>
+        public Task<DisableSemanticModelResponse> DisableSemanticModel(DisableSemanticModelRequest req)
+        {
+            return InternalRequestAsync<DisableSemanticModelResponse>(req, "DisableSemanticModel");
+        }
+
+        /// <summary>
+        /// 下线语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="DisableSemanticModelRequest"/></param>
+        /// <returns><see cref="DisableSemanticModelResponse"/></returns>
+        public DisableSemanticModelResponse DisableSemanticModelSync(DisableSemanticModelRequest req)
+        {
+            return InternalRequestAsync<DisableSemanticModelResponse>(req, "DisableSemanticModel")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 上线语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="EnableSemanticModelRequest"/></param>
+        /// <returns><see cref="EnableSemanticModelResponse"/></returns>
+        public Task<EnableSemanticModelResponse> EnableSemanticModel(EnableSemanticModelRequest req)
+        {
+            return InternalRequestAsync<EnableSemanticModelResponse>(req, "EnableSemanticModel");
+        }
+
+        /// <summary>
+        /// 上线语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="EnableSemanticModelRequest"/></param>
+        /// <returns><see cref="EnableSemanticModelResponse"/></returns>
+        public EnableSemanticModelResponse EnableSemanticModelSync(EnableSemanticModelRequest req)
+        {
+            return InternalRequestAsync<EnableSemanticModelResponse>(req, "EnableSemanticModel")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 导出语义资产（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="ExportSemanticModelRequest"/></param>
+        /// <returns><see cref="ExportSemanticModelResponse"/></returns>
+        public Task<ExportSemanticModelResponse> ExportSemanticModel(ExportSemanticModelRequest req)
+        {
+            return InternalRequestAsync<ExportSemanticModelResponse>(req, "ExportSemanticModel");
+        }
+
+        /// <summary>
+        /// 导出语义资产（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="ExportSemanticModelRequest"/></param>
+        /// <returns><see cref="ExportSemanticModelResponse"/></returns>
+        public ExportSemanticModelResponse ExportSemanticModelSync(ExportSemanticModelRequest req)
+        {
+            return InternalRequestAsync<ExportSemanticModelResponse>(req, "ExportSemanticModel")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1217,6 +1301,27 @@ namespace TencentCloud.Databuddy.V20260715
         public GetSchemaResponse GetSchemaSync(GetSchemaRequest req)
         {
             return InternalRequestAsync<GetSchemaResponse>(req, "GetSchema")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询单个语义模型详情
+        /// </summary>
+        /// <param name="req"><see cref="GetSemanticModelRequest"/></param>
+        /// <returns><see cref="GetSemanticModelResponse"/></returns>
+        public Task<GetSemanticModelResponse> GetSemanticModel(GetSemanticModelRequest req)
+        {
+            return InternalRequestAsync<GetSemanticModelResponse>(req, "GetSemanticModel");
+        }
+
+        /// <summary>
+        /// 查询单个语义模型详情
+        /// </summary>
+        /// <param name="req"><see cref="GetSemanticModelRequest"/></param>
+        /// <returns><see cref="GetSemanticModelResponse"/></returns>
+        public GetSemanticModelResponse GetSemanticModelSync(GetSemanticModelRequest req)
+        {
+            return InternalRequestAsync<GetSemanticModelResponse>(req, "GetSemanticModel")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1912,6 +2017,27 @@ namespace TencentCloud.Databuddy.V20260715
         public ListSchemasResponse ListSchemasSync(ListSchemasRequest req)
         {
             return InternalRequestAsync<ListSchemasResponse>(req, "ListSchemas")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询语义模型列表
+        /// </summary>
+        /// <param name="req"><see cref="ListSemanticModelsRequest"/></param>
+        /// <returns><see cref="ListSemanticModelsResponse"/></returns>
+        public Task<ListSemanticModelsResponse> ListSemanticModels(ListSemanticModelsRequest req)
+        {
+            return InternalRequestAsync<ListSemanticModelsResponse>(req, "ListSemanticModels");
+        }
+
+        /// <summary>
+        /// 查询语义模型列表
+        /// </summary>
+        /// <param name="req"><see cref="ListSemanticModelsRequest"/></param>
+        /// <returns><see cref="ListSemanticModelsResponse"/></returns>
+        public ListSemanticModelsResponse ListSemanticModelsSync(ListSemanticModelsRequest req)
+        {
+            return InternalRequestAsync<ListSemanticModelsResponse>(req, "ListSemanticModels")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

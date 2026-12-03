@@ -25,37 +25,37 @@ namespace TencentCloud.Cloudaudit.V20190319.Models
     {
         
         /// <summary>
-        /// 开始时间
+        /// <p>开始时间</p>
         /// </summary>
         [JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
-        /// 结束时间
+        /// <p>结束时间</p>
         /// </summary>
         [JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
-        /// 检索条件
+        /// <p>检索条件</p>
         /// </summary>
         [JsonProperty("LookupAttributes")]
         public LookupAttribute[] LookupAttributes{ get; set; }
 
         /// <summary>
-        /// 查看更多日志的凭证
+        /// <p>查看更多日志的凭证</p>
         /// </summary>
         [JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
-        /// 返回日志的最大条数
+        /// <p>返回日志的最大条数</p>
         /// </summary>
         [JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
-        /// 操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式
+        /// <p>操作审计模式，有效值：standard | quick，其中standard是标准模式，quick是极速模式。默认为标准模式</p>
         /// </summary>
         [JsonProperty("Mode")]
         public string Mode{ get; set; }

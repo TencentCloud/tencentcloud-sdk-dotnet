@@ -28,7 +28,7 @@ namespace TencentCloud.Live.V20180801
 
        private const string endpoint = "live.tencentcloudapi.com";
        private const string version = "2018-08-01";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -1564,6 +1564,27 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
+        /// 删除字幕热词模板。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="DeleteCustomDictTemplateResponse"/></returns>
+        public Task<DeleteCustomDictTemplateResponse> DeleteCustomDictTemplate(DeleteCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteCustomDictTemplateResponse>(req, "DeleteCustomDictTemplate");
+        }
+
+        /// <summary>
+        /// 删除字幕热词模板。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCustomDictTemplateRequest"/></param>
+        /// <returns><see cref="DeleteCustomDictTemplateResponse"/></returns>
+        public DeleteCustomDictTemplateResponse DeleteCustomDictTemplateSync(DeleteCustomDictTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteCustomDictTemplateResponse>(req, "DeleteCustomDictTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 调用该接口，用于删除已有的数字人直播间里面的话术。
         /// </summary>
         /// <param name="req"><see cref="DeleteLiveAvatarCloneFigureRequest"/></param>
@@ -2114,6 +2135,27 @@ namespace TencentCloud.Live.V20180801
         public DeleteScreenshotTaskResponse DeleteScreenshotTaskSync(DeleteScreenshotTaskRequest req)
         {
             return InternalRequestAsync<DeleteScreenshotTaskResponse>(req, "DeleteScreenshotTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="DeleteSubtitleTemplateResponse"/></returns>
+        public Task<DeleteSubtitleTemplateResponse> DeleteSubtitleTemplate(DeleteSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteSubtitleTemplateResponse>(req, "DeleteSubtitleTemplate");
+        }
+
+        /// <summary>
+        /// 删除字幕模板。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteSubtitleTemplateRequest"/></param>
+        /// <returns><see cref="DeleteSubtitleTemplateResponse"/></returns>
+        public DeleteSubtitleTemplateResponse DeleteSubtitleTemplateSync(DeleteSubtitleTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteSubtitleTemplateResponse>(req, "DeleteSubtitleTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

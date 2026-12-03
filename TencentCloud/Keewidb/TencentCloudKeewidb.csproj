@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{2281582A-F103-30B1-9493-1000175F652D}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1536</VersionPrefix>
+    <VersionPrefix>3.0.1548</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -109,8 +109,12 @@
     <Compile Include="V20220308\Models\DestroyPostpaidInstanceResponse.cs" />
     <Compile Include="V20220308\Models\DestroyPrepaidInstanceRequest.cs" />
     <Compile Include="V20220308\Models\DestroyPrepaidInstanceResponse.cs" />
+    <Compile Include="V20220308\Models\DisableReplicaReadonlyRequest.cs" />
+    <Compile Include="V20220308\Models\DisableReplicaReadonlyResponse.cs" />
     <Compile Include="V20220308\Models\DisassociateSecurityGroupsRequest.cs" />
     <Compile Include="V20220308\Models\DisassociateSecurityGroupsResponse.cs" />
+    <Compile Include="V20220308\Models\EnableReplicaReadonlyRequest.cs" />
+    <Compile Include="V20220308\Models\EnableReplicaReadonlyResponse.cs" />
     <Compile Include="V20220308\Models\Inbound.cs" />
     <Compile Include="V20220308\Models\InstanceEnumParam.cs" />
     <Compile Include="V20220308\Models\InstanceInfo.cs" />

@@ -25,25 +25,25 @@ namespace TencentCloud.Cloudaudit.V20190319.Models
     {
         
         /// <summary>
-        /// 查看更多日志的凭证
+        /// <p>查看更多日志的凭证</p>
         /// </summary>
         [JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
-        /// 日志集合
+        /// <p>日志集合</p>
         /// </summary>
         [JsonProperty("Events")]
         public Event[] Events{ get; set; }
 
         /// <summary>
-        /// 日志集合是否结束
+        /// <p>日志集合是否结束</p>
         /// </summary>
         [JsonProperty("ListOver")]
         public bool? ListOver{ get; set; }
 
         /// <summary>
-        /// 数量
+        /// <p>数量</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

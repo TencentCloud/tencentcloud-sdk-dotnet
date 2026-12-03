@@ -78,6 +78,13 @@ namespace TencentCloud.Adp.V20260520.Models
         [JsonProperty("Type")]
         public long? Type{ get; set; }
 
+        /// <summary>
+        /// <p>默认值配置</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("DefaultValueConfig")]
+        public ParamValueConfig DefaultValueConfig{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -93,6 +100,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamArrayObj(map, prefix + "OneOf.", this.OneOf);
             this.SetParamArrayObj(map, prefix + "SubParams.", this.SubParams);
             this.SetParamSimple(map, prefix + "Type", this.Type);
+            this.SetParamObj(map, prefix + "DefaultValueConfig.", this.DefaultValueConfig);
         }
     }
 }

@@ -25,13 +25,13 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// license列表
+        /// <p>license列表</p>
         /// </summary>
         [JsonProperty("Licenses")]
         public License[] Licenses{ get; set; }
 
         /// <summary>
-        /// license列表项数量
+        /// <p>license列表项数量</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

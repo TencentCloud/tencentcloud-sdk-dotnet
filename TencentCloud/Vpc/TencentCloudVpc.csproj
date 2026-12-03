@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{727FCCFA-EA0F-3D6A-A79A-438B3D84555A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1542</VersionPrefix>
+    <VersionPrefix>3.0.1548</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -653,6 +653,8 @@
     <Compile Include="V20170312\Models\DescribeVpnGatewayRoutesResponse.cs" />
     <Compile Include="V20170312\Models\DescribeVpnGatewaySslClientsRequest.cs" />
     <Compile Include="V20170312\Models\DescribeVpnGatewaySslClientsResponse.cs" />
+    <Compile Include="V20170312\Models\DescribeVpnGatewaySslServerLogsRequest.cs" />
+    <Compile Include="V20170312\Models\DescribeVpnGatewaySslServerLogsResponse.cs" />
     <Compile Include="V20170312\Models\DescribeVpnGatewaySslServersRequest.cs" />
     <Compile Include="V20170312\Models\DescribeVpnGatewaySslServersResponse.cs" />
     <Compile Include="V20170312\Models\DescribeVpnGatewaysRequest.cs" />

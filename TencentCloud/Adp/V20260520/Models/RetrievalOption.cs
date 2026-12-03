@@ -25,21 +25,21 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// <p>时效性检索增强配置</p>
+        /// 时效性检索增强配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ExpirationAwareness")]
         public ExpirationAwareness ExpirationAwareness{ get; set; }
 
         /// <summary>
-        /// <p>GraphRAG配置</p>
+        /// GraphRAG配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("GraphRag")]
         public GraphRAG GraphRag{ get; set; }
 
         /// <summary>
-        /// <p>表格增强配置</p>
+        /// 表格增强配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("TableEnhancement")]

@@ -25,46 +25,58 @@ namespace TencentCloud.Trabbit.V20230418.Models
     {
         
         /// <summary>
-        /// 实例Id
+        /// <p>实例Id</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// Vhost参数
+        /// <p>Vhost参数</p>
         /// </summary>
         [JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
-        /// 队列名称
+        /// <p>队列名称</p>
         /// </summary>
         [JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
-        /// 新修改的备注
+        /// <p>新修改的备注</p>
         /// </summary>
         [JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// MessageTTL参数单位ms,classic类型专用	
+        /// <p>MessageTTL参数单位ms,classic类型专用</p>
         /// </summary>
         [JsonProperty("MessageTTL")]
         public long? MessageTTL{ get; set; }
 
         /// <summary>
-        /// DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。
+        /// <p>DeadLetterExchange参数。可将过期或被拒绝的消息投往指定的死信 exchange。</p>
         /// </summary>
         [JsonProperty("DeadLetterExchange")]
         public string DeadLetterExchange{ get; set; }
 
         /// <summary>
-        /// DeadLetterRoutingKey参数。只能包含字母、数字、"."、"-"，"@"，"_"
+        /// <p>DeadLetterRoutingKey参数。只能包含字母、数字、&quot;.&quot;、&quot;-&quot;，&quot;@&quot;，&quot;_&quot;</p>
         /// </summary>
         [JsonProperty("DeadLetterRoutingKey")]
         public string DeadLetterRoutingKey{ get; set; }
+
+        /// <summary>
+        /// <p>投递次数</p><p>取值范围：[1, 16]</p><p>默认值：16</p>
+        /// </summary>
+        [JsonProperty("DeliveryLimit")]
+        public ulong? DeliveryLimit{ get; set; }
+
+        /// <summary>
+        /// <p>消费超时时间</p><p>取值范围：[30, 720]</p><p>单位：分</p>
+        /// </summary>
+        [JsonProperty("ConsumerTimeout")]
+        public ulong? ConsumerTimeout{ get; set; }
 
 
         /// <summary>
@@ -79,6 +91,8 @@ namespace TencentCloud.Trabbit.V20230418.Models
             this.SetParamSimple(map, prefix + "MessageTTL", this.MessageTTL);
             this.SetParamSimple(map, prefix + "DeadLetterExchange", this.DeadLetterExchange);
             this.SetParamSimple(map, prefix + "DeadLetterRoutingKey", this.DeadLetterRoutingKey);
+            this.SetParamSimple(map, prefix + "DeliveryLimit", this.DeliveryLimit);
+            this.SetParamSimple(map, prefix + "ConsumerTimeout", this.ConsumerTimeout);
         }
     }
 }

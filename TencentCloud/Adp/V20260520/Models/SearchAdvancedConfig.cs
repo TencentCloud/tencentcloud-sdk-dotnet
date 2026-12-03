@@ -49,6 +49,13 @@ namespace TencentCloud.Adp.V20260520.Models
         [JsonProperty("RecallCount")]
         public ulong? RecallCount{ get; set; }
 
+        /// <summary>
+        /// <p>图谱问题分解模型</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("GraphDecomposeModel")]
+        public ModelDetailInfo GraphDecomposeModel{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -59,6 +66,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamArrayObj(map, prefix + "KbRetrievalList.", this.KbRetrievalList);
             this.SetParamSimple(map, prefix + "KnowledgeType", this.KnowledgeType);
             this.SetParamSimple(map, prefix + "RecallCount", this.RecallCount);
+            this.SetParamObj(map, prefix + "GraphDecomposeModel.", this.GraphDecomposeModel);
         }
     }
 }

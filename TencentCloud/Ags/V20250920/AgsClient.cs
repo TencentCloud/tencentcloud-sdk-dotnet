@@ -28,7 +28,7 @@ namespace TencentCloud.Ags.V20250920
 
        private const string endpoint = "ags.tencentcloudapi.com";
        private const string version = "2025-09-20";
-       private const string sdkVersion = "SDK_NET_3.0.1545";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -383,6 +383,48 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
+        /// 创建 Volume
+        /// </summary>
+        /// <param name="req"><see cref="CreateVolumeRequest"/></param>
+        /// <returns><see cref="CreateVolumeResponse"/></returns>
+        public Task<CreateVolumeResponse> CreateVolume(CreateVolumeRequest req)
+        {
+            return InternalRequestAsync<CreateVolumeResponse>(req, "CreateVolume");
+        }
+
+        /// <summary>
+        /// 创建 Volume
+        /// </summary>
+        /// <param name="req"><see cref="CreateVolumeRequest"/></param>
+        /// <returns><see cref="CreateVolumeResponse"/></returns>
+        public CreateVolumeResponse CreateVolumeSync(CreateVolumeRequest req)
+        {
+            return InternalRequestAsync<CreateVolumeResponse>(req, "CreateVolume")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建 VolumeTemplate
+        /// </summary>
+        /// <param name="req"><see cref="CreateVolumeTemplateRequest"/></param>
+        /// <returns><see cref="CreateVolumeTemplateResponse"/></returns>
+        public Task<CreateVolumeTemplateResponse> CreateVolumeTemplate(CreateVolumeTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateVolumeTemplateResponse>(req, "CreateVolumeTemplate");
+        }
+
+        /// <summary>
+        /// 创建 VolumeTemplate
+        /// </summary>
+        /// <param name="req"><see cref="CreateVolumeTemplateRequest"/></param>
+        /// <returns><see cref="CreateVolumeTemplateResponse"/></returns>
+        public CreateVolumeTemplateResponse CreateVolumeTemplateSync(CreateVolumeTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateVolumeTemplateResponse>(req, "CreateVolumeTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除API密钥。注意区别于腾讯云Secret ID Secret Key，本接口删除的是Agent Sandbox专用API key。
         /// </summary>
         /// <param name="req"><see cref="DeleteAPIKeyRequest"/></param>
@@ -614,6 +656,48 @@ namespace TencentCloud.Ags.V20250920
         public DeleteSessionSpaceResponse DeleteSessionSpaceSync(DeleteSessionSpaceRequest req)
         {
             return InternalRequestAsync<DeleteSessionSpaceResponse>(req, "DeleteSessionSpace")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除 Volume
+        /// </summary>
+        /// <param name="req"><see cref="DeleteVolumeRequest"/></param>
+        /// <returns><see cref="DeleteVolumeResponse"/></returns>
+        public Task<DeleteVolumeResponse> DeleteVolume(DeleteVolumeRequest req)
+        {
+            return InternalRequestAsync<DeleteVolumeResponse>(req, "DeleteVolume");
+        }
+
+        /// <summary>
+        /// 删除 Volume
+        /// </summary>
+        /// <param name="req"><see cref="DeleteVolumeRequest"/></param>
+        /// <returns><see cref="DeleteVolumeResponse"/></returns>
+        public DeleteVolumeResponse DeleteVolumeSync(DeleteVolumeRequest req)
+        {
+            return InternalRequestAsync<DeleteVolumeResponse>(req, "DeleteVolume")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除 VolumeTemplate
+        /// </summary>
+        /// <param name="req"><see cref="DeleteVolumeTemplateRequest"/></param>
+        /// <returns><see cref="DeleteVolumeTemplateResponse"/></returns>
+        public Task<DeleteVolumeTemplateResponse> DeleteVolumeTemplate(DeleteVolumeTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteVolumeTemplateResponse>(req, "DeleteVolumeTemplate");
+        }
+
+        /// <summary>
+        /// 删除 VolumeTemplate
+        /// </summary>
+        /// <param name="req"><see cref="DeleteVolumeTemplateRequest"/></param>
+        /// <returns><see cref="DeleteVolumeTemplateResponse"/></returns>
+        public DeleteVolumeTemplateResponse DeleteVolumeTemplateSync(DeleteVolumeTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteVolumeTemplateResponse>(req, "DeleteVolumeTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1176,6 +1260,48 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
+        /// 查询 Volume 列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVolumeListRequest"/></param>
+        /// <returns><see cref="DescribeVolumeListResponse"/></returns>
+        public Task<DescribeVolumeListResponse> DescribeVolumeList(DescribeVolumeListRequest req)
+        {
+            return InternalRequestAsync<DescribeVolumeListResponse>(req, "DescribeVolumeList");
+        }
+
+        /// <summary>
+        /// 查询 Volume 列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVolumeListRequest"/></param>
+        /// <returns><see cref="DescribeVolumeListResponse"/></returns>
+        public DescribeVolumeListResponse DescribeVolumeListSync(DescribeVolumeListRequest req)
+        {
+            return InternalRequestAsync<DescribeVolumeListResponse>(req, "DescribeVolumeList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询 VolumeTemplate 列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVolumeTemplateListRequest"/></param>
+        /// <returns><see cref="DescribeVolumeTemplateListResponse"/></returns>
+        public Task<DescribeVolumeTemplateListResponse> DescribeVolumeTemplateList(DescribeVolumeTemplateListRequest req)
+        {
+            return InternalRequestAsync<DescribeVolumeTemplateListResponse>(req, "DescribeVolumeTemplateList");
+        }
+
+        /// <summary>
+        /// 查询 VolumeTemplate 列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVolumeTemplateListRequest"/></param>
+        /// <returns><see cref="DescribeVolumeTemplateListResponse"/></returns>
+        public DescribeVolumeTemplateListResponse DescribeVolumeTemplateListSync(DescribeVolumeTemplateListRequest req)
+        {
+            return InternalRequestAsync<DescribeVolumeTemplateListResponse>(req, "DescribeVolumeTemplateList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 获取 Skill 包下载 URL。VersionId 与 Label 互斥；均省略时使用 Stable。响应包含 ResolvedVersionId，便于调用方回填。
         /// </summary>
         /// <param name="req"><see cref="GetSkillPackageDownloadURLRequest"/></param>
@@ -1552,6 +1678,48 @@ namespace TencentCloud.Ags.V20250920
         public UpdateSandboxToolResponse UpdateSandboxToolSync(UpdateSandboxToolRequest req)
         {
             return InternalRequestAsync<UpdateSandboxToolResponse>(req, "UpdateSandboxTool")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新 Volume
+        /// </summary>
+        /// <param name="req"><see cref="UpdateVolumeRequest"/></param>
+        /// <returns><see cref="UpdateVolumeResponse"/></returns>
+        public Task<UpdateVolumeResponse> UpdateVolume(UpdateVolumeRequest req)
+        {
+            return InternalRequestAsync<UpdateVolumeResponse>(req, "UpdateVolume");
+        }
+
+        /// <summary>
+        /// 更新 Volume
+        /// </summary>
+        /// <param name="req"><see cref="UpdateVolumeRequest"/></param>
+        /// <returns><see cref="UpdateVolumeResponse"/></returns>
+        public UpdateVolumeResponse UpdateVolumeSync(UpdateVolumeRequest req)
+        {
+            return InternalRequestAsync<UpdateVolumeResponse>(req, "UpdateVolume")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新 VolumeTemplate
+        /// </summary>
+        /// <param name="req"><see cref="UpdateVolumeTemplateRequest"/></param>
+        /// <returns><see cref="UpdateVolumeTemplateResponse"/></returns>
+        public Task<UpdateVolumeTemplateResponse> UpdateVolumeTemplate(UpdateVolumeTemplateRequest req)
+        {
+            return InternalRequestAsync<UpdateVolumeTemplateResponse>(req, "UpdateVolumeTemplate");
+        }
+
+        /// <summary>
+        /// 更新 VolumeTemplate
+        /// </summary>
+        /// <param name="req"><see cref="UpdateVolumeTemplateRequest"/></param>
+        /// <returns><see cref="UpdateVolumeTemplateResponse"/></returns>
+        public UpdateVolumeTemplateResponse UpdateVolumeTemplateSync(UpdateVolumeTemplateRequest req)
+        {
+            return InternalRequestAsync<UpdateVolumeTemplateResponse>(req, "UpdateVolumeTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

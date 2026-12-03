@@ -163,6 +163,36 @@ namespace TencentCloud.Live.V20180801.Models
         public ChildTemplateInfo[] AdaptiveChildren{ get; set; }
 
         /// <summary>
+        /// <p>HLS 分片类型。<br>可选值：ts、fmp4。<br>注：编码方式为 H.265 时生效。</p>
+        /// </summary>
+        [JsonProperty("HlsContainerFormat")]
+        public string HlsContainerFormat{ get; set; }
+
+        /// <summary>
+        /// <p>编码标签。<br>可选值：hvc1、hev1。<br>注：HLS 分片类型选择 fmp4 时生效。</p>
+        /// </summary>
+        [JsonProperty("HlsMp4VideoCodecTag")]
+        public string HlsMp4VideoCodecTag{ get; set; }
+
+        /// <summary>
+        /// <p>人脸模糊功能。<br>0 或不传：关闭。<br>1：开启。</p>
+        /// </summary>
+        [JsonProperty("OpenFaceBlur")]
+        public long? OpenFaceBlur{ get; set; }
+
+        /// <summary>
+        /// <p>响度。</p>
+        /// </summary>
+        [JsonProperty("Loudness")]
+        public float? Loudness{ get; set; }
+
+        /// <summary>
+        /// <p>直播字幕模板 Id 。</p>
+        /// </summary>
+        [JsonProperty("SubtitleTemplateId")]
+        public long? SubtitleTemplateId{ get; set; }
+
+        /// <summary>
         /// <p>是否智能降码，1 表示智能降码。</p>
         /// </summary>
         [JsonProperty("AudienceDrivenTranscode")]
@@ -173,6 +203,36 @@ namespace TencentCloud.Live.V20180801.Models
         /// </summary>
         [JsonProperty("AudienceThreshold")]
         public long? AudienceThreshold{ get; set; }
+
+        /// <summary>
+        /// <p>音频采样率</p><p>单位：Hz</p><p>仅支持枚举值 44100、48000，0表示不配置该项</p>
+        /// </summary>
+        [JsonProperty("AudioSampleRate")]
+        public long? AudioSampleRate{ get; set; }
+
+        /// <summary>
+        /// <p>音频声道：1/2</p><p>单位：路</p>
+        /// </summary>
+        [JsonProperty("AudioChannels")]
+        public long? AudioChannels{ get; set; }
+
+        /// <summary>
+        /// <p>是否透传 SEI 信息</p><p>0=否，1=是</p>
+        /// </summary>
+        [JsonProperty("PassthroughSEI")]
+        public long? PassthroughSEI{ get; set; }
+
+        /// <summary>
+        /// <p>无人观看时停止时长阈值</p><p>单位：秒</p><p>范围为15 ~ 86400，0表示不配置该项；只支持普通转码跟极速高清模版  自适应码率模版不支持转码停止时长。</p>
+        /// </summary>
+        [JsonProperty("IdleStopTime")]
+        public long? IdleStopTime{ get; set; }
+
+        /// <summary>
+        /// <p>视频码率上限：101 ~ 2000kbps，0表示不配置该项</p><p>单位：kbps</p>
+        /// </summary>
+        [JsonProperty("MaxVideoBitrate")]
+        public long? MaxVideoBitrate{ get; set; }
 
 
         /// <summary>
@@ -203,8 +263,18 @@ namespace TencentCloud.Live.V20180801.Models
             this.SetParamSimple(map, prefix + "DRMTracks", this.DRMTracks);
             this.SetParamSimple(map, prefix + "IsAdaptiveBitRate", this.IsAdaptiveBitRate);
             this.SetParamArrayObj(map, prefix + "AdaptiveChildren.", this.AdaptiveChildren);
+            this.SetParamSimple(map, prefix + "HlsContainerFormat", this.HlsContainerFormat);
+            this.SetParamSimple(map, prefix + "HlsMp4VideoCodecTag", this.HlsMp4VideoCodecTag);
+            this.SetParamSimple(map, prefix + "OpenFaceBlur", this.OpenFaceBlur);
+            this.SetParamSimple(map, prefix + "Loudness", this.Loudness);
+            this.SetParamSimple(map, prefix + "SubtitleTemplateId", this.SubtitleTemplateId);
             this.SetParamSimple(map, prefix + "AudienceDrivenTranscode", this.AudienceDrivenTranscode);
             this.SetParamSimple(map, prefix + "AudienceThreshold", this.AudienceThreshold);
+            this.SetParamSimple(map, prefix + "AudioSampleRate", this.AudioSampleRate);
+            this.SetParamSimple(map, prefix + "AudioChannels", this.AudioChannels);
+            this.SetParamSimple(map, prefix + "PassthroughSEI", this.PassthroughSEI);
+            this.SetParamSimple(map, prefix + "IdleStopTime", this.IdleStopTime);
+            this.SetParamSimple(map, prefix + "MaxVideoBitrate", this.MaxVideoBitrate);
         }
     }
 }

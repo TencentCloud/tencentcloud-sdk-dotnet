@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1547</VersionPrefix>
+    <VersionPrefix>3.0.1548</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -195,6 +195,7 @@
     <Compile Include="V20221121\Models\CloudCountDesc.cs" />
     <Compile Include="V20221121\Models\CloudFromCnt.cs" />
     <Compile Include="V20221121\Models\CloudFunctionItem.cs" />
+    <Compile Include="V20221121\Models\CloudMachineInfo.cs" />
     <Compile Include="V20221121\Models\ClusterBaselinePolicy.cs" />
     <Compile Include="V20221121\Models\ClusterContainerListItem.cs" />
     <Compile Include="V20221121\Models\ClusterCustomParameters.cs" />
@@ -793,6 +794,8 @@
     <Compile Include="V20221121\Models\DescribeCWPOrderListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPScanIpInfoRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCWPScanIpInfoResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPSummaryRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeCWPSummaryResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCWPTaskDurationRequest.cs" />
     <Compile Include="V20221121\Models\DescribeCWPTaskDurationResponse.cs" />
     <Compile Include="V20221121\Models\DescribeCallRecordRequest.cs" />

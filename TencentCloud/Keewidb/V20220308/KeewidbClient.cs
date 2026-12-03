@@ -28,7 +28,7 @@ namespace TencentCloud.Keewidb.V20220308
 
        private const string endpoint = "keewidb.tencentcloudapi.com";
        private const string version = "2022-03-08";
-       private const string sdkVersion = "SDK_NET_3.0.1536";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -161,7 +161,7 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
-        /// 本接口（CreateInstanceAccount）用于自定义访问实例的账号。
+        /// 本接口（CreateInstanceAccount）用于自定义访问实例的账号（仅存储版支持）。
         /// </summary>
         /// <param name="req"><see cref="CreateInstanceAccountRequest"/></param>
         /// <returns><see cref="CreateInstanceAccountResponse"/></returns>
@@ -171,7 +171,7 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
-        /// 本接口（CreateInstanceAccount）用于自定义访问实例的账号。
+        /// 本接口（CreateInstanceAccount）用于自定义访问实例的账号（仅存储版支持）。
         /// </summary>
         /// <param name="req"><see cref="CreateInstanceAccountRequest"/></param>
         /// <returns><see cref="CreateInstanceAccountResponse"/></returns>
@@ -203,7 +203,7 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
-        /// 本接口（DeleteInstanceAccount）用于删除实例自定义账号。
+        /// 本接口（DeleteInstanceAccount）用于删除实例自定义账号（仅存储版支持）。
         /// </summary>
         /// <param name="req"><see cref="DeleteInstanceAccountRequest"/></param>
         /// <returns><see cref="DeleteInstanceAccountResponse"/></returns>
@@ -213,7 +213,7 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
-        /// 本接口（DeleteInstanceAccount）用于删除实例自定义账号。
+        /// 本接口（DeleteInstanceAccount）用于删除实例自定义账号（仅存储版支持）。
         /// </summary>
         /// <param name="req"><see cref="DeleteInstanceAccountRequest"/></param>
         /// <returns><see cref="DeleteInstanceAccountResponse"/></returns>
@@ -287,7 +287,7 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
-        /// 本接口（DescribeInstanceAccount）用于查看实例账号信息。
+        /// 本接口（DescribeInstanceAccount）用于查看实例账号信息（仅存储版支持）。
         /// </summary>
         /// <param name="req"><see cref="DescribeInstanceAccountRequest"/></param>
         /// <returns><see cref="DescribeInstanceAccountResponse"/></returns>
@@ -297,7 +297,7 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
-        /// 本接口（DescribeInstanceAccount）用于查看实例账号信息。
+        /// 本接口（DescribeInstanceAccount）用于查看实例账号信息（仅存储版支持）。
         /// </summary>
         /// <param name="req"><see cref="DescribeInstanceAccountRequest"/></param>
         /// <returns><see cref="DescribeInstanceAccountResponse"/></returns>
@@ -665,6 +665,27 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
+        /// 本接口（DisableReplicaReadonly）用于禁用副本只读功能（仅存储版支持）。
+        /// </summary>
+        /// <param name="req"><see cref="DisableReplicaReadonlyRequest"/></param>
+        /// <returns><see cref="DisableReplicaReadonlyResponse"/></returns>
+        public Task<DisableReplicaReadonlyResponse> DisableReplicaReadonly(DisableReplicaReadonlyRequest req)
+        {
+            return InternalRequestAsync<DisableReplicaReadonlyResponse>(req, "DisableReplicaReadonly");
+        }
+
+        /// <summary>
+        /// 本接口（DisableReplicaReadonly）用于禁用副本只读功能（仅存储版支持）。
+        /// </summary>
+        /// <param name="req"><see cref="DisableReplicaReadonlyRequest"/></param>
+        /// <returns><see cref="DisableReplicaReadonlyResponse"/></returns>
+        public DisableReplicaReadonlyResponse DisableReplicaReadonlySync(DisableReplicaReadonlyRequest req)
+        {
+            return InternalRequestAsync<DisableReplicaReadonlyResponse>(req, "DisableReplicaReadonly")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口(DisassociateSecurityGroups)用于安全组批量解绑实例。
         /// </summary>
         /// <param name="req"><see cref="DisassociateSecurityGroupsRequest"/></param>
@@ -682,6 +703,27 @@ namespace TencentCloud.Keewidb.V20220308
         public DisassociateSecurityGroupsResponse DisassociateSecurityGroupsSync(DisassociateSecurityGroupsRequest req)
         {
             return InternalRequestAsync<DisassociateSecurityGroupsResponse>(req, "DisassociateSecurityGroups")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口（EnableReplicaReadonly）用于启用副本只读功能（仅存储版支持）。
+        /// </summary>
+        /// <param name="req"><see cref="EnableReplicaReadonlyRequest"/></param>
+        /// <returns><see cref="EnableReplicaReadonlyResponse"/></returns>
+        public Task<EnableReplicaReadonlyResponse> EnableReplicaReadonly(EnableReplicaReadonlyRequest req)
+        {
+            return InternalRequestAsync<EnableReplicaReadonlyResponse>(req, "EnableReplicaReadonly");
+        }
+
+        /// <summary>
+        /// 本接口（EnableReplicaReadonly）用于启用副本只读功能（仅存储版支持）。
+        /// </summary>
+        /// <param name="req"><see cref="EnableReplicaReadonlyRequest"/></param>
+        /// <returns><see cref="EnableReplicaReadonlyResponse"/></returns>
+        public EnableReplicaReadonlyResponse EnableReplicaReadonlySync(EnableReplicaReadonlyRequest req)
+        {
+            return InternalRequestAsync<EnableReplicaReadonlyResponse>(req, "EnableReplicaReadonly")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -770,7 +812,7 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
-        /// 本接口（ModifyInstanceAccount）用于修改实例账号。
+        /// 本接口（ModifyInstanceAccount）用于修改实例账号（仅存储版支持）。
         /// </summary>
         /// <param name="req"><see cref="ModifyInstanceAccountRequest"/></param>
         /// <returns><see cref="ModifyInstanceAccountResponse"/></returns>
@@ -780,7 +822,7 @@ namespace TencentCloud.Keewidb.V20220308
         }
 
         /// <summary>
-        /// 本接口（ModifyInstanceAccount）用于修改实例账号。
+        /// 本接口（ModifyInstanceAccount）用于修改实例账号（仅存储版支持）。
         /// </summary>
         /// <param name="req"><see cref="ModifyInstanceAccountRequest"/></param>
         /// <returns><see cref="ModifyInstanceAccountResponse"/></returns>

@@ -31,7 +31,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// <p>ca 证书的序列号</p>
+        /// <p>CA证书的ID号</p>
         /// </summary>
         [JsonProperty("CaSn")]
         public string CaSn{ get; set; }

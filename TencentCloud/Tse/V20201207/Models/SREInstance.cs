@@ -282,6 +282,12 @@ namespace TencentCloud.Tse.V20201207.Models
         [JsonProperty("MaintenanceWindow")]
         public MaintenanceWindow[] MaintenanceWindow{ get; set; }
 
+        /// <summary>
+        /// <p>标签信息</p>
+        /// </summary>
+        [JsonProperty("TagInfos")]
+        public InstanceTagInfo[] TagInfos{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -331,6 +337,7 @@ namespace TencentCloud.Tse.V20201207.Models
             this.SetParamSimple(map, prefix + "MutationEnabled", this.MutationEnabled);
             this.SetParamSimple(map, prefix + "MaxCapacityLimitEnabled", this.MaxCapacityLimitEnabled);
             this.SetParamArrayObj(map, prefix + "MaintenanceWindow.", this.MaintenanceWindow);
+            this.SetParamArrayObj(map, prefix + "TagInfos.", this.TagInfos);
         }
     }
 }

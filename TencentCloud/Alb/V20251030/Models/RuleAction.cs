@@ -25,59 +25,58 @@ namespace TencentCloud.Alb.V20251030.Models
     {
         
         /// <summary>
-        /// 转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。
+        /// <p>转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。</p>
         /// </summary>
         [JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
-        /// 转发动作类型。取值：
-        /// TargetGroup：转发至目标组。
-        /// Redirect：重定向。
-        /// FixedResponse：返回固定内容。
-        /// Rewrite：重写。
-        /// InsertHeader：写入HTTP Header。
-        /// RemoveHeader：删除HTTP Header。
-        /// 转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。
+        /// <p>转发动作类型。转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。</p><p>枚举值：</p><ul><li>TargetGroup： 转发至目标组</li><li>Redirect： 重定向</li><li>FixedResponse： 返回固定内容</li><li>Rewrite： 重写</li><li>InsertHeader： 写入HTTP Header</li><li>RemoveHeader： 删除HTTP Header</li><li>Cors： 跨域</li></ul>
         /// </summary>
         [JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// 固定响应内容配置。
+        /// <p>固定响应内容配置。</p>
         /// </summary>
         [JsonProperty("FixedResponseConfig")]
         public FixedResponseInfo FixedResponseConfig{ get; set; }
 
         /// <summary>
-        /// 插入HTTP Header配置。
+        /// <p>插入HTTP Header配置。</p>
         /// </summary>
         [JsonProperty("InsertHeaderConfig")]
         public InsertHTTPHeaderInfo InsertHeaderConfig{ get; set; }
 
         /// <summary>
-        /// 重定向配置。除HttpCode外，其他配置不能都使用默认值。
+        /// <p>重定向配置。除HttpCode外，其他配置不能都使用默认值。</p>
         /// </summary>
         [JsonProperty("RedirectConfig")]
         public HTTPRedirectInfo RedirectConfig{ get; set; }
 
         /// <summary>
-        /// 删除HTTP Header配置。
+        /// <p>删除HTTP Header配置。</p>
         /// </summary>
         [JsonProperty("RemoveHeaderConfig")]
         public RemoveHTTPHeaderInfo RemoveHeaderConfig{ get; set; }
 
         /// <summary>
-        /// 重写配置。
+        /// <p>重写配置。</p>
         /// </summary>
         [JsonProperty("RewriteConfig")]
         public HTTPRewriteInfo RewriteConfig{ get; set; }
 
         /// <summary>
-        /// 转发目标组配置。
+        /// <p>转发目标组配置。</p>
         /// </summary>
         [JsonProperty("TargetGroupConfig")]
         public TargetGroupConfig TargetGroupConfig{ get; set; }
+
+        /// <summary>
+        /// <p>CORS跨域配置</p>
+        /// </summary>
+        [JsonProperty("CorsConfig")]
+        public CorsConfig CorsConfig{ get; set; }
 
 
         /// <summary>
@@ -93,6 +92,7 @@ namespace TencentCloud.Alb.V20251030.Models
             this.SetParamObj(map, prefix + "RemoveHeaderConfig.", this.RemoveHeaderConfig);
             this.SetParamObj(map, prefix + "RewriteConfig.", this.RewriteConfig);
             this.SetParamObj(map, prefix + "TargetGroupConfig.", this.TargetGroupConfig);
+            this.SetParamObj(map, prefix + "CorsConfig.", this.CorsConfig);
         }
     }
 }

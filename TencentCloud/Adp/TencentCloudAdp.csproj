@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{32FB9CEB-0B2F-3A09-9A16-8DA24F0C4BBC}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1547</VersionPrefix>
+    <VersionPrefix>3.0.1548</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -161,6 +161,7 @@
     <Compile Include="V20260520\Models\ClawAgentConfig.cs" />
     <Compile Include="V20260520\Models\ClawAgentLongMemoryConfig.cs" />
     <Compile Include="V20260520\Models\CodeToolConfig.cs" />
+    <Compile Include="V20260520\Models\CommandExecutionInfo.cs" />
     <Compile Include="V20260520\Models\ComplexBilling.cs" />
     <Compile Include="V20260520\Models\ComplexBillingItem.cs" />
     <Compile Include="V20260520\Models\ConcurrencyLimitDetail.cs" />
@@ -193,6 +194,8 @@
     <Compile Include="V20260520\Models\ConversationRecordTokenUsage.cs" />
     <Compile Include="V20260520\Models\ConversationReference.cs" />
     <Compile Include="V20260520\Models\ConversationResetInfo.cs" />
+    <Compile Include="V20260520\Models\ConversationSecureInput.cs" />
+    <Compile Include="V20260520\Models\ConversationSecureInputItem.cs" />
     <Compile Include="V20260520\Models\ConversationWidget.cs" />
     <Compile Include="V20260520\Models\ConversationWidgetAction.cs" />
     <Compile Include="V20260520\Models\ConversationWorkspace.cs" />
@@ -384,6 +387,8 @@
     <Compile Include="V20260520\Models\DescribeReleaseSummaryResponse.cs" />
     <Compile Include="V20260520\Models\DescribeResourceSummaryRequest.cs" />
     <Compile Include="V20260520\Models\DescribeResourceSummaryResponse.cs" />
+    <Compile Include="V20260520\Models\DescribeResourceUsageListRequest.cs" />
+    <Compile Include="V20260520\Models\DescribeResourceUsageListResponse.cs" />
     <Compile Include="V20260520\Models\DescribeSkillCategoryListRequest.cs" />
     <Compile Include="V20260520\Models\DescribeSkillCategoryListResponse.cs" />
     <Compile Include="V20260520\Models\DescribeSkillDetailRequest.cs" />
@@ -448,6 +453,7 @@
     <Compile Include="V20260520\Models\FileVolumeMount.cs" />
     <Compile Include="V20260520\Models\Filter.cs" />
     <Compile Include="V20260520\Models\FinalRerankConfig.cs" />
+    <Compile Include="V20260520\Models\FixedValue.cs" />
     <Compile Include="V20260520\Models\GenerateModel.cs" />
     <Compile Include="V20260520\Models\GraphRAG.cs" />
     <Compile Include="V20260520\Models\HeaderExtractModel.cs" />
@@ -559,6 +565,7 @@
     <Compile Include="V20260520\Models\OnceSchedule.cs" />
     <Compile Include="V20260520\Models\OperationResult.cs" />
     <Compile Include="V20260520\Models\Operator.cs" />
+    <Compile Include="V20260520\Models\ParamValueConfig.cs" />
     <Compile Include="V20260520\Models\PauseAppTriggerRequest.cs" />
     <Compile Include="V20260520\Models\PauseAppTriggerResponse.cs" />
     <Compile Include="V20260520\Models\PlatformUsageSummary.cs" />
@@ -607,6 +614,7 @@
     <Compile Include="V20260520\Models\ResetConversationResponse.cs" />
     <Compile Include="V20260520\Models\ResourceConsumption.cs" />
     <Compile Include="V20260520\Models\ResourcePackageInfo.cs" />
+    <Compile Include="V20260520\Models\ResourceUsage.cs" />
     <Compile Include="V20260520\Models\ResponseParam.cs" />
     <Compile Include="V20260520\Models\ResumeAppTriggerRequest.cs" />
     <Compile Include="V20260520\Models\ResumeAppTriggerResponse.cs" />

@@ -25,83 +25,79 @@ namespace TencentCloud.Mqtt.V20240516.Models
     {
         
         /// <summary>
-        /// 证书的公用名(Common Name)
+        /// <p>证书的公用名(Common Name)</p>
         /// </summary>
         [JsonProperty("CaCn")]
         public string CaCn{ get; set; }
 
         /// <summary>
-        /// 证书内容
+        /// <p>证书内容</p>
         /// </summary>
         [JsonProperty("CaCertificate")]
         public string CaCertificate{ get; set; }
 
         /// <summary>
-        /// 证书序列号
+        /// <p>CA证书ID号</p>
         /// </summary>
         [JsonProperty("CaSn")]
         public string CaSn{ get; set; }
 
         /// <summary>
-        /// 证书格式，当前仅支持 PEM 格式
+        /// <p>证书格式，当前仅支持 PEM 格式</p>
         /// </summary>
         [JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
-        /// 验证证书内容
+        /// <p>验证证书内容</p>
         /// </summary>
         [JsonProperty("VerificationCertificate")]
         public string VerificationCertificate{ get; set; }
 
         /// <summary>
-        /// CA证书的状态
-        ///     ACTIVE：激活
-        ///     INACTIVE：未激活
-        ///     REVOKED：吊销
-        ///     PENDING_ACTIVATION：注册待激活
+        /// <p>CA证书的状态<br>    ACTIVE：激活<br>    INACTIVE：未激活<br>    REVOKED：吊销<br>    PENDING_ACTIVATION：注册待激活</p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 上次激活时间，毫秒级时间戳 。
+        /// <p>上次激活时间，毫秒级时间戳 。</p>
         /// </summary>
         [JsonProperty("LastActivationTime")]
         public long? LastActivationTime{ get; set; }
 
         /// <summary>
-        /// 创建时间，毫秒级时间戳 。
+        /// <p>创建时间，毫秒级时间戳 。</p>
         /// </summary>
         [JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
-        /// 更新时间，毫秒级时间戳 。
+        /// <p>更新时间，毫秒级时间戳 。</p>
         /// </summary>
         [JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
-        /// 上次去激活时间，毫秒级时间戳 。
+        /// <p>上次去激活时间，毫秒级时间戳 。</p>
         /// </summary>
         [JsonProperty("LastInactivationTime")]
         public long? LastInactivationTime{ get; set; }
 
         /// <summary>
-        /// Ca证书颁发者CN
+        /// <p>Ca证书颁发者CN</p>
         /// </summary>
         [JsonProperty("CaIssuerCn")]
         public string CaIssuerCn{ get; set; }
 
         /// <summary>
-        /// 生效时间，毫秒级时间戳 。
+        /// <p>生效时间，毫秒级时间戳 。</p>
         /// </summary>
         [JsonProperty("NotBeforeTime")]
         public long? NotBeforeTime{ get; set; }
 
         /// <summary>
-        /// 失效时间，毫秒级时间戳 。
+        /// <p>失效时间，毫秒级时间戳 。</p>
         /// </summary>
         [JsonProperty("NotAfterTime")]
         public long? NotAfterTime{ get; set; }

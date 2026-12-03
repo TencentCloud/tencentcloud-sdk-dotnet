@@ -25,22 +25,40 @@ namespace TencentCloud.Trabbit.V20230418.Models
     {
         
         /// <summary>
-        /// 公网域名
+        /// <p>公网域名</p>
         /// </summary>
         [JsonProperty("PublicAccessEndpoint")]
         public string PublicAccessEndpoint{ get; set; }
 
         /// <summary>
-        /// 公网状态
+        /// <p>公网状态</p>
         /// </summary>
         [JsonProperty("PublicDataStreamStatus")]
         public string PublicDataStreamStatus{ get; set; }
 
         /// <summary>
-        /// 公网CLB实例ID
+        /// <p>公网CLB实例ID</p>
         /// </summary>
         [JsonProperty("PublicClbId")]
         public string PublicClbId{ get; set; }
+
+        /// <summary>
+        /// <p>tls端口绑定的clb</p>
+        /// </summary>
+        [JsonProperty("TlsPublicClbId")]
+        public string TlsPublicClbId{ get; set; }
+
+        /// <summary>
+        /// <p>tls公网接入点</p>
+        /// </summary>
+        [JsonProperty("TlsPublicAccessEndpoint")]
+        public string TlsPublicAccessEndpoint{ get; set; }
+
+        /// <summary>
+        /// <p>tls公网接入点状态</p>
+        /// </summary>
+        [JsonProperty("TlsPublicDataStreamStatus")]
+        public string TlsPublicDataStreamStatus{ get; set; }
 
 
         /// <summary>
@@ -51,6 +69,9 @@ namespace TencentCloud.Trabbit.V20230418.Models
             this.SetParamSimple(map, prefix + "PublicAccessEndpoint", this.PublicAccessEndpoint);
             this.SetParamSimple(map, prefix + "PublicDataStreamStatus", this.PublicDataStreamStatus);
             this.SetParamSimple(map, prefix + "PublicClbId", this.PublicClbId);
+            this.SetParamSimple(map, prefix + "TlsPublicClbId", this.TlsPublicClbId);
+            this.SetParamSimple(map, prefix + "TlsPublicAccessEndpoint", this.TlsPublicAccessEndpoint);
+            this.SetParamSimple(map, prefix + "TlsPublicDataStreamStatus", this.TlsPublicDataStreamStatus);
         }
     }
 }

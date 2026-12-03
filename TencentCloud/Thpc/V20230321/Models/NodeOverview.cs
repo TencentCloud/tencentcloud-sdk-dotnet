@@ -38,6 +38,13 @@ namespace TencentCloud.Thpc.V20230321.Models
         public string InstanceId{ get; set; }
 
         /// <summary>
+        /// 节点内网IP。
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("PrivateIp")]
+        public string PrivateIp{ get; set; }
+
+        /// <summary>
         /// 节点所在可用区信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
@@ -50,6 +57,13 @@ namespace TencentCloud.Thpc.V20230321.Models
         /// </summary>
         [JsonProperty("NodeState")]
         public string NodeState{ get; set; }
+
+        /// <summary>
+        /// 节点巡检健康态(集群一致性巡检落库核销, 独立于 NodeState 生命周期态)。<li>HEALTHY：健康。</li><li>ABNORMAL：异常。</li><li>UNKNOWN：未知(从未被巡检覆盖/新加入节点)。</li>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("HealthStatus")]
+        public string HealthStatus{ get; set; }
 
         /// <summary>
         /// 镜像ID。
@@ -112,8 +126,10 @@ namespace TencentCloud.Thpc.V20230321.Models
         {
             this.SetParamSimple(map, prefix + "ClusterId", this.ClusterId);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
+            this.SetParamSimple(map, prefix + "PrivateIp", this.PrivateIp);
             this.SetParamSimple(map, prefix + "Zone", this.Zone);
             this.SetParamSimple(map, prefix + "NodeState", this.NodeState);
+            this.SetParamSimple(map, prefix + "HealthStatus", this.HealthStatus);
             this.SetParamSimple(map, prefix + "ImageId", this.ImageId);
             this.SetParamSimple(map, prefix + "QueueName", this.QueueName);
             this.SetParamSimple(map, prefix + "NodeRole", this.NodeRole);

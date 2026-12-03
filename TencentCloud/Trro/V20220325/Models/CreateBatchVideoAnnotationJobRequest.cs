@@ -31,7 +31,7 @@ namespace TencentCloud.Trro.V20220325.Models
         public BatchS3SourceInfo InputStorage{ get; set; }
 
         /// <summary>
-        /// <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li></ul>
+        /// <p>标注模式（当前仅开放精标注）</p><p>枚举值：</p><ul><li>3： 精标注</li><li>2： 粗标注</li></ul>
         /// </summary>
         [JsonProperty("AnnotationType")]
         public long? AnnotationType{ get; set; }

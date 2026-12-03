@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{9B45246C-1D28-3EEF-A426-BDA0B1AED916}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1547</VersionPrefix>
+    <VersionPrefix>3.0.1548</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -81,6 +81,7 @@
     <Compile Include="V20260715\Models\BucketPartitioning.cs" />
     <Compile Include="V20260715\Models\Catalog.cs" />
     <Compile Include="V20260715\Models\CatalogAutoCollectConfig.cs" />
+    <Compile Include="V20260715\Models\ColVO.cs" />
     <Compile Include="V20260715\Models\ColumnBrief.cs" />
     <Compile Include="V20260715\Models\ColumnErrorMessages.cs" />
     <Compile Include="V20260715\Models\ColumnInfo.cs" />
@@ -179,6 +180,8 @@
     <Compile Include="V20260715\Models\DeleteSchemaRequest.cs" />
     <Compile Include="V20260715\Models\DeleteSchemaResponse.cs" />
     <Compile Include="V20260715\Models\DeleteSchemaRsp.cs" />
+    <Compile Include="V20260715\Models\DeleteSemanticModelRequest.cs" />
+    <Compile Include="V20260715\Models\DeleteSemanticModelResponse.cs" />
     <Compile Include="V20260715\Models\DeleteTableRequest.cs" />
     <Compile Include="V20260715\Models\DeleteTableResponse.cs" />
     <Compile Include="V20260715\Models\DeleteTableRsp.cs" />
@@ -203,8 +206,21 @@
     <Compile Include="V20260715\Models\DependOnBrief.cs" />
     <Compile Include="V20260715\Models\DictDimensionInfo.cs" />
     <Compile Include="V20260715\Models\DictItem.cs" />
+    <Compile Include="V20260715\Models\DictItemVO.cs" />
+    <Compile Include="V20260715\Models\DimensionSourceVO.cs" />
+    <Compile Include="V20260715\Models\DimensionTypeParamVO.cs" />
+    <Compile Include="V20260715\Models\DisableSemanticModelRequest.cs" />
+    <Compile Include="V20260715\Models\DisableSemanticModelResponse.cs" />
+    <Compile Include="V20260715\Models\EdgeRelationVO.cs" />
+    <Compile Include="V20260715\Models\EdgeVO.cs" />
+    <Compile Include="V20260715\Models\EnableSemanticModelRequest.cs" />
+    <Compile Include="V20260715\Models\EnableSemanticModelResponse.cs" />
     <Compile Include="V20260715\Models\EntityTypeMeta.cs" />
     <Compile Include="V20260715\Models\ExperimentTag.cs" />
+    <Compile Include="V20260715\Models\ExportSemanticModelRequest.cs" />
+    <Compile Include="V20260715\Models\ExportSemanticModelResponse.cs" />
+    <Compile Include="V20260715\Models\ExportYamlRsp.cs" />
+    <Compile Include="V20260715\Models\ExpressionVO.cs" />
     <Compile Include="V20260715\Models\FeatureLookup.cs" />
     <Compile Include="V20260715\Models\FeatureTable.cs" />
     <Compile Include="V20260715\Models\FeatureTableDetail.cs" />
@@ -256,6 +272,9 @@
     <Compile Include="V20260715\Models\GetSchemaRequest.cs" />
     <Compile Include="V20260715\Models\GetSchemaResponse.cs" />
     <Compile Include="V20260715\Models\GetSchemaRsp.cs" />
+    <Compile Include="V20260715\Models\GetSemanticModelRequest.cs" />
+    <Compile Include="V20260715\Models\GetSemanticModelResponse.cs" />
+    <Compile Include="V20260715\Models\GetSemanticModelRsp.cs" />
     <Compile Include="V20260715\Models\GetSessionStatusRequest.cs" />
     <Compile Include="V20260715\Models\GetSessionStatusResponse.cs" />
     <Compile Include="V20260715\Models\GetSessionStatusRsp.cs" />
@@ -369,6 +388,9 @@
     <Compile Include="V20260715\Models\ListSchemasRequest.cs" />
     <Compile Include="V20260715\Models\ListSchemasResponse.cs" />
     <Compile Include="V20260715\Models\ListSchemasRsp.cs" />
+    <Compile Include="V20260715\Models\ListSemanticModelsRequest.cs" />
+    <Compile Include="V20260715\Models\ListSemanticModelsResponse.cs" />
+    <Compile Include="V20260715\Models\ListSemanticModelsRsp.cs" />
     <Compile Include="V20260715\Models\ListTableNamesRequest.cs" />
     <Compile Include="V20260715\Models\ListTableNamesResponse.cs" />
     <Compile Include="V20260715\Models\ListTableNamesRsp.cs" />
@@ -421,6 +443,10 @@
     <Compile Include="V20260715\Models\MonitorMetricBrief.cs" />
     <Compile Include="V20260715\Models\MonitorMetricItem.cs" />
     <Compile Include="V20260715\Models\NameIdentifier.cs" />
+    <Compile Include="V20260715\Models\NodeDataVO.cs" />
+    <Compile Include="V20260715\Models\NodeTreeVO.cs" />
+    <Compile Include="V20260715\Models\NodeVO.cs" />
+    <Compile Include="V20260715\Models\OffsetWindowVO.cs" />
     <Compile Include="V20260715\Models\OrderBy.cs" />
     <Compile Include="V20260715\Models\Owner.cs" />
     <Compile Include="V20260715\Models\ParamInfo.cs" />
@@ -476,9 +502,15 @@
     <Compile Include="V20260715\Models\SearchAssetResponse.cs" />
     <Compile Include="V20260715\Models\SearchAssetRsp.cs" />
     <Compile Include="V20260715\Models\SearchResult.cs" />
+    <Compile Include="V20260715\Models\SemanticModelVO.cs" />
+    <Compile Include="V20260715\Models\SemanticSkippedOfflineItem.cs" />
     <Compile Include="V20260715\Models\SessionStatusItem.cs" />
     <Compile Include="V20260715\Models\SessionStatusQueryItem.cs" />
+    <Compile Include="V20260715\Models\SimpleDimensionVO.cs" />
+    <Compile Include="V20260715\Models\SimpleLogicalViewVO.cs" />
+    <Compile Include="V20260715\Models\SimpleMetricVO.cs" />
     <Compile Include="V20260715\Models\SingleFieldPartitioning.cs" />
+    <Compile Include="V20260715\Models\SourceVO.cs" />
     <Compile Include="V20260715\Models\SparseCheckoutConfig.cs" />
     <Compile Include="V20260715\Models\StandardUserInfo.cs" />
     <Compile Include="V20260715\Models\StartComputeRequest.cs" />
@@ -494,6 +526,7 @@
     <Compile Include="V20260715\Models\TagInfoResult.cs" />
     <Compile Include="V20260715\Models\TagItem.cs" />
     <Compile Include="V20260715\Models\TagMaskPolicyBrief.cs" />
+    <Compile Include="V20260715\Models\TagRefVO.cs" />
     <Compile Include="V20260715\Models\TagValueInfo.cs" />
     <Compile Include="V20260715\Models\TagValueItem.cs" />
     <Compile Include="V20260715\Models\TagValueQueryItem.cs" />
@@ -607,5 +640,8 @@
     <Compile Include="V20260715\Models\WorkspaceGroupInfo.cs" />
     <Compile Include="V20260715\Models\WorkspaceInfo.cs" />
     <Compile Include="V20260715\Models\WorkspaceUserInfo.cs" />
+    <Compile Include="V20260715\Models\YamlDetail.cs" />
+    <Compile Include="V20260715\Models\YamlOpRsp.cs" />
+    <Compile Include="V20260715\Models\YamlSummary.cs" />
   </ItemGroup>
 </Project>

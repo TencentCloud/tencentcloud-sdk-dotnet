@@ -25,184 +25,178 @@ namespace TencentCloud.Cwp.V20180228.Models
     {
         
         /// <summary>
-        /// 唯一Id
+        /// <p>唯一Id</p>
         /// </summary>
         [JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
-        /// 主机安全客户端唯一标识UUID
+        /// <p>主机安全客户端唯一标识UUID</p>
         /// </summary>
         [JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
-        /// 主机ip
+        /// <p>主机ip</p>
         /// </summary>
         [JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
-        /// 主机名
+        /// <p>主机名</p>
         /// </summary>
         [JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
-        /// 用户名
+        /// <p>用户名</p>
         /// </summary>
         [JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
-        /// 来源ip
+        /// <p>来源ip</p>
         /// </summary>
         [JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
-        /// SUCCESS：破解成功；FAILED：破解失败
+        /// <p>SUCCESS：破解成功；FAILED：破解失败</p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 国家id
+        /// <p>国家id</p>
         /// </summary>
         [JsonProperty("Country")]
         public ulong? Country{ get; set; }
 
         /// <summary>
-        /// 城市id
+        /// <p>城市id</p>
         /// </summary>
         [JsonProperty("City")]
         public ulong? City{ get; set; }
 
         /// <summary>
-        /// 省份id
+        /// <p>省份id</p>
         /// </summary>
         [JsonProperty("Province")]
         public ulong? Province{ get; set; }
 
         /// <summary>
-        /// 创建时间
+        /// <p>创建时间</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 0 -不阻断(客户端版本不支持)
-        /// 1 -已阻断
-        /// 2 -阻断失败(程序异常)
-        /// 3 -不阻断(内网不阻断)
-        /// 4 -可用区不支持阻断
-        /// 10-阻断中
-        /// 81-不阻断(未开启阻断)
-        /// 82-不阻断(非专业版)
-        /// 83-不阻断(已加白名单)
-        /// 86-不阻断(系统白名单)
-        /// 87-不阻断(客户端离线)
-        /// 88-不阻断(来源Ip归属相同客户)
-        /// 89-不阻断(ipv6不支持阻断)
+        /// <p>0 -未阻断(客户端版本过低或阻断尝试下发中（10秒内会更新阻断状态）。)<br>1 -阻断(本次已完成。)<br>2 -阻断失败(服务暂不可用，本次未成功阻断。)<br>3 -不阻断(来源 IP 为内网 IP，为降低误拦本次未阻断。)<br>4 -不阻断(可用区不支持阻断)<br>10-阻断中<br>81-不阻断(未开启自动阻断。)<br>82-不阻断(主机防护版本不支持阻断。)<br>83-不阻断(来源 IP 命中用户白名单。)<br>86-不阻断(来源 IP 命中智能过白（威胁情报白名单），为降低误拦本次未阻断。)<br>87-不阻断(客户端离线，无法下发阻断。)<br>88-不阻断(来源 IP 命中智能过白（归属于本账号下的公网IP），为降低误拦本次未阻断。)<br>89-不阻断(来源 IP 为 IPv6，暂不支持阻断。)<br>90-不阻断(来源 IP 命中智能过白（影响客户广度较低），为降低误拦本次未阻断。)</p>
         /// </summary>
         [JsonProperty("BanStatus")]
         public ulong? BanStatus{ get; set; }
 
         /// <summary>
-        /// 事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件
+        /// <p>事件类型：200-暴力破解事件，300-暴力破解成功事件（页面展示），400-暴力破解不存在的账号事件</p>
         /// </summary>
         [JsonProperty("EventType")]
         public ulong? EventType{ get; set; }
 
         /// <summary>
-        /// 发生次数
+        /// <p>发生次数</p>
         /// </summary>
         [JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
-        /// 机器UUID
+        /// <p>机器UUID</p>
         /// </summary>
         [JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
-        /// 是否为专业版（true/false）
+        /// <p>是否为专业版（true/false）</p>
         /// </summary>
         [JsonProperty("IsProVersion")]
         public bool? IsProVersion{ get; set; }
 
         /// <summary>
-        /// 被攻击的服务的用户名
+        /// <p>被攻击的服务的用户名</p>
         /// </summary>
         [JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
-        /// 端口
+        /// <p>端口</p>
         /// </summary>
         [JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
-        /// 最近攻击时间
+        /// <p>最近攻击时间</p>
         /// </summary>
         [JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
-        /// 实例ID
+        /// <p>实例ID</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 0：待处理，1：忽略，5：已处理，6：加入白名单
+        /// <p>0：待处理，1：忽略，5：已处理，6：加入白名单</p>
         /// </summary>
         [JsonProperty("DataStatus")]
         public ulong? DataStatus{ get; set; }
 
         /// <summary>
-        /// 附加信息
+        /// <p>附加信息</p>
         /// </summary>
         [JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
-        /// 地理位置中文名
+        /// <p>地理位置中文名</p>
         /// </summary>
         [JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
-        /// 威胁等级：0低危，1中危，2高危
+        /// <p>威胁等级：0低危，1中危，2高危</p>
         /// </summary>
         [JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
-        /// 事件来源：0--阻断规则，1--威胁情报
+        /// <p>事件来源：0--阻断规则，1--威胁情报</p>
         /// </summary>
         [JsonProperty("DataFrom")]
         public long? DataFrom{ get; set; }
 
         /// <summary>
-        /// 破解状态说明
+        /// <p>破解状态说明</p>
         /// </summary>
         [JsonProperty("AttackStatusDesc")]
         public string AttackStatusDesc{ get; set; }
 
         /// <summary>
-        /// 阻断过期时间（仅阻断中事件有效）
+        /// <p>阻断过期时间（仅阻断中事件有效）</p>
         /// </summary>
         [JsonProperty("BanExpiredTime")]
         public string BanExpiredTime{ get; set; }
 
         /// <summary>
-        /// IP分析
+        /// <p>IP分析</p>
         /// </summary>
         [JsonProperty("IPAnalyse")]
         public IPAnalyse IPAnalyse{ get; set; }
+
+        /// <summary>
+        /// <p>机器类型</p>
+        /// </summary>
+        [JsonProperty("MachineType")]
+        public string MachineType{ get; set; }
 
 
         /// <summary>
@@ -238,6 +232,7 @@ namespace TencentCloud.Cwp.V20180228.Models
             this.SetParamSimple(map, prefix + "AttackStatusDesc", this.AttackStatusDesc);
             this.SetParamSimple(map, prefix + "BanExpiredTime", this.BanExpiredTime);
             this.SetParamObj(map, prefix + "IPAnalyse.", this.IPAnalyse);
+            this.SetParamSimple(map, prefix + "MachineType", this.MachineType);
         }
     }
 }

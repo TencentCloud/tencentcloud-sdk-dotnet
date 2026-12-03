@@ -25,25 +25,25 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// 目标修改项目的项目ID
+        /// <p>项目ID</p>
         /// </summary>
         [JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// 修改后的项目名称，不填则不修改
+        /// <p>修改后的项目名称，不填则不修改</p>
         /// </summary>
         [JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
-        /// 修改后的项目描述，不填则不修改
+        /// <p>修改后的项目描述，不填则不修改</p>
         /// </summary>
         [JsonProperty("ProjectDescription")]
         public string ProjectDescription{ get; set; }
 
         /// <summary>
-        /// 修改后的权限模式，black为黑名单，white为白名单,不填则不修改
+        /// <p>修改后的权限模式，black为黑名单，white为白名单,不填则不修改</p>
         /// </summary>
         [JsonProperty("PolicyMode")]
         public string PolicyMode{ get; set; }

@@ -25,43 +25,43 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// CCN实例ID。形如：ccn-f49l6u0z。
+        /// <p>CCN实例ID。形如：ccn-f49l6u0z。</p>
         /// </summary>
         [JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
-        /// CCN名称，最大长度不能超过60个字节，限制：CcnName和CcnDescription必须至少选择一个参数输入，否则报错。
+        /// <p>CCN名称，最大长度不能超过60个字节，限制：CcnName和CcnDescription必须至少选择一个参数输入，否则报错。</p>
         /// </summary>
         [JsonProperty("CcnName")]
         public string CcnName{ get; set; }
 
         /// <summary>
-        /// CCN描述信息，最大长度不能超过100个字节，限制：CcnName和CcnDescription必须至少选择一个参数输入，否则报错。
+        /// <p>CCN描述信息，最大长度不能超过100个字节，限制：CcnName和CcnDescription必须至少选择一个参数输入，否则报错。</p>
         /// </summary>
         [JsonProperty("CcnDescription")]
         public string CcnDescription{ get; set; }
 
         /// <summary>
-        /// 是否开启等价路由功能。`False` 不开启，`True` 开启。
+        /// <p>是否开启等价路由功能。<code>False</code> 不开启，<code>True</code> 开启。</p>
         /// </summary>
         [JsonProperty("RouteECMPFlag")]
         public bool? RouteECMPFlag{ get; set; }
 
         /// <summary>
-        /// 是否开启路由重叠功能。`False` 不开启，`True` 开启。
+        /// <p>是否开启路由重叠功能。<code>False</code> 不开启，<code>True</code> 开启。</p>
         /// </summary>
         [JsonProperty("RouteOverlapFlag")]
         public bool? RouteOverlapFlag{ get; set; }
 
         /// <summary>
-        /// 是否开启qos功能。`False` 不开启，`True` 开启。
+        /// <p>是否开启qos功能。<code>False</code> 不开启，<code>True</code> 开启。</p>
         /// </summary>
         [JsonProperty("TrafficMarkingPolicyFlag")]
         public bool? TrafficMarkingPolicyFlag{ get; set; }
 
         /// <summary>
-        /// 是否切换为混合计费
+        /// <p>是否切换为混合计费</p>
         /// </summary>
         [JsonProperty("MixedBillingFlag")]
         public bool? MixedBillingFlag{ get; set; }

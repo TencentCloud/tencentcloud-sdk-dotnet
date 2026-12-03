@@ -25,19 +25,19 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// 项目信息数组
+        /// <p>项目信息数组</p>
         /// </summary>
         [JsonProperty("Projects")]
         public ProjectInfo[] Projects{ get; set; }
 
         /// <summary>
-        /// 项目总数
+        /// <p>项目总数</p>
         /// </summary>
         [JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
-        /// 本次返回的项目数
+        /// <p>本次返回的项目数</p>
         /// </summary>
         [JsonProperty("Num")]
         public long? Num{ get; set; }

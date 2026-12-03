@@ -43,7 +43,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         public long? ResultType{ get; set; }
 
         /// <summary>
-        /// <p>是否支持子图解析。</p><p></p><p>默认值：false</p>
+        /// <p>是否支持子图解析。仅输入格式为 Markdown 时生效，且子图需使用 Markdown 图片语法传入。</p><p></p><p>默认值：false</p>
         /// </summary>
         [JsonProperty("EnableSubImg")]
         public bool? EnableSubImg{ get; set; }

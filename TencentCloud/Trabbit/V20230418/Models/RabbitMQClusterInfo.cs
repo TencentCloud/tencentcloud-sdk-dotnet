@@ -216,6 +216,18 @@ namespace TencentCloud.Trabbit.V20230418.Models
         [JsonProperty("ConsumerTimeout")]
         public ulong? ConsumerTimeout{ get; set; }
 
+        /// <summary>
+        /// <p>存储加密是否开启</p>
+        /// </summary>
+        [JsonProperty("StoreEncryptEnabled")]
+        public bool? StoreEncryptEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>开启的情况下使用的kmskeyid</p>
+        /// </summary>
+        [JsonProperty("KmsKeyId")]
+        public string KmsKeyId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -254,6 +266,8 @@ namespace TencentCloud.Trabbit.V20230418.Models
             this.SetParamSimple(map, prefix + "ElasticTpsRatio", this.ElasticTpsRatio);
             this.SetParamSimple(map, prefix + "MaxRedeliverCount", this.MaxRedeliverCount);
             this.SetParamSimple(map, prefix + "ConsumerTimeout", this.ConsumerTimeout);
+            this.SetParamSimple(map, prefix + "StoreEncryptEnabled", this.StoreEncryptEnabled);
+            this.SetParamSimple(map, prefix + "KmsKeyId", this.KmsKeyId);
         }
     }
 }

@@ -25,20 +25,20 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
     {
         
         /// <summary>
-        /// 设备激活返回数据
+        /// <p>设备激活返回数据</p>
         /// </summary>
         [JsonProperty("DeviceList")]
         [System.Obsolete]
         public DeviceActiveResult[] DeviceList{ get; set; }
 
         /// <summary>
-        /// 设备激活失败返回数据
+        /// <p>设备激活失败返回数据</p>
         /// </summary>
         [JsonProperty("FailureList")]
         public DeviceActiveResult[] FailureList{ get; set; }
 
         /// <summary>
-        /// 设备激活成功返回数据
+        /// <p>设备激活成功返回数据</p>
         /// </summary>
         [JsonProperty("SuccessList")]
         public DeviceActiveResult[] SuccessList{ get; set; }

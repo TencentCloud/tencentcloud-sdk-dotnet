@@ -28,7 +28,7 @@ namespace TencentCloud.Iotexplorer.V20190423
 
        private const string endpoint = "iotexplorer.tencentcloudapi.com";
        private const string version = "2019-04-23";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -54,7 +54,7 @@ namespace TencentCloud.Iotexplorer.V20190423
         }
 
         /// <summary>
-        /// 激活
+        /// 激活微信通话(TWeCall)一个或多个激活码，设备呼叫微信小程序前，必须先激活后才具备拨打微信小程序的权限。
         /// </summary>
         /// <param name="req"><see cref="ActivateTWeCallLicenseRequest"/></param>
         /// <returns><see cref="ActivateTWeCallLicenseResponse"/></returns>
@@ -64,7 +64,7 @@ namespace TencentCloud.Iotexplorer.V20190423
         }
 
         /// <summary>
-        /// 激活
+        /// 激活微信通话(TWeCall)一个或多个激活码，设备呼叫微信小程序前，必须先激活后才具备拨打微信小程序的权限。
         /// </summary>
         /// <param name="req"><see cref="ActivateTWeCallLicenseRequest"/></param>
         /// <returns><see cref="ActivateTWeCallLicenseResponse"/></returns>

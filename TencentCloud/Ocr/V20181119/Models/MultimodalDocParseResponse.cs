@@ -31,6 +31,24 @@ namespace TencentCloud.Ocr.V20181119.Models
         public string ResultUrl{ get; set; }
 
         /// <summary>
+        /// <p>解析失败的页码列表。</p>
+        /// </summary>
+        [JsonProperty("FailedPages")]
+        public ReconstructDocumentFailedPage[] FailedPages{ get; set; }
+
+        /// <summary>
+        /// <p>解析成功页数。</p>
+        /// </summary>
+        [JsonProperty("SuccessPageNum")]
+        public long? SuccessPageNum{ get; set; }
+
+        /// <summary>
+        /// <p>解析失败页数。</p>
+        /// </summary>
+        [JsonProperty("FailPageNum")]
+        public long? FailPageNum{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -43,6 +61,9 @@ namespace TencentCloud.Ocr.V20181119.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "ResultUrl", this.ResultUrl);
+            this.SetParamArrayObj(map, prefix + "FailedPages.", this.FailedPages);
+            this.SetParamSimple(map, prefix + "SuccessPageNum", this.SuccessPageNum);
+            this.SetParamSimple(map, prefix + "FailPageNum", this.FailPageNum);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

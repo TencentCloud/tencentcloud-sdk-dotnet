@@ -28,7 +28,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -5909,6 +5909,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeCWPScanIpInfoResponse DescribeCWPScanIpInfoSync(DescribeCWPScanIpInfoRequest req)
         {
             return InternalRequestAsync<DescribeCWPScanIpInfoResponse>(req, "DescribeCWPScanIpInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 主机数据概览
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPSummaryRequest"/></param>
+        /// <returns><see cref="DescribeCWPSummaryResponse"/></returns>
+        public Task<DescribeCWPSummaryResponse> DescribeCWPSummary(DescribeCWPSummaryRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPSummaryResponse>(req, "DescribeCWPSummary");
+        }
+
+        /// <summary>
+        /// 主机数据概览
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCWPSummaryRequest"/></param>
+        /// <returns><see cref="DescribeCWPSummaryResponse"/></returns>
+        public DescribeCWPSummaryResponse DescribeCWPSummarySync(DescribeCWPSummaryRequest req)
+        {
+            return InternalRequestAsync<DescribeCWPSummaryResponse>(req, "DescribeCWPSummary")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

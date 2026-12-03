@@ -25,136 +25,142 @@ namespace TencentCloud.Trabbit.V20230418.Models
     {
         
         /// <summary>
-        /// 实例Id
+        /// <p>实例Id</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 实例名称
+        /// <p>实例名称</p>
         /// </summary>
         [JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// 实例版本号
+        /// <p>实例版本号</p>
         /// </summary>
         [JsonProperty("InstanceVersion")]
         public string InstanceVersion{ get; set; }
 
         /// <summary>
-        /// 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
+        /// <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
         /// </summary>
         [JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// TPS
+        /// <p>TPS</p>
         /// </summary>
         [JsonProperty("MaxTps")]
         public long? MaxTps{ get; set; }
 
         /// <summary>
-        /// 带宽
+        /// <p>带宽</p>
         /// </summary>
         [JsonProperty("MaxBandWidth")]
         public long? MaxBandWidth{ get; set; }
 
         /// <summary>
-        /// 集群过期时间
+        /// <p>集群过期时间</p>
         /// </summary>
         [JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
-        /// 自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)
+        /// <p>自动续费标记，0表示默认状态(用户未设置，即初始状态即手动续费)， 1表示自动续费，2表示明确不自动续费(用户设置)</p>
         /// </summary>
         [JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
-        /// 0-后付费，1-预付费
+        /// <p>0-后付费，1-预付费</p>
         /// </summary>
         [JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
-        /// 备注
+        /// <p>备注</p>
         /// </summary>
         [JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 集群规格
+        /// <p>集群规格</p>
         /// </summary>
         [JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
-        /// 异常信息
+        /// <p>异常信息</p>
         /// </summary>
         [JsonProperty("ExceptionInformation")]
         public string ExceptionInformation{ get; set; }
 
         /// <summary>
-        /// 公网接入点
+        /// <p>公网接入点</p>
         /// </summary>
         [JsonProperty("PublicAccessEndpoint")]
         public string PublicAccessEndpoint{ get; set; }
 
         /// <summary>
-        /// 私有网络接入点
+        /// <p>私有网络接入点</p>
         /// </summary>
         [JsonProperty("Vpcs")]
         public RabbitMQServerlessEndpoint[] Vpcs{ get; set; }
 
         /// <summary>
-        /// 实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败
+        /// <p>实例状态，0表示创建中，1表示正常，2表示隔离中，3表示已销毁，4 - 异常, 5 - 发货失败</p>
         /// </summary>
         [JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
-        /// 集群类型：1
+        /// <p>集群类型：1</p>
         /// </summary>
         [JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
-        /// 过期时间
+        /// <p>过期时间</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
-        /// 为了兼容托管版，固定值 0
+        /// <p>为了兼容托管版，固定值 0</p>
         /// </summary>
         [JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
-        /// 为了兼容托管版，固定值 0
+        /// <p>为了兼容托管版，固定值 0</p>
         /// </summary>
         [JsonProperty("MaxStorage")]
         public long? MaxStorage{ get; set; }
 
         /// <summary>
-        /// 隔离时间
+        /// <p>隔离时间</p>
         /// </summary>
         [JsonProperty("IsolatedTime")]
         public ulong? IsolatedTime{ get; set; }
 
         /// <summary>
-        /// Serverless 扩展字段
+        /// <p>Serverless 扩展字段</p>
         /// </summary>
         [JsonProperty("ServerlessExt")]
         public string ServerlessExt{ get; set; }
 
         /// <summary>
-        /// 实例标签列表
+        /// <p>实例标签列表</p>
         /// </summary>
         [JsonProperty("Tags")]
         public RabbitMQServerlessTag[] Tags{ get; set; }
+
+        /// <summary>
+        /// <p>公网TLS接入点</p>
+        /// </summary>
+        [JsonProperty("TlsPublicAccessEndpoint")]
+        public string TlsPublicAccessEndpoint{ get; set; }
 
 
         /// <summary>
@@ -184,6 +190,7 @@ namespace TencentCloud.Trabbit.V20230418.Models
             this.SetParamSimple(map, prefix + "IsolatedTime", this.IsolatedTime);
             this.SetParamSimple(map, prefix + "ServerlessExt", this.ServerlessExt);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
+            this.SetParamSimple(map, prefix + "TlsPublicAccessEndpoint", this.TlsPublicAccessEndpoint);
         }
     }
 }

@@ -61,16 +61,16 @@ namespace TencentCloud.Adp.V20260520.Models
         public string FileUrl{ get; set; }
 
         /// <summary>
-        /// <p>文件在沙箱中的原始路径</p>
-        /// </summary>
-        [JsonProperty("LocalPath")]
-        public string LocalPath{ get; set; }
-
-        /// <summary>
         /// <p>文件审核状态</p><p>枚举值：</p><ul><li>1： 审核中</li><li>2： 审核通过</li><li>3： 审核不通过</li></ul>
         /// </summary>
         [JsonProperty("AuditStatus")]
         public ulong? AuditStatus{ get; set; }
+
+        /// <summary>
+        /// <p>文件在沙箱中的原始路径</p>
+        /// </summary>
+        [JsonProperty("LocalPath")]
+        public string LocalPath{ get; set; }
 
 
         /// <summary>
@@ -84,8 +84,8 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "FileSize", this.FileSize);
             this.SetParamSimple(map, prefix + "FileType", this.FileType);
             this.SetParamSimple(map, prefix + "FileUrl", this.FileUrl);
-            this.SetParamSimple(map, prefix + "LocalPath", this.LocalPath);
             this.SetParamSimple(map, prefix + "AuditStatus", this.AuditStatus);
+            this.SetParamSimple(map, prefix + "LocalPath", this.LocalPath);
         }
     }
 }

@@ -25,129 +25,150 @@ namespace TencentCloud.Wedata.V20210820.Models
     {
         
         /// <summary>
-        /// 任务id
+        /// <p>任务id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// 任务名
+        /// <p>任务名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
-        /// 数据时间
+        /// <p>数据时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
-        /// 实例生命次数
+        /// <p>实例生命次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("LifeRound")]
         public long? LifeRound{ get; set; }
 
         /// <summary>
-        /// 运行类型 重跑/补录/周期/非周期
+        /// <p>运行类型 重跑/补录/周期/非周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("RunType")]
         public string RunType{ get; set; }
 
         /// <summary>
-        /// 重跑次数
+        /// <p>重跑次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Tries")]
         public long? Tries{ get; set; }
 
         /// <summary>
-        /// 实例生命周期
+        /// <p>实例生命周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("InstanceLifeDetailDtoList")]
         public InstanceLifeDetailDto[] InstanceLifeDetailDtoList{ get; set; }
 
         /// <summary>
-        /// Runner运行状态
+        /// <p>Runner运行状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("RunnerState")]
         public string RunnerState{ get; set; }
 
         /// <summary>
-        /// 错误码
+        /// <p>错误码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ErrorDesc")]
         public string ErrorDesc{ get; set; }
 
         /// <summary>
-        /// 错误告警级别
+        /// <p>错误告警级别</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ErrorCodeLevel")]
         public string ErrorCodeLevel{ get; set; }
 
         /// <summary>
-        /// 实例日志简略信息
+        /// <p>实例日志简略信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("InstanceLogListOpsDto")]
         public InstanceLogInfo InstanceLogListOpsDto{ get; set; }
 
         /// <summary>
-        /// 实例状态
+        /// <p>实例状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
-        /// 调度运行方式, 0: 周期调度, 1: 空跑调度
+        /// <p>调度运行方式, 0: 周期调度, 1: 空跑调度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ScheduleRunType")]
         public ulong? ScheduleRunType{ get; set; }
 
         /// <summary>
-        /// 统一执行平台，下发执行Id
+        /// <p>统一执行平台，下发执行Id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ExecutionJobId")]
         public string ExecutionJobId{ get; set; }
 
         /// <summary>
-        /// 实例运行类型: 0: 普通运行, 1: 空跑运行
+        /// <p>实例运行类型: 0: 普通运行, 1: 空跑运行</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("InstanceRunType")]
         public ulong? InstanceRunType{ get; set; }
 
         /// <summary>
-        /// 实例当前总生命周期数
+        /// <p>实例当前总生命周期数</p>
         /// </summary>
         [JsonProperty("TotalLifeRound")]
         public long? TotalLifeRound{ get; set; }
 
         /// <summary>
-        /// 任务类型
+        /// <p>任务类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("TaskType")]
         public TaskTypeOpsDto TaskType{ get; set; }
 
         /// <summary>
-        /// 资源组id
+        /// <p>资源组id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
+
+        /// <summary>
+        /// <p>Serverless 资源规格（CU）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("ServerlessResourceSpec")]
+        public string ServerlessResourceSpec{ get; set; }
+
+        /// <summary>
+        /// <p>Serverless 镜像 ID</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("ServerlessImageId")]
+        public string ServerlessImageId{ get; set; }
+
+        /// <summary>
+        /// <p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("ServerlessImageName")]
+        public string ServerlessImageName{ get; set; }
 
 
         /// <summary>
@@ -173,6 +194,9 @@ namespace TencentCloud.Wedata.V20210820.Models
             this.SetParamSimple(map, prefix + "TotalLifeRound", this.TotalLifeRound);
             this.SetParamObj(map, prefix + "TaskType.", this.TaskType);
             this.SetParamSimple(map, prefix + "ResourceGroup", this.ResourceGroup);
+            this.SetParamSimple(map, prefix + "ServerlessResourceSpec", this.ServerlessResourceSpec);
+            this.SetParamSimple(map, prefix + "ServerlessImageId", this.ServerlessImageId);
+            this.SetParamSimple(map, prefix + "ServerlessImageName", this.ServerlessImageName);
         }
     }
 }

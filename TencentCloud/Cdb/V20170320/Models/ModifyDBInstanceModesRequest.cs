@@ -42,6 +42,12 @@ namespace TencentCloud.Cdb.V20170320.Models
         [JsonProperty("ProtectMode")]
         public long? ProtectMode{ get; set; }
 
+        /// <summary>
+        /// <p>支持半同步自定义降级</p>
+        /// </summary>
+        [JsonProperty("SemiSyncAutoDegrade")]
+        public bool? SemiSyncAutoDegrade{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -51,6 +57,7 @@ namespace TencentCloud.Cdb.V20170320.Models
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
             this.SetParamSimple(map, prefix + "Mode", this.Mode);
             this.SetParamSimple(map, prefix + "ProtectMode", this.ProtectMode);
+            this.SetParamSimple(map, prefix + "SemiSyncAutoDegrade", this.SemiSyncAutoDegrade);
         }
     }
 }

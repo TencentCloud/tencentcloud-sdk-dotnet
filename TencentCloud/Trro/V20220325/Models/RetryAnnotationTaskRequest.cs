@@ -25,7 +25,7 @@ namespace TencentCloud.Trro.V20220325.Models
     {
         
         /// <summary>
-        /// <p>处理项 ID，仅超时（3）或异常（4）状态可重试</p>
+        /// <p>处理项 ID</p><p>取值参考：</p><ul><li><a href="https://cloud.tencent.com/document/api/1584/137347">CreateVideoAnnotationJob</a></li><li><a href="https://cloud.tencent.com/document/api/1584/137348">CreateBatchVideoAnnotationJob</a></li></ul><p>仅超时（3）或异常（4）状态可重试</p>
         /// </summary>
         [JsonProperty("TaskId")]
         public string TaskId{ get; set; }

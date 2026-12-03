@@ -25,10 +25,16 @@ namespace TencentCloud.Iss.V20230517.Models
     {
         
         /// <summary>
-        /// hls回放url
+        /// <p>hls回放url</p>
         /// </summary>
         [JsonProperty("Hls")]
         public string Hls{ get; set; }
+
+        /// <summary>
+        /// <p>flv播放地址</p>
+        /// </summary>
+        [JsonProperty("Flv")]
+        public string Flv{ get; set; }
 
 
         /// <summary>
@@ -37,6 +43,7 @@ namespace TencentCloud.Iss.V20230517.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "Hls", this.Hls);
+            this.SetParamSimple(map, prefix + "Flv", this.Flv);
         }
     }
 }

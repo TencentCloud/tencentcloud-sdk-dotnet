@@ -59,6 +59,12 @@ namespace TencentCloud.Monitor.V20230616.Models
         [JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
+        /// <summary>
+        /// <p>会话已记录的推理等级</p>
+        /// </summary>
+        [JsonProperty("ThinkingLevel")]
+        public string ThinkingLevel{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -70,6 +76,7 @@ namespace TencentCloud.Monitor.V20230616.Models
             this.SetParamSimple(map, prefix + "Title", this.Title);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "TaskId", this.TaskId);
+            this.SetParamSimple(map, prefix + "ThinkingLevel", this.ThinkingLevel);
         }
     }
 }

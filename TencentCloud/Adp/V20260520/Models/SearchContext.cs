@@ -42,6 +42,12 @@ namespace TencentCloud.Adp.V20260520.Models
         [JsonProperty("VisitorId")]
         public string VisitorId{ get; set; }
 
+        /// <summary>
+        /// <p>空间 ID</p>
+        /// </summary>
+        [JsonProperty("SpaceId")]
+        public string SpaceId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -51,6 +57,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "CallSource", this.CallSource);
             this.SetParamSimple(map, prefix + "Domain", this.Domain);
             this.SetParamSimple(map, prefix + "VisitorId", this.VisitorId);
+            this.SetParamSimple(map, prefix + "SpaceId", this.SpaceId);
         }
     }
 }

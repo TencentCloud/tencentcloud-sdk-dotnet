@@ -28,7 +28,7 @@ namespace TencentCloud.Iss.V20230517
 
        private const string endpoint = "iss.tencentcloudapi.com";
        private const string version = "2023-05-17";
-       private const string sdkVersion = "SDK_NET_3.0.1536";
+       private const string sdkVersion = "SDK_NET_3.0.1548";
 
         /// <summary>
         /// Client constructor.
@@ -371,6 +371,27 @@ namespace TencentCloud.Iss.V20230517
         public CallISAPIResponse CallISAPISync(CallISAPIRequest req)
         {
             return InternalRequestAsync<CallISAPIResponse>(req, "CallISAPI")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 用于云端录像回放过程中的倍速、跳转、播放/暂停/停止等控制。
+        /// </summary>
+        /// <param name="req"><see cref="ControlCloudRecordRequest"/></param>
+        /// <returns><see cref="ControlCloudRecordResponse"/></returns>
+        public Task<ControlCloudRecordResponse> ControlCloudRecord(ControlCloudRecordRequest req)
+        {
+            return InternalRequestAsync<ControlCloudRecordResponse>(req, "ControlCloudRecord");
+        }
+
+        /// <summary>
+        /// 用于云端录像回放过程中的倍速、跳转、播放/暂停/停止等控制。
+        /// </summary>
+        /// <param name="req"><see cref="ControlCloudRecordRequest"/></param>
+        /// <returns><see cref="ControlCloudRecordResponse"/></returns>
+        public ControlCloudRecordResponse ControlCloudRecordSync(ControlCloudRecordRequest req)
+        {
+            return InternalRequestAsync<ControlCloudRecordResponse>(req, "ControlCloudRecord")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
