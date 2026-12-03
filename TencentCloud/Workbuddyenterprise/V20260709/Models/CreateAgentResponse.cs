@@ -25,61 +25,61 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
     {
         
         /// <summary>
-        /// Agent 业务 ID
+        /// <p>Agent 业务 ID</p>
         /// </summary>
         [JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
-        /// Agent 名称
+        /// <p>Agent 名称</p>
         /// </summary>
         [JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
-        /// Agent 描述
+        /// <p>Agent 描述</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 头像 URL
+        /// <p>头像 URL</p>
         /// </summary>
         [JsonProperty("AvatarUrl")]
         public string AvatarUrl{ get; set; }
 
         /// <summary>
-        /// 是否调试 Agent
+        /// <p>是否调试 Agent</p>
         /// </summary>
         [JsonProperty("IsDebug")]
         public bool? IsDebug{ get; set; }
 
         /// <summary>
-        /// 创建时间（RFC3339）
+        /// <p>创建时间（RFC3339）</p>
         /// </summary>
         [JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
-        /// 更新时间（RFC3339）
+        /// <p>更新时间（RFC3339）</p>
         /// </summary>
         [JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
-        /// 流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）
+        /// <p>流量路由配置（VersionId 恒为字符串，防 JS 精度丢失）</p>
         /// </summary>
         [JsonProperty("RoutingSet")]
         public RoutingItem[] RoutingSet{ get; set; }
 
         /// <summary>
-        /// A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）
+        /// <p>A2A 对外互通配置与注册态（只读回显；原四个平铺字段收进结构）</p>
         /// </summary>
         [JsonProperty("A2AConfig")]
         public A2AConfig A2AConfig{ get; set; }
 
         /// <summary>
-        /// 绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值
+        /// <p>绑定的 OneID 企业账号 ID。允许为空：未绑定的存量与新建 Agent 该字段缺省，绑定后回显绑定值</p>
         /// </summary>
         [JsonProperty("AccountId")]
         public string AccountId{ get; set; }

@@ -25,28 +25,28 @@ namespace TencentCloud.Wedata.V20210820.Models
     {
         
         /// <summary>
-        /// 表ID
+        /// <p>表ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
-        /// 统计日期
+        /// <p>统计日期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DayTime")]
         public string DayTime{ get; set; }
 
         /// <summary>
-        /// 表热度
+        /// <p>表热度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Heat")]
         public float? Heat{ get; set; }
 
         /// <summary>
-        /// 表热度最大值
+        /// <p>表热度最大值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("MaxHeat")]

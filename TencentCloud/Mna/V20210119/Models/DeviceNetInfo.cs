@@ -25,99 +25,85 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 网络类型：
-        /// 0:数据
-        /// 1:Wi-Fi
-        /// 2:有线
+        /// <p>网络类型：<br>0:数据<br>1:Wi-Fi<br>2:有线</p>
         /// </summary>
         [JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
-        /// 启用/禁用
+        /// <p>启用/禁用</p>
         /// </summary>
         [JsonProperty("DataEnable")]
         public bool? DataEnable{ get; set; }
 
         /// <summary>
-        /// 上行限速
+        /// <p>上行限速，单位bps</p>
         /// </summary>
         [JsonProperty("UploadLimit")]
         public string UploadLimit{ get; set; }
 
         /// <summary>
-        /// 下行限速
+        /// <p>下行限速，单位bps</p>
         /// </summary>
         [JsonProperty("DownloadLimit")]
         public string DownloadLimit{ get; set; }
 
         /// <summary>
-        /// 接收实时速率
+        /// <p>接收实时速率</p><p>单位：bps</p>
         /// </summary>
         [JsonProperty("DataRx")]
         public ulong? DataRx{ get; set; }
 
         /// <summary>
-        /// 发送实时速率
+        /// <p>发送实时速率</p><p>单位：bps</p>
         /// </summary>
         [JsonProperty("DataTx")]
         public ulong? DataTx{ get; set; }
 
         /// <summary>
-        /// 运营商类型：
-        /// 1: 中国移动；
-        /// 2: 中国电信; 
-        /// 3: 中国联通
+        /// <p>运营商类型：<br>1: 中国移动；<br>2: 中国电信;<br>3: 中国联通</p>
         /// </summary>
         [JsonProperty("Vendor")]
         public long? Vendor{ get; set; }
 
         /// <summary>
-        /// 连接状态：
-        /// 0:无连接
-        /// 1:连接中
-        /// 2:已连接
+        /// <p>连接状态：<br>0:无连接<br>1:连接中<br>2:已连接</p>
         /// </summary>
         [JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
-        /// 公网IP
+        /// <p>公网IP</p>
         /// </summary>
         [JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
-        /// 信号强度/单位：dbm
+        /// <p>信号强度/单位：dbm</p>
         /// </summary>
         [JsonProperty("SignalStrength")]
         public long? SignalStrength{ get; set; }
 
         /// <summary>
-        /// 数据网络类型：
-        /// -1 ：无效值   
-        /// 2：2G 
-        /// 3：3G 
-        /// 4：4G 
-        /// 5：5G
+        /// <p>数据网络类型：<br>-1 ：无效值<br>2：2G<br>3：3G<br>4：4G<br>5：5G</p>
         /// </summary>
         [JsonProperty("Rat")]
         public long? Rat{ get; set; }
 
         /// <summary>
-        /// 网卡名
+        /// <p>网卡名</p>
         /// </summary>
         [JsonProperty("NetInfoName")]
         public string NetInfoName{ get; set; }
 
         /// <summary>
-        /// 下行实时速率（浮点数类型代替上一版本DataRx的整型）
+        /// <p>下行实时速率（浮点数类型代替上一版本DataRx的整型）</p><p>单位：bps</p>
         /// </summary>
         [JsonProperty("DownRate")]
         public float? DownRate{ get; set; }
 
         /// <summary>
-        /// 上行实时速率（浮点数类型代替上一版本TxRate的整型）
+        /// <p>上行实时速率（浮点数类型代替上一版本TxRate的整型）</p><p>单位：bps</p>
         /// </summary>
         [JsonProperty("UpRate")]
         public float? UpRate{ get; set; }

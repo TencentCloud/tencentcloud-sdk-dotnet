@@ -25,49 +25,49 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
     {
         
         /// <summary>
-        /// Agent 名称
+        /// <p>Agent 名称</p>
         /// </summary>
         [JsonProperty("AgentName")]
         public string AgentName{ get; set; }
 
         /// <summary>
-        /// Agent 描述
+        /// <p>Agent 描述</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 头像 URL
+        /// <p>头像 URL</p>
         /// </summary>
         [JsonProperty("AvatarUrl")]
         public string AvatarUrl{ get; set; }
 
         /// <summary>
-        /// 模型标识
+        /// <p>模型标识</p>
         /// </summary>
         [JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
-        /// Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
+        /// <p>Manifest v2.0 原文（JSON 字符串），作为 default 版本初始内容。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
         /// </summary>
         [JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
-        /// 该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter
+        /// <p>该 Agent 最终绑定的连接器集合（全量覆盖语义）：缺省 = 不绑定连接器；非空 = 物化为 manifest v2 mcp_servers 网关条目。ConnectorSet 非空时 Manifest 不可为空，否则返回 InvalidParameter</p>
         /// </summary>
         [JsonProperty("ConnectorSet")]
         public ConnectorRefInput[] ConnectorSet{ get; set; }
 
         /// <summary>
-        /// 绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符
+        /// <p>绑定的 OneID 企业账号 ID。非空时必须是当前主账号已在企业授权表（t_managed_agent_enterprise_authorization）中授权的租户，否则返回 UnauthorizedOperation.AccountNotAuthorized。绑定后不可修改。TrimSpace 后长度 1~64 字符</p>
         /// </summary>
         [JsonProperty("AccountId")]
         public string AccountId{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>记忆开关</p>
         /// </summary>
         [JsonProperty("MemoryEnabled")]
         public bool? MemoryEnabled{ get; set; }

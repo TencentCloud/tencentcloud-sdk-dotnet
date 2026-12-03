@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{5926007E-BC61-30BC-96D2-7B18B8113F0A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1541</VersionPrefix>
+    <VersionPrefix>3.0.1549</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -57,12 +57,17 @@
     <Compile Include="V20230418\Models\AIGWCacheAwareRouteCandidate.cs" />
     <Compile Include="V20230418\Models\AIGWCacheAwareRouteConfig.cs" />
     <Compile Include="V20230418\Models\AIGWChangeSummary.cs" />
+    <Compile Include="V20230418\Models\AIGWCommonResult.cs" />
+    <Compile Include="V20230418\Models\AIGWConsumerGroupAIQuotaAllocationResult.cs" />
+    <Compile Include="V20230418\Models\AIGWConsumerGroupAIQuotaListResult.cs" />
     <Compile Include="V20230418\Models\AIGWConsumerGroupBrief.cs" />
     <Compile Include="V20230418\Models\AIGWConsumerModelScope.cs" />
     <Compile Include="V20230418\Models\AIGWCreateMCPRouteResult.cs" />
     <Compile Include="V20230418\Models\AIGWCrossServiceFallbackConfig.cs" />
     <Compile Include="V20230418\Models\AIGWCustomDesensitizeRule.cs" />
     <Compile Include="V20230418\Models\AIGWCustomHeaderCredentialConfig.cs" />
+    <Compile Include="V20230418\Models\AIGWESConfig.cs" />
+    <Compile Include="V20230418\Models\AIGWExactCacheConfig.cs" />
     <Compile Include="V20230418\Models\AIGWFallbackServiceItem.cs" />
     <Compile Include="V20230418\Models\AIGWForwardDesensitizeConfig.cs" />
     <Compile Include="V20230418\Models\AIGWGatewayVerifyConfig.cs" />
@@ -74,6 +79,9 @@
     <Compile Include="V20230418\Models\AIGWJWTAuthPluginConfig.cs" />
     <Compile Include="V20230418\Models\AIGWJWTCredentialConfig.cs" />
     <Compile Include="V20230418\Models\AIGWKVMatch.cs" />
+    <Compile Include="V20230418\Models\AIGWLLMCacheConfig.cs" />
+    <Compile Include="V20230418\Models\AIGWLLMCacheConfigList.cs" />
+    <Compile Include="V20230418\Models\AIGWLLMCacheConfigStatistics.cs" />
     <Compile Include="V20230418\Models\AIGWLLMHealthCheckSetting.cs" />
     <Compile Include="V20230418\Models\AIGWLLMIPRestrictionResult.cs" />
     <Compile Include="V20230418\Models\AIGWLLMModelServiceSubRoute.cs" />
@@ -109,6 +117,7 @@
     <Compile Include="V20230418\Models\AIGWModelNameRoute.cs" />
     <Compile Include="V20230418\Models\AIGWModelRewriteRule.cs" />
     <Compile Include="V20230418\Models\AIGWModelScope.cs" />
+    <Compile Include="V20230418\Models\AIGWModifyAIQuotaResult.cs" />
     <Compile Include="V20230418\Models\AIGWOAuthAuthPluginConfig.cs" />
     <Compile Include="V20230418\Models\AIGWOAuthCredentialConfig.cs" />
     <Compile Include="V20230418\Models\AIGWOIDCAuthPluginConfig.cs" />
@@ -116,12 +125,15 @@
     <Compile Include="V20230418\Models\AIGWPriorityScheduleConfig.cs" />
     <Compile Include="V20230418\Models\AIGWQueryParamCredentialConfig.cs" />
     <Compile Include="V20230418\Models\AIGWQuota.cs" />
+    <Compile Include="V20230418\Models\AIGWQuotaAlarmStatistics.cs" />
     <Compile Include="V20230418\Models\AIGWQuotaDetail.cs" />
     <Compile Include="V20230418\Models\AIGWQuotaList.cs" />
+    <Compile Include="V20230418\Models\AIGWQuotaRelationListItem.cs" />
     <Compile Include="V20230418\Models\AIGWQuotaSubItem.cs" />
     <Compile Include="V20230418\Models\AIGWRedisConfig.cs" />
     <Compile Include="V20230418\Models\AIGWRerankMaxDocumentsConfig.cs" />
     <Compile Include="V20230418\Models\AIGWRouteModelServiceConfig.cs" />
+    <Compile Include="V20230418\Models\AIGWSemanticCacheConfig.cs" />
     <Compile Include="V20230418\Models\AIGWSensitiveWordRoute.cs" />
     <Compile Include="V20230418\Models\AIGWSimpleSecretKey.cs" />
     <Compile Include="V20230418\Models\AIGWSmartBalanceConfig.cs" />
@@ -130,10 +142,13 @@
     <Compile Include="V20230418\Models\AIGWTokenLengthRouteRule.cs" />
     <Compile Include="V20230418\Models\AIGWTopConsumersItem.cs" />
     <Compile Include="V20230418\Models\AIGWUpstreamTLSConfig.cs" />
+    <Compile Include="V20230418\Models\AIGWVDBConfig.cs" />
     <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayConsumerGroupAuthRequest.cs" />
     <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayConsumerGroupAuthResponse.cs" />
     <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayConsumerInGroupRequest.cs" />
     <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayConsumerInGroupResponse.cs" />
+    <Compile Include="V20230418\Models\ApplyCloudNativeAPIGatewayLLMCacheRequest.cs" />
+    <Compile Include="V20230418\Models\ApplyCloudNativeAPIGatewayLLMCacheResponse.cs" />
     <Compile Include="V20230418\Models\AutoSecretKey.cs" />
     <Compile Include="V20230418\Models\BindCloudNativeAPIGatewaySecretKeyRequest.cs" />
     <Compile Include="V20230418\Models\BindCloudNativeAPIGatewaySecretKeyResponse.cs" />
@@ -153,6 +168,8 @@
     <Compile Include="V20230418\Models\CNAPIGwParseMCPToolsResult.cs" />
     <Compile Include="V20230418\Models\CNAPIGwSecretKey.cs" />
     <Compile Include="V20230418\Models\CNAPIGwSecretKeyList.cs" />
+    <Compile Include="V20230418\Models\CheckCloudNativeAPIGatewayAIQuotaConflictRequest.cs" />
+    <Compile Include="V20230418\Models\CheckCloudNativeAPIGatewayAIQuotaConflictResponse.cs" />
     <Compile Include="V20230418\Models\CheckCloudNativeAPIGatewayMCPRouteMatchRequest.cs" />
     <Compile Include="V20230418\Models\CheckCloudNativeAPIGatewayMCPRouteMatchResponse.cs" />
     <Compile Include="V20230418\Models\CheckCloudNativeAPIGatewayMCPToolVersionExistRequest.cs" />
@@ -169,6 +186,8 @@
     <Compile Include="V20230418\Models\CreateAIGWCustomGuardrailPolicyRequest.cs" />
     <Compile Include="V20230418\Models\CreateAIGWCustomGuardrailPolicyResponse.cs" />
     <Compile Include="V20230418\Models\CreateAIGWCustomGuardrailPolicyResult.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayAIQuotaRequest.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayAIQuotaResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayAIServiceSourceRequest.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayAIServiceSourceResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayConsumerGroupRequest.cs" />
@@ -223,6 +242,8 @@
     <Compile Include="V20230418\Models\DeleteAIGWCustomGuardrailPolicyRequest.cs" />
     <Compile Include="V20230418\Models\DeleteAIGWCustomGuardrailPolicyResponse.cs" />
     <Compile Include="V20230418\Models\DeleteAIGWCustomGuardrailPolicyResult.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayAIQuotaRequest.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayAIQuotaResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayAIServiceSourceRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayAIServiceSourceResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayConsumerGroupRequest.cs" />
@@ -231,6 +252,8 @@
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayConsumerResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayIPRestrictionRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayIPRestrictionResponse.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMCacheRequest.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMCacheResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMModelAPIRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMModelAPIResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMModelServiceRequest.cs" />
@@ -245,6 +268,10 @@
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPToolVersionResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewaySecretKeyRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewaySecretKeyResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeAIGWConsumerGroupAIQuotaAllocationRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeAIGWConsumerGroupAIQuotaAllocationResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeAIGWConsumerGroupAIQuotaListRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeAIGWConsumerGroupAIQuotaListResponse.cs" />
     <Compile Include="V20230418\Models\DescribeAIGWCustomGuardrailBindableResourcesRequest.cs" />
     <Compile Include="V20230418\Models\DescribeAIGWCustomGuardrailBindableResourcesResponse.cs" />
     <Compile Include="V20230418\Models\DescribeAIGWCustomGuardrailBindableResourcesResult.cs" />
@@ -276,6 +303,12 @@
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayIPRestrictionRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayIPRestrictionResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMCacheListRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMCacheListResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMCacheRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMCacheResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMModelAPIRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMModelAPIResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMModelAPIsRequest.cs" />
@@ -340,6 +373,8 @@
     <Compile Include="V20230418\Models\ModifyAIGWCustomGuardrailPolicyResult.cs" />
     <Compile Include="V20230418\Models\ModifyAIGWLLMModelAPIIPRestrictionRequest.cs" />
     <Compile Include="V20230418\Models\ModifyAIGWLLMModelAPIIPRestrictionResponse.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayAIQuotaRequest.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayAIQuotaResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayAIServiceSourceRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayAIServiceSourceResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayConsumerGroupRequest.cs" />

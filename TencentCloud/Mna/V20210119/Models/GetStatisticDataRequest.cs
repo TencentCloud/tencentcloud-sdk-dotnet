@@ -67,7 +67,7 @@ namespace TencentCloud.Mna.V20210119.Models
         public string[] DeviceList{ get; set; }
 
         /// <summary>
-        /// <p>设备分组ID，若不指定分组则不传，按分组下载数据时使用</p>
+        /// <p>设备分组ID，可通过查询分组列表接口获取或在控制台分组页查看。若不指定分组则不传，按分组下载数据时使用</p>
         /// </summary>
         [JsonProperty("GroupId")]
         public string GroupId{ get; set; }

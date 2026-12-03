@@ -42,6 +42,12 @@ namespace TencentCloud.Cloudapp.V20220530.Models
         [JsonProperty("Metadata")]
         public DisplayMetadata[] Metadata{ get; set; }
 
+        /// <summary>
+        /// <p>用量类型</p>
+        /// </summary>
+        [JsonProperty("DosageType")]
+        public string DosageType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -51,6 +57,7 @@ namespace TencentCloud.Cloudapp.V20220530.Models
             this.SetParamSimple(map, prefix + "Text", this.Text);
             this.SetParamSimple(map, prefix + "DeploymentOutput", this.DeploymentOutput);
             this.SetParamArrayObj(map, prefix + "Metadata.", this.Metadata);
+            this.SetParamSimple(map, prefix + "DosageType", this.DosageType);
         }
     }
 }

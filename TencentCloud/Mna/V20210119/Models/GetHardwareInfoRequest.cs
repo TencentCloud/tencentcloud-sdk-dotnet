@@ -25,13 +25,13 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 厂商名称
+        /// <p>厂商名称</p>
         /// </summary>
         [JsonProperty("Vendor")]
         public string Vendor{ get; set; }
 
         /// <summary>
-        /// 设备SN序列号
+        /// <p>设备SN序列号</p>
         /// </summary>
         [JsonProperty("SN")]
         public string SN{ get; set; }

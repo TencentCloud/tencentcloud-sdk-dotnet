@@ -25,35 +25,35 @@ namespace TencentCloud.Wedata.V20210820.Models
     {
         
         /// <summary>
-        /// 数据源id
+        /// <p>数据源id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
-        /// 数据源名称
+        /// <p>数据源名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
-        /// 数据源集群ID
+        /// <p>数据源集群ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DatasourceClusterId")]
         public string DatasourceClusterId{ get; set; }
 
         /// <summary>
-        /// 数据源urn
+        /// <p>数据源urn</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DatasourceUrn")]
         public string DatasourceUrn{ get; set; }
 
         /// <summary>
-        /// 数据源环境
+        /// <p>数据源环境</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DatasourceEnv")]

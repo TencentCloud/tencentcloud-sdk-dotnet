@@ -55,6 +55,18 @@ namespace TencentCloud.Config.V20220802.Models
         public CompliancePackRuleForManage[] ConfigRules{ get; set; }
 
         /// <summary>
+        /// <p>合规包名称英文字段</p>
+        /// </summary>
+        [JsonProperty("CompliancePackNameEn")]
+        public string CompliancePackNameEn{ get; set; }
+
+        /// <summary>
+        /// <p>描述英文字段</p>
+        /// </summary>
+        [JsonProperty("DescriptionEn")]
+        public string DescriptionEn{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -71,6 +83,8 @@ namespace TencentCloud.Config.V20220802.Models
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamSimple(map, prefix + "RiskLevel", this.RiskLevel);
             this.SetParamArrayObj(map, prefix + "ConfigRules.", this.ConfigRules);
+            this.SetParamSimple(map, prefix + "CompliancePackNameEn", this.CompliancePackNameEn);
+            this.SetParamSimple(map, prefix + "DescriptionEn", this.DescriptionEn);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

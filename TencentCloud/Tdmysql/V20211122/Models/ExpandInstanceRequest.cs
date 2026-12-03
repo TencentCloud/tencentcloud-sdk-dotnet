@@ -60,6 +60,12 @@ namespace TencentCloud.Tdmysql.V20211122.Models
         [JsonProperty("FullReplications")]
         public long? FullReplications{ get; set; }
 
+        /// <summary>
+        /// <p>切换时间：0 立即执行（默认）；1 维护时间内执行闪断动作</p><p>取值范围：[0, 1]</p><p>单位：无</p>
+        /// </summary>
+        [JsonProperty("WaitSwitch")]
+        public long? WaitSwitch{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -72,6 +78,7 @@ namespace TencentCloud.Tdmysql.V20211122.Models
             this.SetParamSimple(map, prefix + "AZMode", this.AZMode);
             this.SetParamSimple(map, prefix + "PrimaryAZ", this.PrimaryAZ);
             this.SetParamSimple(map, prefix + "FullReplications", this.FullReplications);
+            this.SetParamSimple(map, prefix + "WaitSwitch", this.WaitSwitch);
         }
     }
 }

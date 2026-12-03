@@ -25,7 +25,7 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
-        /// 当为TCLake优化资源时，优化任务的并行度
+        /// <p>当为TCLake优化资源时，优化任务的并行度</p>
         /// </summary>
         [JsonProperty("Parallelism")]
         public long? Parallelism{ get; set; }

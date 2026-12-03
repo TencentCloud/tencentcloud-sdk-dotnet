@@ -31,6 +31,13 @@ namespace TencentCloud.Tione.V20211111.Models
         [JsonProperty("PriorityClass")]
         public string PriorityClass{ get; set; }
 
+        /// <summary>
+        /// <p>异常重启次数</p><p>取值范围：[0, 100]</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("BackOffLimit")]
+        public long? BackOffLimit{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -38,6 +45,7 @@ namespace TencentCloud.Tione.V20211111.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "PriorityClass", this.PriorityClass);
+            this.SetParamSimple(map, prefix + "BackOffLimit", this.BackOffLimit);
         }
     }
 }

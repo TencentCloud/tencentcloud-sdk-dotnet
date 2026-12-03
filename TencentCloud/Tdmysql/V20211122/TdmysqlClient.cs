@@ -28,7 +28,7 @@ namespace TencentCloud.Tdmysql.V20211122
 
        private const string endpoint = "tdmysql.tencentcloudapi.com";
        private const string version = "2021-11-22";
-       private const string sdkVersion = "SDK_NET_3.0.1535";
+       private const string sdkVersion = "SDK_NET_3.0.1549";
 
         /// <summary>
         /// Client constructor.
@@ -663,6 +663,27 @@ namespace TencentCloud.Tdmysql.V20211122
         }
 
         /// <summary>
+        /// 查询实例的密码复杂度
+        /// </summary>
+        /// <param name="req"><see cref="DescribePasswordComplexityRequest"/></param>
+        /// <returns><see cref="DescribePasswordComplexityResponse"/></returns>
+        public Task<DescribePasswordComplexityResponse> DescribePasswordComplexity(DescribePasswordComplexityRequest req)
+        {
+            return InternalRequestAsync<DescribePasswordComplexityResponse>(req, "DescribePasswordComplexity");
+        }
+
+        /// <summary>
+        /// 查询实例的密码复杂度
+        /// </summary>
+        /// <param name="req"><see cref="DescribePasswordComplexityRequest"/></param>
+        /// <returns><see cref="DescribePasswordComplexityResponse"/></returns>
+        public DescribePasswordComplexityResponse DescribePasswordComplexitySync(DescribePasswordComplexityRequest req)
+        {
+            return InternalRequestAsync<DescribePasswordComplexityResponse>(req, "DescribePasswordComplexity")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口（DescribeSaleInfo）提供查询可用售卖地域功能
         /// </summary>
         /// <param name="req"><see cref="DescribeSaleInfoRequest"/></param>
@@ -1100,6 +1121,27 @@ namespace TencentCloud.Tdmysql.V20211122
         public ModifyMaintenanceWindowResponse ModifyMaintenanceWindowSync(ModifyMaintenanceWindowRequest req)
         {
             return InternalRequestAsync<ModifyMaintenanceWindowResponse>(req, "ModifyMaintenanceWindow")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改密码复杂度
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPasswordComplexityRequest"/></param>
+        /// <returns><see cref="ModifyPasswordComplexityResponse"/></returns>
+        public Task<ModifyPasswordComplexityResponse> ModifyPasswordComplexity(ModifyPasswordComplexityRequest req)
+        {
+            return InternalRequestAsync<ModifyPasswordComplexityResponse>(req, "ModifyPasswordComplexity");
+        }
+
+        /// <summary>
+        /// 修改密码复杂度
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPasswordComplexityRequest"/></param>
+        /// <returns><see cref="ModifyPasswordComplexityResponse"/></returns>
+        public ModifyPasswordComplexityResponse ModifyPasswordComplexitySync(ModifyPasswordComplexityRequest req)
+        {
+            return InternalRequestAsync<ModifyPasswordComplexityResponse>(req, "ModifyPasswordComplexity")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

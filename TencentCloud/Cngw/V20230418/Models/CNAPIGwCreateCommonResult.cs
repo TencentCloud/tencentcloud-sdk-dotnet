@@ -25,13 +25,13 @@ namespace TencentCloud.Cngw.V20230418.Models
     {
         
         /// <summary>
-        /// 对应的id 值
+        /// <p>对应的id 值</p>
         /// </summary>
         [JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
-        /// 是否成功
+        /// <p>是否成功</p>
         /// </summary>
         [JsonProperty("Success")]
         public bool? Success{ get; set; }

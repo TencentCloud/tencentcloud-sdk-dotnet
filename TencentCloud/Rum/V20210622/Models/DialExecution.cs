@@ -127,6 +127,12 @@ namespace TencentCloud.Rum.V20210622.Models
         [JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
+        /// <summary>
+        /// <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+        /// </summary>
+        [JsonProperty("Os")]
+        public string Os{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -150,6 +156,7 @@ namespace TencentCloud.Rum.V20210622.Models
             this.SetParamSimple(map, prefix + "AvgDuration", this.AvgDuration);
             this.SetParamSimple(map, prefix + "HasMTR", this.HasMTR);
             this.SetParamSimple(map, prefix + "SessionId", this.SessionId);
+            this.SetParamSimple(map, prefix + "Os", this.Os);
         }
     }
 }

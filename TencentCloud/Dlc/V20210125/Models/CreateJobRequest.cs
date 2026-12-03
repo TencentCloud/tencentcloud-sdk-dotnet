@@ -61,6 +61,18 @@ namespace TencentCloud.Dlc.V20210125.Models
         public string ExecutionId{ get; set; }
 
         /// <summary>
+        /// <p>任务渠道标签：调用方传入则用，否则兜底 UNKNOWN。</p>
+        /// </summary>
+        [JsonProperty("JobSource")]
+        public string JobSource{ get; set; }
+
+        /// <summary>
+        /// <p>任务子渠道标签：调用方传入则用，否则为空。</p>
+        /// </summary>
+        [JsonProperty("SourceExtra")]
+        public string SourceExtra{ get; set; }
+
+        /// <summary>
         /// <p>运行模式，必填。WAREHOUSE / JOB.</p>
         /// </summary>
         [JsonProperty("RunMode")]
@@ -138,6 +150,8 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamSimple(map, prefix + "MinorType", this.MinorType);
             this.SetParamSimple(map, prefix + "FlowId", this.FlowId);
             this.SetParamSimple(map, prefix + "ExecutionId", this.ExecutionId);
+            this.SetParamSimple(map, prefix + "JobSource", this.JobSource);
+            this.SetParamSimple(map, prefix + "SourceExtra", this.SourceExtra);
             this.SetParamSimple(map, prefix + "RunMode", this.RunMode);
             this.SetParamSimple(map, prefix + "WarehouseId", this.WarehouseId);
             this.SetParamSimple(map, prefix + "RuntimeCode", this.RuntimeCode);

@@ -108,6 +108,18 @@ namespace TencentCloud.Dlc.V20210125.Models
         [JsonProperty("WarehouseId")]
         public string WarehouseId{ get; set; }
 
+        /// <summary>
+        /// <p>任务渠道标签：创建后不可变，仅幂等回显（传不同值报错）。</p>
+        /// </summary>
+        [JsonProperty("JobSource")]
+        public string JobSource{ get; set; }
+
+        /// <summary>
+        /// <p>任务子渠道标签：调用方传入则用，否则为空。</p>
+        /// </summary>
+        [JsonProperty("SourceExtra")]
+        public string SourceExtra{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -128,6 +140,8 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamArrayObj(map, prefix + "EnvVars.", this.EnvVars);
             this.SetParamSimple(map, prefix + "RunMode", this.RunMode);
             this.SetParamSimple(map, prefix + "WarehouseId", this.WarehouseId);
+            this.SetParamSimple(map, prefix + "JobSource", this.JobSource);
+            this.SetParamSimple(map, prefix + "SourceExtra", this.SourceExtra);
         }
     }
 }

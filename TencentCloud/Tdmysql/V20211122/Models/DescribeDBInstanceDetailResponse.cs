@@ -414,6 +414,18 @@ namespace TencentCloud.Tdmysql.V20211122.Models
         public string Collation{ get; set; }
 
         /// <summary>
+        /// <p>过期时间</p>
+        /// </summary>
+        [JsonProperty("OfflineTime")]
+        public string OfflineTime{ get; set; }
+
+        /// <summary>
+        /// <p>全部 hybrid 节点磁盘购买规格之和，单位 GB；等于 Disk × StorageNodeNum</p><p>单位：GB</p>
+        /// </summary>
+        [JsonProperty("InstanceTotalDisk")]
+        public long? InstanceTotalDisk{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -489,6 +501,8 @@ namespace TencentCloud.Tdmysql.V20211122.Models
             this.SetParamArrayObj(map, prefix + "AutoScaleConfigs.", this.AutoScaleConfigs);
             this.SetParamSimple(map, prefix + "SSLStatus", this.SSLStatus);
             this.SetParamSimple(map, prefix + "Collation", this.Collation);
+            this.SetParamSimple(map, prefix + "OfflineTime", this.OfflineTime);
+            this.SetParamSimple(map, prefix + "InstanceTotalDisk", this.InstanceTotalDisk);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

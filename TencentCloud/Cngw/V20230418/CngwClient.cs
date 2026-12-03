@@ -28,7 +28,7 @@ namespace TencentCloud.Cngw.V20230418
 
        private const string endpoint = "cngw.tencentcloudapi.com";
        private const string version = "2023-04-18";
-       private const string sdkVersion = "SDK_NET_3.0.1541";
+       private const string sdkVersion = "SDK_NET_3.0.1549";
 
         /// <summary>
         /// Client constructor.
@@ -96,6 +96,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 创建 模型API 缓存策略
+        /// </summary>
+        /// <param name="req"><see cref="ApplyCloudNativeAPIGatewayLLMCacheRequest"/></param>
+        /// <returns><see cref="ApplyCloudNativeAPIGatewayLLMCacheResponse"/></returns>
+        public Task<ApplyCloudNativeAPIGatewayLLMCacheResponse> ApplyCloudNativeAPIGatewayLLMCache(ApplyCloudNativeAPIGatewayLLMCacheRequest req)
+        {
+            return InternalRequestAsync<ApplyCloudNativeAPIGatewayLLMCacheResponse>(req, "ApplyCloudNativeAPIGatewayLLMCache");
+        }
+
+        /// <summary>
+        /// 创建 模型API 缓存策略
+        /// </summary>
+        /// <param name="req"><see cref="ApplyCloudNativeAPIGatewayLLMCacheRequest"/></param>
+        /// <returns><see cref="ApplyCloudNativeAPIGatewayLLMCacheResponse"/></returns>
+        public ApplyCloudNativeAPIGatewayLLMCacheResponse ApplyCloudNativeAPIGatewayLLMCacheSync(ApplyCloudNativeAPIGatewayLLMCacheRequest req)
+        {
+            return InternalRequestAsync<ApplyCloudNativeAPIGatewayLLMCacheResponse>(req, "ApplyCloudNativeAPIGatewayLLMCache")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 添加密钥与资源的引用关系接口
         /// 【消费者批量自动分配 API Key｜修改：内部并发/配额逻辑，字段不变】ResourceType=Consumer 时与批量预留共用实例写锁，单消费者绑定配额使用当前锁定读。仍按原 SecretKeyId、ResourceIds 绑定；消费者目标最多一个，单密钥不能同时绑定多个消费者，成功仍返回 Result=true。此入口不新增 OperationDenied.BatchKeyPending；该错误属于下述四个变更入口的保护逻辑。
         /// </summary>
@@ -115,6 +136,31 @@ namespace TencentCloud.Cngw.V20230418
         public BindCloudNativeAPIGatewaySecretKeyResponse BindCloudNativeAPIGatewaySecretKeySync(BindCloudNativeAPIGatewaySecretKeyRequest req)
         {
             return InternalRequestAsync<BindCloudNativeAPIGatewaySecretKeyResponse>(req, "BindCloudNativeAPIGatewaySecretKey")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 检查AI网关配额是否冲突
+        /// 
+        /// 支持 ConsumerGroup。只检查同网关、同资源、同配额类型和同周期的规则是否已存在，停用规则也占用组合；Result=true 表示冲突，不检查上下级分配预算。
+        /// </summary>
+        /// <param name="req"><see cref="CheckCloudNativeAPIGatewayAIQuotaConflictRequest"/></param>
+        /// <returns><see cref="CheckCloudNativeAPIGatewayAIQuotaConflictResponse"/></returns>
+        public Task<CheckCloudNativeAPIGatewayAIQuotaConflictResponse> CheckCloudNativeAPIGatewayAIQuotaConflict(CheckCloudNativeAPIGatewayAIQuotaConflictRequest req)
+        {
+            return InternalRequestAsync<CheckCloudNativeAPIGatewayAIQuotaConflictResponse>(req, "CheckCloudNativeAPIGatewayAIQuotaConflict");
+        }
+
+        /// <summary>
+        /// 检查AI网关配额是否冲突
+        /// 
+        /// 支持 ConsumerGroup。只检查同网关、同资源、同配额类型和同周期的规则是否已存在，停用规则也占用组合；Result=true 表示冲突，不检查上下级分配预算。
+        /// </summary>
+        /// <param name="req"><see cref="CheckCloudNativeAPIGatewayAIQuotaConflictRequest"/></param>
+        /// <returns><see cref="CheckCloudNativeAPIGatewayAIQuotaConflictResponse"/></returns>
+        public CheckCloudNativeAPIGatewayAIQuotaConflictResponse CheckCloudNativeAPIGatewayAIQuotaConflictSync(CheckCloudNativeAPIGatewayAIQuotaConflictRequest req)
+        {
+            return InternalRequestAsync<CheckCloudNativeAPIGatewayAIQuotaConflictResponse>(req, "CheckCloudNativeAPIGatewayAIQuotaConflict")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -207,6 +253,31 @@ namespace TencentCloud.Cngw.V20230418
         public CreateAIGWCustomGuardrailPolicyResponse CreateAIGWCustomGuardrailPolicySync(CreateAIGWCustomGuardrailPolicyRequest req)
         {
             return InternalRequestAsync<CreateAIGWCustomGuardrailPolicyResponse>(req, "CreateAIGWCustomGuardrailPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建AI网关配额
+        /// 
+        /// 支持消费者和消费者组配额。组配额要求网关版本不低于 3.9.8、组处于 active 且不是系统未分组节点；允许超过上下级预算建议保存。
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayAIQuotaRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayAIQuotaResponse"/></returns>
+        public Task<CreateCloudNativeAPIGatewayAIQuotaResponse> CreateCloudNativeAPIGatewayAIQuota(CreateCloudNativeAPIGatewayAIQuotaRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayAIQuotaResponse>(req, "CreateCloudNativeAPIGatewayAIQuota");
+        }
+
+        /// <summary>
+        /// 创建AI网关配额
+        /// 
+        /// 支持消费者和消费者组配额。组配额要求网关版本不低于 3.9.8、组处于 active 且不是系统未分组节点；允许超过上下级预算建议保存。
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayAIQuotaRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayAIQuotaResponse"/></returns>
+        public CreateCloudNativeAPIGatewayAIQuotaResponse CreateCloudNativeAPIGatewayAIQuotaSync(CreateCloudNativeAPIGatewayAIQuotaRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayAIQuotaResponse>(req, "CreateCloudNativeAPIGatewayAIQuota")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -448,6 +519,31 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 删除AI网关配额
+        /// 
+        /// 按规则 Id 删除 Consumer 或 ConsumerGroup 配额；组织失效后仍可删除其规则。成功无业务 Result 字段。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayAIQuotaRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayAIQuotaResponse"/></returns>
+        public Task<DeleteCloudNativeAPIGatewayAIQuotaResponse> DeleteCloudNativeAPIGatewayAIQuota(DeleteCloudNativeAPIGatewayAIQuotaRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayAIQuotaResponse>(req, "DeleteCloudNativeAPIGatewayAIQuota");
+        }
+
+        /// <summary>
+        /// 删除AI网关配额
+        /// 
+        /// 按规则 Id 删除 Consumer 或 ConsumerGroup 配额；组织失效后仍可删除其规则。成功无业务 Result 字段。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayAIQuotaRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayAIQuotaResponse"/></returns>
+        public DeleteCloudNativeAPIGatewayAIQuotaResponse DeleteCloudNativeAPIGatewayAIQuotaSync(DeleteCloudNativeAPIGatewayAIQuotaRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayAIQuotaResponse>(req, "DeleteCloudNativeAPIGatewayAIQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除云原生网关AI服务来源
         /// </summary>
         /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayAIServiceSourceRequest"/></param>
@@ -532,6 +628,27 @@ namespace TencentCloud.Cngw.V20230418
         public DeleteCloudNativeAPIGatewayIPRestrictionResponse DeleteCloudNativeAPIGatewayIPRestrictionSync(DeleteCloudNativeAPIGatewayIPRestrictionRequest req)
         {
             return InternalRequestAsync<DeleteCloudNativeAPIGatewayIPRestrictionResponse>(req, "DeleteCloudNativeAPIGatewayIPRestriction")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除模型API 缓存策略
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayLLMCacheRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayLLMCacheResponse"/></returns>
+        public Task<DeleteCloudNativeAPIGatewayLLMCacheResponse> DeleteCloudNativeAPIGatewayLLMCache(DeleteCloudNativeAPIGatewayLLMCacheRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayLLMCacheResponse>(req, "DeleteCloudNativeAPIGatewayLLMCache");
+        }
+
+        /// <summary>
+        /// 删除模型API 缓存策略
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayLLMCacheRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayLLMCacheResponse"/></returns>
+        public DeleteCloudNativeAPIGatewayLLMCacheResponse DeleteCloudNativeAPIGatewayLLMCacheSync(DeleteCloudNativeAPIGatewayLLMCacheRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayLLMCacheResponse>(req, "DeleteCloudNativeAPIGatewayLLMCache")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -685,6 +802,48 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 查询创建或修改消费者组配额时的配置参考。按同配额类型和同周期返回 AllocatedQuota 及可选 SuggestedQuotaLimit，不读取实际用量、不预占额度、不阻止保存。无有效配额祖先时省略 SuggestedQuotaLimit，表示无上级限额约束。要求网关不低于 3.9.8、目标组 active 且非系统未分组节点。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWConsumerGroupAIQuotaAllocationRequest"/></param>
+        /// <returns><see cref="DescribeAIGWConsumerGroupAIQuotaAllocationResponse"/></returns>
+        public Task<DescribeAIGWConsumerGroupAIQuotaAllocationResponse> DescribeAIGWConsumerGroupAIQuotaAllocation(DescribeAIGWConsumerGroupAIQuotaAllocationRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWConsumerGroupAIQuotaAllocationResponse>(req, "DescribeAIGWConsumerGroupAIQuotaAllocation");
+        }
+
+        /// <summary>
+        /// 查询创建或修改消费者组配额时的配置参考。按同配额类型和同周期返回 AllocatedQuota 及可选 SuggestedQuotaLimit，不读取实际用量、不预占额度、不阻止保存。无有效配额祖先时省略 SuggestedQuotaLimit，表示无上级限额约束。要求网关不低于 3.9.8、目标组 active 且非系统未分组节点。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWConsumerGroupAIQuotaAllocationRequest"/></param>
+        /// <returns><see cref="DescribeAIGWConsumerGroupAIQuotaAllocationResponse"/></returns>
+        public DescribeAIGWConsumerGroupAIQuotaAllocationResponse DescribeAIGWConsumerGroupAIQuotaAllocationSync(DescribeAIGWConsumerGroupAIQuotaAllocationRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWConsumerGroupAIQuotaAllocationResponse>(req, "DescribeAIGWConsumerGroupAIQuotaAllocation")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 按当前组与祖先或下级组与直属成员的关系查询实际配额规则、用量和告警。返回启用及停用规则，不为无规则资源补零，不返回 DefaultPolicy。先筛选再分页，告警统计覆盖完整关系范围。自定义和同步组织均按全部父边及全部成员归属确定范围，不按 IsPrimary 筛选，重复资源去重。网关版本不低于 3.9.8，失效组可读取规则。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWConsumerGroupAIQuotaListRequest"/></param>
+        /// <returns><see cref="DescribeAIGWConsumerGroupAIQuotaListResponse"/></returns>
+        public Task<DescribeAIGWConsumerGroupAIQuotaListResponse> DescribeAIGWConsumerGroupAIQuotaList(DescribeAIGWConsumerGroupAIQuotaListRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWConsumerGroupAIQuotaListResponse>(req, "DescribeAIGWConsumerGroupAIQuotaList");
+        }
+
+        /// <summary>
+        /// 按当前组与祖先或下级组与直属成员的关系查询实际配额规则、用量和告警。返回启用及停用规则，不为无规则资源补零，不返回 DefaultPolicy。先筛选再分页，告警统计覆盖完整关系范围。自定义和同步组织均按全部父边及全部成员归属确定范围，不按 IsPrimary 筛选，重复资源去重。网关版本不低于 3.9.8，失效组可读取规则。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWConsumerGroupAIQuotaListRequest"/></param>
+        /// <returns><see cref="DescribeAIGWConsumerGroupAIQuotaListResponse"/></returns>
+        public DescribeAIGWConsumerGroupAIQuotaListResponse DescribeAIGWConsumerGroupAIQuotaListSync(DescribeAIGWConsumerGroupAIQuotaListRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWConsumerGroupAIQuotaListResponse>(req, "DescribeAIGWConsumerGroupAIQuotaList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 按一种业务资源类型分页查询绑定候选及 Route 占用情况。编辑策略时传 PolicyId 排除自身占用，选择时同时检查 Supported 和 Occupied。当前屏蔽的 Dify/Custom Agent、Legacy SSE MCP 不进入可绑定列表。创建策略时使用 ResourceId，不使用 RouteIds。
         /// 
         /// 本产品为 cngw，版本为 2023-04-18。公共参数及签名按云 API 规范配置；在 API Explorer 选择目标环境，示例正文仅为业务参数，中文诊断示例以公共参数 Language=zh-CN 为前提。响应业务字段统一位于 Response.Result，Response.RequestId 为云 API 请求 ID；HTTP 成功不代表 Result.Success=true。示例 ID、域名和鉴权值均为占位内容，须替换为实际值。
@@ -810,7 +969,7 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
-        /// 查询指定模型 API 的 IP 黑白名单配置。
+        /// 查询指定模型 API 的 IP 黑白名单配置。已配置时返回启用状态、名单类型和地址列表。
         /// </summary>
         /// <param name="req"><see cref="DescribeAIGWLLMModelAPIIPRestrictionRequest"/></param>
         /// <returns><see cref="DescribeAIGWLLMModelAPIIPRestrictionResponse"/></returns>
@@ -820,7 +979,7 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
-        /// 查询指定模型 API 的 IP 黑白名单配置。
+        /// 查询指定模型 API 的 IP 黑白名单配置。已配置时返回启用状态、名单类型和地址列表。
         /// </summary>
         /// <param name="req"><see cref="DescribeAIGWLLMModelAPIIPRestrictionRequest"/></param>
         /// <returns><see cref="DescribeAIGWLLMModelAPIIPRestrictionResponse"/></returns>
@@ -990,6 +1149,69 @@ namespace TencentCloud.Cngw.V20230418
         public DescribeCloudNativeAPIGatewayIPRestrictionResponse DescribeCloudNativeAPIGatewayIPRestrictionSync(DescribeCloudNativeAPIGatewayIPRestrictionRequest req)
         {
             return InternalRequestAsync<DescribeCloudNativeAPIGatewayIPRestrictionResponse>(req, "DescribeCloudNativeAPIGatewayIPRestriction")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询 模型API 缓存策略
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMCacheRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMCacheResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayLLMCacheResponse> DescribeCloudNativeAPIGatewayLLMCache(DescribeCloudNativeAPIGatewayLLMCacheRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMCacheResponse>(req, "DescribeCloudNativeAPIGatewayLLMCache");
+        }
+
+        /// <summary>
+        /// 查询 模型API 缓存策略
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMCacheRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMCacheResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayLLMCacheResponse DescribeCloudNativeAPIGatewayLLMCacheSync(DescribeCloudNativeAPIGatewayLLMCacheRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMCacheResponse>(req, "DescribeCloudNativeAPIGatewayLLMCache")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 分页查询模型API缓存策略列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMCacheListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMCacheListResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayLLMCacheListResponse> DescribeCloudNativeAPIGatewayLLMCacheList(DescribeCloudNativeAPIGatewayLLMCacheListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMCacheListResponse>(req, "DescribeCloudNativeAPIGatewayLLMCacheList");
+        }
+
+        /// <summary>
+        /// 分页查询模型API缓存策略列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMCacheListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMCacheListResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayLLMCacheListResponse DescribeCloudNativeAPIGatewayLLMCacheListSync(DescribeCloudNativeAPIGatewayLLMCacheListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMCacheListResponse>(req, "DescribeCloudNativeAPIGatewayLLMCacheList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询模型API缓存策略配置汇总信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse> DescribeCloudNativeAPIGatewayLLMCacheOverview(DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse>(req, "DescribeCloudNativeAPIGatewayLLMCacheOverview");
+        }
+
+        /// <summary>
+        /// 查询模型API缓存策略配置汇总信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse DescribeCloudNativeAPIGatewayLLMCacheOverviewSync(DescribeCloudNativeAPIGatewayLLMCacheOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMCacheOverviewResponse>(req, "DescribeCloudNativeAPIGatewayLLMCacheOverview")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1497,7 +1719,7 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
-        /// 创建或整体覆盖指定模型 API 的 IP 黑白名单配置。PUT 覆盖语义（每次以请求值为最终态）。
+        /// 为指定模型 API 启用、更新或关闭 IP 黑白名单。启用时须提供名单类型和 IP 地址列表。每次请求整体覆盖原配置。
         /// </summary>
         /// <param name="req"><see cref="ModifyAIGWLLMModelAPIIPRestrictionRequest"/></param>
         /// <returns><see cref="ModifyAIGWLLMModelAPIIPRestrictionResponse"/></returns>
@@ -1507,13 +1729,38 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
-        /// 创建或整体覆盖指定模型 API 的 IP 黑白名单配置。PUT 覆盖语义（每次以请求值为最终态）。
+        /// 为指定模型 API 启用、更新或关闭 IP 黑白名单。启用时须提供名单类型和 IP 地址列表。每次请求整体覆盖原配置。
         /// </summary>
         /// <param name="req"><see cref="ModifyAIGWLLMModelAPIIPRestrictionRequest"/></param>
         /// <returns><see cref="ModifyAIGWLLMModelAPIIPRestrictionResponse"/></returns>
         public ModifyAIGWLLMModelAPIIPRestrictionResponse ModifyAIGWLLMModelAPIIPRestrictionSync(ModifyAIGWLLMModelAPIIPRestrictionRequest req)
         {
             return InternalRequestAsync<ModifyAIGWLLMModelAPIIPRestrictionResponse>(req, "ModifyAIGWLLMModelAPIIPRestriction")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改AI网关配额
+        /// 
+        /// 根据规则 Id 修改，不能更换资源绑定。除 GatewayId、Id 外均可选；仅停用时可清理失效组规则。ConsumerGroup 只支持 Reject，修改规则不强校验上下级分配预算。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayAIQuotaRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayAIQuotaResponse"/></returns>
+        public Task<ModifyCloudNativeAPIGatewayAIQuotaResponse> ModifyCloudNativeAPIGatewayAIQuota(ModifyCloudNativeAPIGatewayAIQuotaRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayAIQuotaResponse>(req, "ModifyCloudNativeAPIGatewayAIQuota");
+        }
+
+        /// <summary>
+        /// 修改AI网关配额
+        /// 
+        /// 根据规则 Id 修改，不能更换资源绑定。除 GatewayId、Id 外均可选；仅停用时可清理失效组规则。ConsumerGroup 只支持 Reject，修改规则不强校验上下级分配预算。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayAIQuotaRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayAIQuotaResponse"/></returns>
+        public ModifyCloudNativeAPIGatewayAIQuotaResponse ModifyCloudNativeAPIGatewayAIQuotaSync(ModifyCloudNativeAPIGatewayAIQuotaRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayAIQuotaResponse>(req, "ModifyCloudNativeAPIGatewayAIQuota")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

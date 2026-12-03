@@ -25,7 +25,7 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
-        /// 创建托管存储内表sql语句描述
+        /// <p>创建托管存储内表sql语句描述</p>
         /// </summary>
         [JsonProperty("Execution")]
         public Execution Execution{ get; set; }

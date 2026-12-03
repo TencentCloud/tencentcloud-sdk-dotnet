@@ -25,68 +25,74 @@ namespace TencentCloud.Cloudapp.V20220530.Models
     {
         
         /// <summary>
-        /// 售卖参数标识
+        /// <p>售卖参数标识</p>
         /// </summary>
         [JsonProperty("ParamKey")]
         public string ParamKey{ get; set; }
 
         /// <summary>
-        /// 售卖参数的展示名称
+        /// <p>售卖参数的展示名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ParamKeyName")]
         public string ParamKeyName{ get; set; }
 
         /// <summary>
-        /// 参数 Id
+        /// <p>参数 Id</p>
         /// </summary>
         [JsonProperty("ParamId")]
         public string ParamId{ get; set; }
 
         /// <summary>
-        /// 参数值 Id
+        /// <p>参数值 Id</p>
         /// </summary>
         [JsonProperty("ParamValueId")]
         public string ParamValueId{ get; set; }
 
         /// <summary>
-        /// 售卖参数值，当ParamType=Quant时，该值有可能为Null
+        /// <p>售卖参数值，当ParamType=Quant时，该值有可能为Null</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ParamValue")]
         public string ParamValue{ get; set; }
 
         /// <summary>
-        /// 售卖参数值的展示名称
+        /// <p>售卖参数值的展示名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ParamValueName")]
         public string ParamValueName{ get; set; }
 
         /// <summary>
-        /// 售卖参数的类型，目前支持枚举类Enum/数量类Quant
+        /// <p>售卖参数的类型，目前支持枚举类Enum/数量类Quant</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ParamType")]
         public string ParamType{ get; set; }
 
         /// <summary>
-        /// 模块ID
+        /// <p>模块ID</p>
         /// </summary>
         [JsonProperty("ModuleId")]
         public string ModuleId{ get; set; }
 
         /// <summary>
-        /// 模块key
+        /// <p>模块key</p>
         /// </summary>
         [JsonProperty("ModuleKey")]
         public string ModuleKey{ get; set; }
 
         /// <summary>
-        /// 模块名称
+        /// <p>模块名称</p>
         /// </summary>
         [JsonProperty("ModuleName")]
         public string ModuleName{ get; set; }
+
+        /// <summary>
+        /// <p>规格单位</p>
+        /// </summary>
+        [JsonProperty("ParamUnit")]
+        public string ParamUnit{ get; set; }
 
 
         /// <summary>
@@ -104,6 +110,7 @@ namespace TencentCloud.Cloudapp.V20220530.Models
             this.SetParamSimple(map, prefix + "ModuleId", this.ModuleId);
             this.SetParamSimple(map, prefix + "ModuleKey", this.ModuleKey);
             this.SetParamSimple(map, prefix + "ModuleName", this.ModuleName);
+            this.SetParamSimple(map, prefix + "ParamUnit", this.ParamUnit);
         }
     }
 }

@@ -25,19 +25,19 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 网卡名
+        /// <p>网卡名</p>
         /// </summary>
         [JsonProperty("NetInfoName")]
         public string NetInfoName{ get; set; }
 
         /// <summary>
-        /// 公网IP
+        /// <p>公网IP</p>
         /// </summary>
         [JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
-        /// 指标数据（bps/ms/%）
+        /// <p>指标数据</p>
         /// </summary>
         [JsonProperty("Current")]
         public float? Current{ get; set; }

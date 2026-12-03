@@ -25,166 +25,154 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 公网IP
+        /// <p>公网IP</p>
         /// </summary>
         [JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
-        /// 公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP
+        /// <p>公网 IP 类型 1 公网,2 弹性,3 弹性ipv6,4 anycastIP, 6 HighQualityEIP</p>
         /// </summary>
         [JsonProperty("PublicIpType")]
         public long? PublicIpType{ get; set; }
 
         /// <summary>
-        /// 实例ID
+        /// <p>实例ID</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 实例名
+        /// <p>实例名</p>
         /// </summary>
         [JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// 内网IP
+        /// <p>内网IP</p>
         /// </summary>
         [JsonProperty("IntranetIp")]
         public string IntranetIp{ get; set; }
 
         /// <summary>
-        /// 资产类型
+        /// <p>资产类型</p>
         /// </summary>
         [JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
-        /// 地域
+        /// <p>地域</p>
         /// </summary>
         [JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// 风险端口数
+        /// <p>风险端口数</p>
         /// </summary>
         [JsonProperty("PortRiskCount")]
         public long? PortRiskCount{ get; set; }
 
         /// <summary>
-        /// 最近扫描时间
+        /// <p>最近扫描时间</p>
         /// </summary>
         [JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
         /// <summary>
-        /// 是否为region eip
-        /// 0 不为region eip，不能选择串行
-        /// 1 为region eip 可以选择串行
+        /// <p>是否为region eip<br>0 不为region eip，不能选择串行<br>1 为region eip 可以选择串行</p>
         /// </summary>
         [JsonProperty("IsRegionEip")]
         public long? IsRegionEip{ get; set; }
 
         /// <summary>
-        /// EIP 所关联的VPC
+        /// <p>EIP 所关联的VPC</p>
         /// </summary>
         [JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// 0: 该地域暂未支持串行
-        /// 1: 该用户未在该地域配置串行带宽
-        /// 2: 该用户已在该地域配置串行带宽，可以开启串行开关
-        /// 3. 该地域可以支持串行，但是未部署公共集群
+        /// <p>0: 该地域暂未支持串行<br>1: 该用户未在该地域配置串行带宽<br>2: 该用户已在该地域配置串行带宽，可以开启串行开关</p><ol start="3"><li>该地域可以支持串行，但是未部署公共集群</li></ol>
         /// </summary>
         [JsonProperty("IsSerialRegion")]
         public long? IsSerialRegion{ get; set; }
 
         /// <summary>
-        /// 0: 不是公网CLB 可以开启串行开关
-        /// 1: 是公网CLB 不可以开启串行开关
+        /// <p>0: 不是公网CLB 可以开启串行开关<br>1: 是公网CLB 不可以开启串行开关</p>
         /// </summary>
         [JsonProperty("IsPublicClb")]
         public long? IsPublicClb{ get; set; }
 
         /// <summary>
-        /// 0: 开启开关时提示要创建私有连接。
-        /// 1: 关闭该开关时提示删除私有连接。
-        /// 如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。
+        /// <p>0: 开启开关时提示要创建私有连接。<br>1: 关闭该开关时提示删除私有连接。<br>如果大于 1: 关闭开关 、开启开关不需提示创建删除私有连接。</p>
         /// </summary>
         [JsonProperty("EndpointBindEipNum")]
         public long? EndpointBindEipNum{ get; set; }
 
         /// <summary>
-        /// 扫描深度
+        /// <p>扫描深度</p>
         /// </summary>
         [JsonProperty("ScanMode")]
         public string ScanMode{ get; set; }
 
         /// <summary>
-        /// 扫描状态
+        /// <p>扫描状态</p>
         /// </summary>
         [JsonProperty("ScanStatus")]
         public long? ScanStatus{ get; set; }
 
         /// <summary>
-        /// 开关状态
-        /// 0 : 关闭
-        /// 1 : 开启
-        /// 2 : 开启中
-        /// 3 : 关闭中
-        /// 4 : 异常
+        /// <p>开关状态<br>0 : 关闭<br>1 : 开启<br>2 : 开启中<br>3 : 关闭中<br>4 : 异常</p>
         /// </summary>
         [JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// 私有连接ID
+        /// <p>私有连接ID</p>
         /// </summary>
         [JsonProperty("EndpointId")]
         public string EndpointId{ get; set; }
 
         /// <summary>
-        /// 私有连接IP
+        /// <p>私有连接IP</p>
         /// </summary>
         [JsonProperty("EndpointIp")]
         public string EndpointIp{ get; set; }
 
         /// <summary>
-        /// 0 : 旁路
-        /// 1 : 串行
-        /// 2 : 正在模式切换
+        /// <p>0 : 旁路<br>1 : 串行<br>2 : 正在模式切换</p>
         /// </summary>
         [JsonProperty("SwitchMode")]
         public ulong? SwitchMode{ get; set; }
 
         /// <summary>
-        /// 开关权重
+        /// <p>开关权重</p>
         /// </summary>
         [JsonProperty("SwitchWeight")]
         public long? SwitchWeight{ get; set; }
 
         /// <summary>
-        /// 域名化CLB的域名
+        /// <p>域名化CLB的域名</p>
         /// </summary>
         [JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
-        /// IP超量状态
+        /// <p>IP超量状态</p>
         /// </summary>
         [JsonProperty("OverUsedStatus")]
         public long? OverUsedStatus{ get; set; }
 
         /// <summary>
-        /// 0 都不支持
-        /// 1 支持旁路
-        /// 2 支持串行
-        /// 3 旁路串行都支持
+        /// <p>0 都不支持<br>1 支持旁路<br>2 支持串行<br>3 旁路串行都支持</p>
         /// </summary>
         [JsonProperty("SwitchSupportType")]
         public long? SwitchSupportType{ get; set; }
+
+        /// <summary>
+        /// <p>资产状态展示</p><p>枚举值：</p><ul><li>0： 资产状态未同步</li><li>1： 资产状态已同步</li></ul>
+        /// </summary>
+        [JsonProperty("EipChecked")]
+        public long? EipChecked{ get; set; }
 
 
         /// <summary>
@@ -216,6 +204,7 @@ namespace TencentCloud.Cfw.V20190904.Models
             this.SetParamSimple(map, prefix + "Domain", this.Domain);
             this.SetParamSimple(map, prefix + "OverUsedStatus", this.OverUsedStatus);
             this.SetParamSimple(map, prefix + "SwitchSupportType", this.SwitchSupportType);
+            this.SetParamSimple(map, prefix + "EipChecked", this.EipChecked);
         }
     }
 }

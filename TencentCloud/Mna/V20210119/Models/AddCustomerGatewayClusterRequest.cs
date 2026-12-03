@@ -37,7 +37,7 @@ namespace TencentCloud.Mna.V20210119.Models
         public string BigArea{ get; set; }
 
         /// <summary>
-        /// <p>地域标识。最大 32 字符。例如 ap-guangzhou。</p>
+        /// <p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
         /// </summary>
         [JsonProperty("RegionId")]
         public string RegionId{ get; set; }

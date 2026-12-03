@@ -28,7 +28,7 @@ namespace TencentCloud.Ecc.V20181213
 
        private const string endpoint = "ecc.tencentcloudapi.com";
        private const string version = "2018-12-13";
-       private const string sdkVersion = "SDK_NET_3.0.1273";
+       private const string sdkVersion = "SDK_NET_3.0.1549";
 
         /// <summary>
         /// Client constructor.
@@ -54,6 +54,8 @@ namespace TencentCloud.Ecc.V20181213
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// https://ecc.tencentcloudapi.com/?Action=CorrectMultiImage
         /// 多图像识别批改接口
         /// </summary>
@@ -65,6 +67,8 @@ namespace TencentCloud.Ecc.V20181213
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// https://ecc.tencentcloudapi.com/?Action=CorrectMultiImage
         /// 多图像识别批改接口
         /// </summary>
@@ -77,6 +81,8 @@ namespace TencentCloud.Ecc.V20181213
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// 异步任务结果查询接口
         /// </summary>
         /// <param name="req"><see cref="DescribeTaskRequest"/></param>
@@ -87,6 +93,8 @@ namespace TencentCloud.Ecc.V20181213
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// 异步任务结果查询接口
         /// </summary>
         /// <param name="req"><see cref="DescribeTaskRequest"/></param>
@@ -98,6 +106,8 @@ namespace TencentCloud.Ecc.V20181213
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// 纯文本英语作文批改
         /// </summary>
         /// <param name="req"><see cref="ECCRequest"/></param>
@@ -108,6 +118,8 @@ namespace TencentCloud.Ecc.V20181213
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// 纯文本英语作文批改
         /// </summary>
         /// <param name="req"><see cref="ECCRequest"/></param>
@@ -119,6 +131,8 @@ namespace TencentCloud.Ecc.V20181213
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// https://ecc.tencentcloudapi.com/?Action=EHOCR
         /// 图像识别批改接口
         /// </summary>
@@ -130,6 +144,8 @@ namespace TencentCloud.Ecc.V20181213
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// https://ecc.tencentcloudapi.com/?Action=EHOCR
         /// 图像识别批改接口
         /// </summary>

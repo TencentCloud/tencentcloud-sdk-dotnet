@@ -163,6 +163,12 @@ namespace TencentCloud.Tione.V20211111.Models
         public string CallbackUrl{ get; set; }
 
         /// <summary>
+        /// <p>配置调度策略</p>
+        /// </summary>
+        [JsonProperty("SchedulePolicy")]
+        public SchedulePolicy SchedulePolicy{ get; set; }
+
+        /// <summary>
         /// <p>编码后的任务启动命令，与StartCmdInfo同时配置时，仅当前参数生效</p>
         /// </summary>
         [JsonProperty("EncodedStartCmdInfo")]
@@ -233,6 +239,7 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "Remark", this.Remark);
             this.SetParamSimple(map, prefix + "DataSource", this.DataSource);
             this.SetParamSimple(map, prefix + "CallbackUrl", this.CallbackUrl);
+            this.SetParamObj(map, prefix + "SchedulePolicy.", this.SchedulePolicy);
             this.SetParamObj(map, prefix + "EncodedStartCmdInfo.", this.EncodedStartCmdInfo);
             this.SetParamArrayObj(map, prefix + "CodeRepos.", this.CodeRepos);
             this.SetParamObj(map, prefix + "ExposeNetworkConfig.", this.ExposeNetworkConfig);

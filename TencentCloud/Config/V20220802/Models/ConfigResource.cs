@@ -25,32 +25,50 @@ namespace TencentCloud.Config.V20220802.Models
     {
         
         /// <summary>
-        /// 产品
+        /// <p>产品</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
-        /// 产品名
+        /// <p>产品名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
-        /// 资源类型
+        /// <p>资源类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
-        /// 资源类型名
+        /// <p>资源类型名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ResourceTypeName")]
         public string ResourceTypeName{ get; set; }
+
+        /// <summary>
+        /// <p>跳转链接</p>
+        /// </summary>
+        [JsonProperty("LinkUrl")]
+        public string LinkUrl{ get; set; }
+
+        /// <summary>
+        /// <p>资源类型英文字段</p>
+        /// </summary>
+        [JsonProperty("ResourceTypeNameEn")]
+        public string ResourceTypeNameEn{ get; set; }
+
+        /// <summary>
+        /// <p>产品名称英文字段</p>
+        /// </summary>
+        [JsonProperty("ProductNameEn")]
+        public string ProductNameEn{ get; set; }
 
 
         /// <summary>
@@ -62,6 +80,9 @@ namespace TencentCloud.Config.V20220802.Models
             this.SetParamSimple(map, prefix + "ProductName", this.ProductName);
             this.SetParamSimple(map, prefix + "ResourceType", this.ResourceType);
             this.SetParamSimple(map, prefix + "ResourceTypeName", this.ResourceTypeName);
+            this.SetParamSimple(map, prefix + "LinkUrl", this.LinkUrl);
+            this.SetParamSimple(map, prefix + "ResourceTypeNameEn", this.ResourceTypeNameEn);
+            this.SetParamSimple(map, prefix + "ProductNameEn", this.ProductNameEn);
         }
     }
 }

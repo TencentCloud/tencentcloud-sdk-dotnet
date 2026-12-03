@@ -25,31 +25,31 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
-        /// 表基本信息
+        /// <p>表基本信息</p>
         /// </summary>
         [JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
-        /// 字段信息
+        /// <p>字段信息</p>
         /// </summary>
         [JsonProperty("Columns")]
         public TColumn[] Columns{ get; set; }
 
         /// <summary>
-        /// 分区信息
+        /// <p>分区信息</p>
         /// </summary>
         [JsonProperty("Partitions")]
         public TPartition[] Partitions{ get; set; }
 
         /// <summary>
-        /// 属性
+        /// <p>属性</p>
         /// </summary>
         [JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
-        /// V2 upsert表 upsert键
+        /// <p>V2 upsert表 upsert键</p>
         /// </summary>
         [JsonProperty("UpsertKeys")]
         public string[] UpsertKeys{ get; set; }

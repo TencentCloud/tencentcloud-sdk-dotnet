@@ -25,31 +25,31 @@ namespace TencentCloud.Tdmysql.V20211122.Models
     {
         
         /// <summary>
-        /// 实例ID
+        /// <p>实例ID</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 希望转到的VPC网络的VpcId
+        /// <p>希望转到的VPC网络的VpcId</p>
         /// </summary>
         [JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// 希望转到的VPC网络的子网ID
+        /// <p>希望转到的VPC网络的子网ID</p>
         /// </summary>
         [JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。
+        /// <p>VIP保留时长，单位小时，取值范围（0~168），0表示立即释放，有一分钟释放延迟。不传此参数，默认24小时释放VIP。</p>
         /// </summary>
         [JsonProperty("VipReleaseDelay")]
         public ulong? VipReleaseDelay{ get; set; }
 
         /// <summary>
-        /// 指定vip变更，不填表示随机vip
+        /// <p>指定vip变更，不填表示随机vip</p>
         /// </summary>
         [JsonProperty("Vip")]
         public string Vip{ get; set; }

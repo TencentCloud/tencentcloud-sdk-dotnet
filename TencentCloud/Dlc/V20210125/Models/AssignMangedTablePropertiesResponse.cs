@@ -25,7 +25,7 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
-        /// 分配的原生表表属性
+        /// <p>分配的原生表表属性</p>
         /// </summary>
         [JsonProperty("Properties")]
         public Property[] Properties{ get; set; }

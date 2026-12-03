@@ -28,7 +28,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
 
        private const string endpoint = "workbuddyenterprise.tencentcloudapi.com";
        private const string version = "2026-07-09";
-       private const string sdkVersion = "SDK_NET_3.0.1547";
+       private const string sdkVersion = "SDK_NET_3.0.1549";
 
         /// <summary>
         /// Client constructor.
@@ -76,6 +76,8 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
 
         /// <summary>
         /// 创建一个新的 Managed Agent，同时自动生成 default 版本。配置采用 Manifest v2.0。
+        /// 
+        /// Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
         /// </summary>
         /// <param name="req"><see cref="CreateAgentRequest"/></param>
         /// <returns><see cref="CreateAgentResponse"/></returns>
@@ -86,6 +88,8 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
 
         /// <summary>
         /// 创建一个新的 Managed Agent，同时自动生成 default 版本。配置采用 Manifest v2.0。
+        /// 
+        /// Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
         /// </summary>
         /// <param name="req"><see cref="CreateAgentRequest"/></param>
         /// <returns><see cref="CreateAgentResponse"/></returns>
@@ -118,6 +122,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
 
         /// <summary>
         /// 完全新建版本：外部准备完整 Manifest 后直接传入，不引用任何已有版本。
+        /// Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
         /// </summary>
         /// <param name="req"><see cref="CreateAgentVersionRequest"/></param>
         /// <returns><see cref="CreateAgentVersionResponse"/></returns>
@@ -128,6 +133,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
 
         /// <summary>
         /// 完全新建版本：外部准备完整 Manifest 后直接传入，不引用任何已有版本。
+        /// Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
         /// </summary>
         /// <param name="req"><see cref="CreateAgentVersionRequest"/></param>
         /// <returns><see cref="CreateAgentVersionResponse"/></returns>
@@ -747,7 +753,8 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         }
 
         /// <summary>
-        /// 原地更新 default 或 test 版本的 Manifest / Model / Description / SandboxTemplateId / ConnectorSet（prod 版本冻结不可修改），五个可选字段至少提供一个。ConnectorSet 为全量覆盖语义：缺省表示不改动连接器绑定；空数组表示解绑全部连接器。
+        /// 原地更新 default 或 test 版本的 Manifest / Model / Description / SandboxTemplateId / ConnectorSet，五个可选字段至少提供一个。ConnectorSet 为全量覆盖语义：缺省表示不改动连接器绑定；空数组表示解绑全部连接器。
+        /// Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
         /// </summary>
         /// <param name="req"><see cref="ModifyAgentVersionRequest"/></param>
         /// <returns><see cref="ModifyAgentVersionResponse"/></returns>
@@ -757,7 +764,8 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         }
 
         /// <summary>
-        /// 原地更新 default 或 test 版本的 Manifest / Model / Description / SandboxTemplateId / ConnectorSet（prod 版本冻结不可修改），五个可选字段至少提供一个。ConnectorSet 为全量覆盖语义：缺省表示不改动连接器绑定；空数组表示解绑全部连接器。
+        /// 原地更新 default 或 test 版本的 Manifest / Model / Description / SandboxTemplateId / ConnectorSet，五个可选字段至少提供一个。ConnectorSet 为全量覆盖语义：缺省表示不改动连接器绑定；空数组表示解绑全部连接器。
+        /// Manifest v2.0结构见数据结构 AgentManifest，字段明细与校验规则见[《Agent Manifest 字段说明》](https://cloud.tencent.com/document/product/1831/139534)。
         /// </summary>
         /// <param name="req"><see cref="ModifyAgentVersionRequest"/></param>
         /// <returns><see cref="ModifyAgentVersionResponse"/></returns>

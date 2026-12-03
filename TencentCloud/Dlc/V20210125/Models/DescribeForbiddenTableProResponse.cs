@@ -25,6 +25,12 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
+        /// <p>被禁用的表属性列表，该列表的属性不可进行增删改操作</p>
+        /// </summary>
+        [JsonProperty("ForbiddenTableProperties")]
+        public string[] ForbiddenTableProperties{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -36,6 +42,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArraySimple(map, prefix + "ForbiddenTableProperties.", this.ForbiddenTableProperties);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

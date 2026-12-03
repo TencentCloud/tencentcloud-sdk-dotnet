@@ -84,6 +84,18 @@ namespace TencentCloud.Config.V20220802.Models
         [JsonProperty("ResourceTypes")]
         public string[] ResourceTypes{ get; set; }
 
+        /// <summary>
+        /// <p>描述英文字段</p>
+        /// </summary>
+        [JsonProperty("DescriptionEn")]
+        public string DescriptionEn{ get; set; }
+
+        /// <summary>
+        /// <p>规则名称英文字段</p>
+        /// </summary>
+        [JsonProperty("RuleNameEn")]
+        public string RuleNameEn{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -99,6 +111,8 @@ namespace TencentCloud.Config.V20220802.Models
             this.SetParamArrayObj(map, prefix + "CompliancePackRules.", this.CompliancePackRules);
             this.SetParamArrayObj(map, prefix + "Control.", this.Control);
             this.SetParamArraySimple(map, prefix + "ResourceTypes.", this.ResourceTypes);
+            this.SetParamSimple(map, prefix + "DescriptionEn", this.DescriptionEn);
+            this.SetParamSimple(map, prefix + "RuleNameEn", this.RuleNameEn);
         }
     }
 }

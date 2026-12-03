@@ -25,19 +25,19 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 互通规则列表
+        /// <p>互通规则列表</p>
         /// </summary>
         [JsonProperty("L3ConnList")]
         public L3ConnInfo[] L3ConnList{ get; set; }
 
         /// <summary>
-        /// 设备总记录条数
+        /// <p>互通规则总条数</p>
         /// </summary>
         [JsonProperty("Length")]
         public long? Length{ get; set; }
 
         /// <summary>
-        /// 总页数
+        /// <p>总页数</p>
         /// </summary>
         [JsonProperty("TotalPage")]
         public long? TotalPage{ get; set; }

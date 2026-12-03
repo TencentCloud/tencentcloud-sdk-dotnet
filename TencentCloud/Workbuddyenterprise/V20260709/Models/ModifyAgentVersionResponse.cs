@@ -25,67 +25,67 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
     {
         
         /// <summary>
-        /// 版本 ID
+        /// <p>版本 ID</p>
         /// </summary>
         [JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
-        /// Agent 业务 ID
+        /// <p>Agent 业务 ID</p>
         /// </summary>
         [JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
-        /// 版本名称
+        /// <p>版本名称</p>
         /// </summary>
         [JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
-        /// 版本类型：DEFAULT / TEST / PROD
+        /// <p>版本类型：DEFAULT / TEST / PROD</p>
         /// </summary>
         [JsonProperty("VersionType")]
         public string VersionType{ get; set; }
 
         /// <summary>
-        /// 版本变更说明
+        /// <p>版本变更说明</p>
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 模型标识
+        /// <p>模型标识</p>
         /// </summary>
         [JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
-        /// Manifest v2.0 精简 manifest 原文（JSON 字符串）
+        /// <p>Manifest v2.0 精简 manifest 原文（JSON 字符串）</p>
         /// </summary>
         [JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
-        /// 版本状态：DRAFT / ENABLED / DISABLED
+        /// <p>版本状态：DRAFT / ENABLED / DISABLED</p>
         /// </summary>
         [JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 创建时间
+        /// <p>创建时间</p>
         /// </summary>
         [JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
-        /// 更新时间
+        /// <p>更新时间</p>
         /// </summary>
         [JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
-        /// 绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。
+        /// <p>绑定的沙箱模板 ID；未绑定时为空，创建会话沙箱使用系统默认模板。</p>
         /// </summary>
         [JsonProperty("SandboxTemplateId")]
         public string SandboxTemplateId{ get; set; }

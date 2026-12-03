@@ -25,28 +25,25 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// license授权有效期 
-        /// 0：月度授权 
-        /// 1：永久授权 
-        /// -1：未知
+        /// <p>license授权有效期<br>0：月度授权<br>1：永久授权<br>-1：未知</p>
         /// </summary>
         [JsonProperty("LicensePayMode")]
         public long? LicensePayMode{ get; set; }
 
         /// <summary>
-        /// 付费方 0：客户付费 1：厂商付费
+        /// <p>付费方 0：客户付费 1：厂商付费</p>
         /// </summary>
         [JsonProperty("Payer")]
         public long? Payer{ get; set; }
 
         /// <summary>
-        /// 硬件序列号
+        /// <p>硬件序列号</p>
         /// </summary>
         [JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
-        /// 厂商名称
+        /// <p>厂商名称</p>
         /// </summary>
         [JsonProperty("Vendor")]
         public string Vendor{ get; set; }

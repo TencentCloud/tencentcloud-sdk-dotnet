@@ -25,31 +25,31 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 设备基本信息
+        /// <p>设备基本信息</p>
         /// </summary>
         [JsonProperty("DeviceBaseInfo")]
         public DeviceBaseInfo DeviceBaseInfo{ get; set; }
 
         /// <summary>
-        /// 设备网络信息
+        /// <p>设备网络信息</p>
         /// </summary>
         [JsonProperty("DeviceNetInfo")]
         public DeviceNetInfo[] DeviceNetInfo{ get; set; }
 
         /// <summary>
-        /// 聚合服务器地址
+        /// <p>聚合服务器地址</p>
         /// </summary>
         [JsonProperty("GatewaySite")]
         public string GatewaySite{ get; set; }
 
         /// <summary>
-        /// 业务下行速率
+        /// <p>业务下行速率</p><p>单位：bps</p>
         /// </summary>
         [JsonProperty("BusinessDownRate")]
         public float? BusinessDownRate{ get; set; }
 
         /// <summary>
-        /// 业务上行速率
+        /// <p>业务上行速率</p><p>单位：bps</p>
         /// </summary>
         [JsonProperty("BusinessUpRate")]
         public float? BusinessUpRate{ get; set; }

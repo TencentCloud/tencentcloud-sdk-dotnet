@@ -30,6 +30,18 @@ namespace TencentCloud.Dlc.V20210125.Models
         [JsonProperty("JobDefinitionId")]
         public string JobDefinitionId{ get; set; }
 
+        /// <summary>
+        /// <p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
+        /// </summary>
+        [JsonProperty("JobSource")]
+        public string JobSource{ get; set; }
+
+        /// <summary>
+        /// <p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
+        /// </summary>
+        [JsonProperty("SourceExtra")]
+        public string SourceExtra{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -37,6 +49,8 @@ namespace TencentCloud.Dlc.V20210125.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "JobDefinitionId", this.JobDefinitionId);
+            this.SetParamSimple(map, prefix + "JobSource", this.JobSource);
+            this.SetParamSimple(map, prefix + "SourceExtra", this.SourceExtra);
         }
     }
 }

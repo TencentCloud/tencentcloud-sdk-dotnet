@@ -25,34 +25,34 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 时间：s
+        /// <p>时间：s</p>
         /// </summary>
         [JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
-        /// 网关IP
+        /// <p>网关IP</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("GatewayIp")]
         public string GatewayIp{ get; set; }
 
         /// <summary>
-        /// 网关地址
+        /// <p>网关地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("GatewaySite")]
         public string GatewaySite{ get; set; }
 
         /// <summary>
-        /// 目标IP数量
+        /// <p>目标IP数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("IpCount")]
         public long? IpCount{ get; set; }
 
         /// <summary>
-        /// 目标IP列表
+        /// <p>目标IP列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("IpList")]

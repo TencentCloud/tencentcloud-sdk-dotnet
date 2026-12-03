@@ -25,7 +25,7 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 文件下载链接
+        /// <p>文件下载链接</p>
         /// </summary>
         [JsonProperty("FilePath")]
         public string FilePath{ get; set; }

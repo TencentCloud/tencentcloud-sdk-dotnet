@@ -25,25 +25,25 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 分组基本信息
+        /// <p>分组基本信息</p>
         /// </summary>
         [JsonProperty("GroupInfo")]
         public GroupInfo GroupInfo{ get; set; }
 
         /// <summary>
-        /// 分组中设备列表
+        /// <p>分组中设备列表</p>
         /// </summary>
         [JsonProperty("DeviceInfos")]
         public DeviceBaseInfo[] DeviceInfos{ get; set; }
 
         /// <summary>
-        /// 设备总记录条数
+        /// <p>设备总记录条数</p>
         /// </summary>
         [JsonProperty("Length")]
         public long? Length{ get; set; }
 
         /// <summary>
-        /// 总页数
+        /// <p>总页数</p>
         /// </summary>
         [JsonProperty("TotalPage")]
         public long? TotalPage{ get; set; }

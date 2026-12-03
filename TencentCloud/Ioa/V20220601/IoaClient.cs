@@ -28,7 +28,7 @@ namespace TencentCloud.Ioa.V20220601
 
        private const string endpoint = "ioa.tencentcloudapi.com";
        private const string version = "2022-06-01";
-       private const string sdkVersion = "SDK_NET_3.0.1542";
+       private const string sdkVersion = "SDK_NET_3.0.1549";
 
         /// <summary>
         /// Client constructor.
@@ -281,6 +281,27 @@ namespace TencentCloud.Ioa.V20220601
         public DeleteAccountGroupResourcesResponse DeleteAccountGroupResourcesSync(DeleteAccountGroupResourcesRequest req)
         {
             return InternalRequestAsync<DeleteAccountGroupResourcesResponse>(req, "DeleteAccountGroupResources")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除对应的业务资源，会进行权限校验,私有化调用path为：capi/GatewayResource/DeleteBusinessResource
+        /// </summary>
+        /// <param name="req"><see cref="DeleteBusinessResourceRequest"/></param>
+        /// <returns><see cref="DeleteBusinessResourceResponse"/></returns>
+        public Task<DeleteBusinessResourceResponse> DeleteBusinessResource(DeleteBusinessResourceRequest req)
+        {
+            return InternalRequestAsync<DeleteBusinessResourceResponse>(req, "DeleteBusinessResource");
+        }
+
+        /// <summary>
+        /// 删除对应的业务资源，会进行权限校验,私有化调用path为：capi/GatewayResource/DeleteBusinessResource
+        /// </summary>
+        /// <param name="req"><see cref="DeleteBusinessResourceRequest"/></param>
+        /// <returns><see cref="DeleteBusinessResourceResponse"/></returns>
+        public DeleteBusinessResourceResponse DeleteBusinessResourceSync(DeleteBusinessResourceRequest req)
+        {
+            return InternalRequestAsync<DeleteBusinessResourceResponse>(req, "DeleteBusinessResource")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

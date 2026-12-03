@@ -37,7 +37,7 @@ namespace TencentCloud.Cngw.V20230418.Models
         public string ModelAPIId{ get; set; }
 
         /// <summary>
-        /// <p>是否启用 IP 黑白名单</p>
+        /// <p>是否启用 IP 黑白名单。省略时默认启用；传 false 表示关闭。启用时须同时传入 RestrictionType 和 AddressList。</p>
         /// </summary>
         [JsonProperty("Enable")]
         public bool? Enable{ get; set; }

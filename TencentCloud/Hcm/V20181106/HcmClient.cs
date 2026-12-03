@@ -28,7 +28,7 @@ namespace TencentCloud.Hcm.V20181106
 
        private const string endpoint = "hcm.tencentcloudapi.com";
        private const string version = "2018-11-06";
-       private const string sdkVersion = "SDK_NET_3.0.1408";
+       private const string sdkVersion = "SDK_NET_3.0.1549";
 
         /// <summary>
         /// Client constructor.
@@ -54,6 +54,8 @@ namespace TencentCloud.Hcm.V20181106
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// 速算题目批改接口，根据用户上传的图片或图片的URL识别图片中的数学算式，进而给出算式的正确性评估。
         /// </summary>
         /// <param name="req"><see cref="EvaluationRequest"/></param>
@@ -64,6 +66,8 @@ namespace TencentCloud.Hcm.V20181106
         }
 
         /// <summary>
+        /// 产品规划
+        /// 
         /// 速算题目批改接口，根据用户上传的图片或图片的URL识别图片中的数学算式，进而给出算式的正确性评估。
         /// </summary>
         /// <param name="req"><see cref="EvaluationRequest"/></param>

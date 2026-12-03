@@ -25,64 +25,55 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 新建设备的名称
+        /// <p>新建设备的名称</p>
         /// </summary>
         [JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
-        /// 新建设备的备注
+        /// <p>新建设备的备注</p>
         /// </summary>
         [JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成
+        /// <p>新建设备的base64密钥字符串，非必选，如果不填写则由系统自动生成</p>
         /// </summary>
         [JsonProperty("DataKey")]
         public string DataKey{ get; set; }
 
         /// <summary>
-        /// 是否设置预置密钥。
-        /// true：设置预置密钥；
-        /// false：不设置预置密钥。
+        /// <p>是否设置预置密钥。<br>true：设置预置密钥；<br>false：不设置预置密钥。</p>
         /// </summary>
         [JsonProperty("Encrypted")]
         public bool? Encrypted{ get; set; }
 
         /// <summary>
-        /// 接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。
-        /// 具体含义：
-        /// 公有云网关：即该设备只能接入公有云网关（就近接入）
-        /// 自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）
-        /// 公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）
+        /// <p>接入环境。0：公有云网关；1：自有网关；2：公有云网关和自有网关。不填默认公有云网关。<br>具体含义：<br>公有云网关：即该设备只能接入公有云网关（就近接入）<br>自有网关：即该设备只能接入已经注册上线的自有网关（就近接入或固定ip接入）<br>公有云网关和自有网关：即该设备同时可以接入公有云网关和已经注册上线的自有网关（就近接入或固定ip接入）</p>
         /// </summary>
         [JsonProperty("AccessScope")]
         public long? AccessScope{ get; set; }
 
         /// <summary>
-        /// license付费方式： 
-        /// 0，月度授权 
-        /// 1，永久授权 
-        /// 若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用
+        /// <p>license付费方式：<br>0，月度授权<br>1，永久授权<br>若不传则默认为月度授权，永久授权设备需要调用OrderPerLicense接口支付授权费，否则设备无法使用</p>
         /// </summary>
         [JsonProperty("LicensePayMode")]
         public long? LicensePayMode{ get; set; }
 
         /// <summary>
-        /// 设备分组名称，非必选，预留参数，需要分组时传入GroupId
+        /// <p>设备分组名称，非必选，预留参数，需要分组时传入GroupId</p>
         /// </summary>
         [JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
-        /// 设备分组ID，非必选，如果不填写则默认设备无分组
+        /// <p>设备分组ID，非必选，如果不填写则默认设备无分组</p>
         /// </summary>
         [JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
-        /// 设备无流量包处理方式，0: 按量付费，1: 截断加速
+        /// <p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
         /// </summary>
         [JsonProperty("FlowTrunc")]
         public long? FlowTrunc{ get; set; }

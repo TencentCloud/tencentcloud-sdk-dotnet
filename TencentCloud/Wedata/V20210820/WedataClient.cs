@@ -28,7 +28,7 @@ namespace TencentCloud.Wedata.V20210820
 
        private const string endpoint = "wedata.tencentcloudapi.com";
        private const string version = "2021-08-20";
-       private const string sdkVersion = "SDK_NET_3.0.1548";
+       private const string sdkVersion = "SDK_NET_3.0.1549";
 
         /// <summary>
         /// Client constructor.
@@ -4004,6 +4004,27 @@ namespace TencentCloud.Wedata.V20210820
         public DescribeTableMetasResponse DescribeTableMetasSync(DescribeTableMetasRequest req)
         {
             return InternalRequestAsync<DescribeTableMetasResponse>(req, "DescribeTableMetas")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取不带字段信息的表元数据list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTableMetasWithoutColumnRequest"/></param>
+        /// <returns><see cref="DescribeTableMetasWithoutColumnResponse"/></returns>
+        public Task<DescribeTableMetasWithoutColumnResponse> DescribeTableMetasWithoutColumn(DescribeTableMetasWithoutColumnRequest req)
+        {
+            return InternalRequestAsync<DescribeTableMetasWithoutColumnResponse>(req, "DescribeTableMetasWithoutColumn");
+        }
+
+        /// <summary>
+        /// 获取不带字段信息的表元数据list
+        /// </summary>
+        /// <param name="req"><see cref="DescribeTableMetasWithoutColumnRequest"/></param>
+        /// <returns><see cref="DescribeTableMetasWithoutColumnResponse"/></returns>
+        public DescribeTableMetasWithoutColumnResponse DescribeTableMetasWithoutColumnSync(DescribeTableMetasWithoutColumnRequest req)
+        {
+            return InternalRequestAsync<DescribeTableMetasWithoutColumnResponse>(req, "DescribeTableMetasWithoutColumn")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

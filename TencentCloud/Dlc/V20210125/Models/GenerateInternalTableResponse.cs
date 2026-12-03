@@ -25,13 +25,13 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
-        /// 返回sql
+        /// <p>返回sql</p>
         /// </summary>
         [JsonProperty("Execution")]
         public Execution Execution{ get; set; }
 
         /// <summary>
-        /// 是否tciceberg
+        /// <p>是否tciceberg</p>
         /// </summary>
         [JsonProperty("IsTIcebergSql")]
         public bool? IsTIcebergSql{ get; set; }

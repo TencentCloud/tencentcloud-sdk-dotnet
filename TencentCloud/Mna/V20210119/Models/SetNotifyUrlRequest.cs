@@ -25,19 +25,19 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 告警通知回调url
+        /// <p>告警通知回调url</p>
         /// </summary>
         [JsonProperty("NotifyUrl")]
         public string NotifyUrl{ get; set; }
 
         /// <summary>
-        /// 告警通知回调key
+        /// <p>告警通知回调key</p>
         /// </summary>
         [JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
-        /// 流量包的告警阈值
+        /// <p>流量包的告警阈值，设置阈值时则Url和Key不能为空</p><p>单位：%</p>
         /// </summary>
         [JsonProperty("AlarmValue")]
         public long? AlarmValue{ get; set; }

@@ -25,49 +25,49 @@ namespace TencentCloud.Wedata.V20210820.Models
     {
         
         /// <summary>
-        /// 表ID
+        /// <p>表ID</p>
         /// </summary>
         [JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
-        /// 统计日期
+        /// <p>统计日期</p>
         /// </summary>
         [JsonProperty("DayTime")]
         public string DayTime{ get; set; }
 
         /// <summary>
-        /// 表完整性评分
+        /// <p>表完整性评分</p>
         /// </summary>
         [JsonProperty("Integrity")]
         public float? Integrity{ get; set; }
 
         /// <summary>
-        /// 表保障性评分
+        /// <p>表保障性评分</p>
         /// </summary>
         [JsonProperty("Safety")]
         public float? Safety{ get; set; }
 
         /// <summary>
-        /// 表及时性评分
+        /// <p>表及时性评分</p>
         /// </summary>
         [JsonProperty("Timeliness")]
         public float? Timeliness{ get; set; }
 
         /// <summary>
-        /// 表稳定性评分
+        /// <p>表稳定性评分</p>
         /// </summary>
         [JsonProperty("Stability")]
         public float? Stability{ get; set; }
 
         /// <summary>
-        /// 表规范性评分
+        /// <p>表规范性评分</p>
         /// </summary>
         [JsonProperty("Normative")]
         public float? Normative{ get; set; }
 
         /// <summary>
-        /// 资产评分平均分
+        /// <p>资产评分平均分</p>
         /// </summary>
         [JsonProperty("Average")]
         public float? Average{ get; set; }

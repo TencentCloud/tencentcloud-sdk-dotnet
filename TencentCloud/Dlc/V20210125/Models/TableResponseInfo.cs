@@ -25,82 +25,82 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
-        /// 数据表基本信息。
+        /// <p>数据表基本信息。</p>
         /// </summary>
         [JsonProperty("TableBaseInfo")]
         public TableBaseInfo TableBaseInfo{ get; set; }
 
         /// <summary>
-        /// 数据表列信息。
+        /// <p>数据表列信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Columns")]
         public Column[] Columns{ get; set; }
 
         /// <summary>
-        /// 数据表分块信息。
+        /// <p>数据表分块信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Partitions")]
         public Partition[] Partitions{ get; set; }
 
         /// <summary>
-        /// 数据存储路径。
+        /// <p>数据存储路径。</p>
         /// </summary>
         [JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
-        /// 数据表属性信息。
+        /// <p>数据表属性信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
-        /// 数据表更新时间, 单位: ms。
+        /// <p>数据表更新时间, 单位: ms。</p>
         /// </summary>
         [JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
-        /// 数据表创建时间,单位: ms。
+        /// <p>数据表创建时间,单位: ms。</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 数据格式。
+        /// <p>数据格式。</p>
         /// </summary>
         [JsonProperty("InputFormat")]
         public string InputFormat{ get; set; }
 
         /// <summary>
-        /// 数据表存储大小（单位：Byte）
+        /// <p>数据表存储大小（单位：Byte）</p>
         /// </summary>
         [JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
-        /// 数据表行数
+        /// <p>数据表行数</p>
         /// </summary>
         [JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
-        /// xxxx
+        /// <p>xxxx</p>
         /// </summary>
         [JsonProperty("MapMaterializedViewName")]
         public string MapMaterializedViewName{ get; set; }
 
         /// <summary>
-        /// 访问热点
+        /// <p>访问热点</p>
         /// </summary>
         [JsonProperty("HeatValue")]
         public long? HeatValue{ get; set; }
 
         /// <summary>
-        /// InputFormat的缩写
+        /// <p>InputFormat的缩写</p>
         /// </summary>
         [JsonProperty("InputFormatShort")]
         public string InputFormatShort{ get; set; }

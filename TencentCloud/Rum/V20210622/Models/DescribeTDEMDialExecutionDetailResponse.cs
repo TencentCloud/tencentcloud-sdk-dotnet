@@ -115,6 +115,12 @@ namespace TencentCloud.Rum.V20210622.Models
         public DialProbe[] Probes{ get; set; }
 
         /// <summary>
+        /// <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
+        /// </summary>
+        [JsonProperty("Os")]
+        public string Os{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -141,6 +147,7 @@ namespace TencentCloud.Rum.V20210622.Models
             this.SetParamSimple(map, prefix + "Region", this.Region);
             this.SetParamArraySimple(map, prefix + "TargetIps.", this.TargetIps);
             this.SetParamArrayObj(map, prefix + "Probes.", this.Probes);
+            this.SetParamSimple(map, prefix + "Os", this.Os);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

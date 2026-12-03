@@ -121,6 +121,24 @@ namespace TencentCloud.Config.V20220802.Models
         [JsonProperty("IdentifierType")]
         public string IdentifierType{ get; set; }
 
+        /// <summary>
+        /// <p>规则名称英文字段</p>
+        /// </summary>
+        [JsonProperty("RuleNameEn")]
+        public string RuleNameEn{ get; set; }
+
+        /// <summary>
+        /// <p>标签英文字段</p>
+        /// </summary>
+        [JsonProperty("LabelEn")]
+        public string[] LabelEn{ get; set; }
+
+        /// <summary>
+        /// <p>描述英文字段</p>
+        /// </summary>
+        [JsonProperty("DescriptionEn")]
+        public string DescriptionEn{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -141,6 +159,9 @@ namespace TencentCloud.Config.V20220802.Models
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamSimple(map, prefix + "ReferenceCount", this.ReferenceCount);
             this.SetParamSimple(map, prefix + "IdentifierType", this.IdentifierType);
+            this.SetParamSimple(map, prefix + "RuleNameEn", this.RuleNameEn);
+            this.SetParamArraySimple(map, prefix + "LabelEn.", this.LabelEn);
+            this.SetParamSimple(map, prefix + "DescriptionEn", this.DescriptionEn);
         }
     }
 }

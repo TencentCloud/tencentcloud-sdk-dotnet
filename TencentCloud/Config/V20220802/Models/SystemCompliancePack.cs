@@ -25,38 +25,49 @@ namespace TencentCloud.Config.V20220802.Models
     {
         
         /// <summary>
-        /// 合规包ID
+        /// <p>合规包ID</p>
         /// </summary>
         [JsonProperty("CompliancePackId")]
         public string CompliancePackId{ get; set; }
 
         /// <summary>
-        /// 名称
+        /// <p>名称</p>
         /// </summary>
         [JsonProperty("CompliancePackName")]
         public string CompliancePackName{ get; set; }
 
         /// <summary>
-        /// 描述
+        /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 合规包风险等级1：高风险。
-        /// 2：中风险。
-        /// 3：低风险。
+        /// <p>合规包风险等级1：高风险。<br>2：中风险。<br>3：低风险。</p>
         /// </summary>
         [JsonProperty("RiskLevel")]
         public ulong? RiskLevel{ get; set; }
 
         /// <summary>
-        /// 合规包规则信息
+        /// <p>合规包规则信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ConfigRules")]
         public CompliancePackRuleForManage[] ConfigRules{ get; set; }
+
+        /// <summary>
+        /// <p>合规包英文字段</p>
+        /// </summary>
+        [JsonProperty("CompliancePackNameEn")]
+        public string CompliancePackNameEn{ get; set; }
+
+        /// <summary>
+        /// <p>描述英文字段</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("DescriptionEn")]
+        public string DescriptionEn{ get; set; }
 
 
         /// <summary>
@@ -69,6 +80,8 @@ namespace TencentCloud.Config.V20220802.Models
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamSimple(map, prefix + "RiskLevel", this.RiskLevel);
             this.SetParamArrayObj(map, prefix + "ConfigRules.", this.ConfigRules);
+            this.SetParamSimple(map, prefix + "CompliancePackNameEn", this.CompliancePackNameEn);
+            this.SetParamSimple(map, prefix + "DescriptionEn", this.DescriptionEn);
         }
     }
 }

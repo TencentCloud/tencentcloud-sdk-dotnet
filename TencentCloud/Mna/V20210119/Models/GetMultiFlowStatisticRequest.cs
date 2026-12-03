@@ -31,13 +31,13 @@ namespace TencentCloud.Mna.V20210119.Models
         public string[] DeviceIds{ get; set; }
 
         /// <summary>
-        /// <p>1659514436</p>
+        /// <p>开始时间</p>
         /// </summary>
         [JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
-        /// <p>1659515000</p>
+        /// <p>结束时间</p>
         /// </summary>
         [JsonProperty("EndTime")]
         public long? EndTime{ get; set; }

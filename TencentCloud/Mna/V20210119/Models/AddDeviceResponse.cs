@@ -25,19 +25,19 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 经过加密算法加密后的base64格式密钥
+        /// <p>经过加密算法加密后的base64格式密钥</p>
         /// </summary>
         [JsonProperty("DataKey")]
         public string DataKey{ get; set; }
 
         /// <summary>
-        /// 设备ID
+        /// <p>设备ID</p>
         /// </summary>
         [JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
-        /// 签名字符串
+        /// <p>签名字符串</p>
         /// </summary>
         [JsonProperty("Signature")]
         public string Signature{ get; set; }
