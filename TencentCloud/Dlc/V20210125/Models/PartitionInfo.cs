@@ -104,6 +104,13 @@ namespace TencentCloud.Dlc.V20210125.Models
         public string ExpireTime{ get; set; }
 
         /// <summary>
+        /// <p>资源隔离时间，格式：yyyy-MM-dd HH:mm:ss。仅分区处于隔离中时返回该字段，用于展示分区被隔离后多久会被自动删除；未隔离或已恢复的分区不返回该字段</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("IsolatedTime")]
+        public string IsolatedTime{ get; set; }
+
+        /// <summary>
         /// <p>资源池形态：SYSTEM（系统）/ USER（用户）/ EXTERNAL_TKE（纳管外部 TKE 集群）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
@@ -142,6 +149,7 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamSimple(map, prefix + "ExpireTime", this.ExpireTime);
+            this.SetParamSimple(map, prefix + "IsolatedTime", this.IsolatedTime);
             this.SetParamSimple(map, prefix + "ResourcePoolKind", this.ResourcePoolKind);
             this.SetParamSimple(map, prefix + "ExternalClusterId", this.ExternalClusterId);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);

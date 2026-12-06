@@ -25,13 +25,13 @@ namespace TencentCloud.Cwp.V20180228.Models
     {
         
         /// <summary>
-        /// 事件列表
+        /// <p>事件列表</p>
         /// </summary>
         [JsonProperty("List")]
         public RansomDefenseEvent[] List{ get; set; }
 
         /// <summary>
-        /// 分页查询记录总数
+        /// <p>分页查询记录总数</p>
         /// </summary>
         [JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

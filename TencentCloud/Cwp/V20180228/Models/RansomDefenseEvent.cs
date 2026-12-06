@@ -25,133 +25,133 @@ namespace TencentCloud.Cwp.V20180228.Models
     {
         
         /// <summary>
-        /// 事件id
+        /// <p>事件id</p>
         /// </summary>
         [JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
-        /// 主机uuid
+        /// <p>主机uuid</p>
         /// </summary>
         [JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
-        /// cvm uuid
+        /// <p>cvm uuid</p>
         /// </summary>
         [JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
-        /// 主机名称
+        /// <p>主机名称</p>
         /// </summary>
         [JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
-        /// 事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份
+        /// <p>事件状态 0待处理，1已处理，2已信任，3处理中，4已恢复备份</p>
         /// </summary>
         [JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// 被篡改文件路径
+        /// <p>被篡改文件路径</p>
         /// </summary>
         [JsonProperty("BaitFilePath")]
         public string BaitFilePath{ get; set; }
 
         /// <summary>
-        /// 恶意文件路径
+        /// <p>恶意文件路径</p>
         /// </summary>
         [JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
-        /// 恶意进程id
+        /// <p>恶意进程id</p>
         /// </summary>
         [JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
-        /// 恶意进程参数
+        /// <p>恶意进程参数</p>
         /// </summary>
         [JsonProperty("PidParam")]
         public string PidParam{ get; set; }
 
         /// <summary>
-        /// 恶意文件大小
+        /// <p>恶意文件大小</p>
         /// </summary>
         [JsonProperty("FileSize")]
         public ulong? FileSize{ get; set; }
 
         /// <summary>
-        /// 恶意文件md5
+        /// <p>恶意文件md5</p>
         /// </summary>
         [JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
-        /// 事件类型：0加密勒索，1文件篡改
+        /// <p>事件类型：0加密勒索，1文件篡改</p>
         /// </summary>
         [JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
-        /// 事件发送时间
+        /// <p>事件发送时间</p>
         /// </summary>
         [JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// cvm 实例id
+        /// <p>cvm 实例id</p>
         /// </summary>
         [JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 事件修改事件
+        /// <p>事件修改事件</p>
         /// </summary>
         [JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
-        /// 策略id
+        /// <p>策略id</p>
         /// </summary>
         [JsonProperty("StrategyId")]
         public ulong? StrategyId{ get; set; }
 
         /// <summary>
-        /// 策略名称
+        /// <p>策略名称</p>
         /// </summary>
         [JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
-        /// 主机外网ip
+        /// <p>主机外网ip</p>
         /// </summary>
         [JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
-        /// 主机内网ip
+        /// <p>主机内网ip</p>
         /// </summary>
         [JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
-        /// 进程树 base64 json
+        /// <p>进程树 base64 json</p>
         /// </summary>
         [JsonProperty("PsTree")]
         public string PsTree{ get; set; }
 
         /// <summary>
-        /// 进程启动时间
+        /// <p>进程启动时间</p>
         /// </summary>
         [JsonProperty("ProcessStartTime")]
         public string ProcessStartTime{ get; set; }
 
         /// <summary>
-        /// 主机拥有快照备份数
+        /// <p>主机拥有快照备份数</p>
         /// </summary>
         [JsonProperty("SnapshotNum")]
         public ulong? SnapshotNum{ get; set; }

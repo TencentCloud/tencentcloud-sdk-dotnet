@@ -49,7 +49,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         public ulong? PdfPageNumber{ get; set; }
 
         /// <summary>
-        /// <p>是否开启切边增强和弯曲矫正,默认为false不开启</p>
+        /// <p>是否开启切边增强和弯曲矫正【<strong>更新大模型版图像切边矫正，效果强劲</strong>】,默认为false不开启</p>
         /// </summary>
         [JsonProperty("EnableImageCrop")]
         public bool? EnableImageCrop{ get; set; }
@@ -61,7 +61,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         public bool? EnableOnlyDetectBorder{ get; set; }
 
         /// <summary>
-        /// <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>API默认false, demo默认使用的是true</p>
+        /// <p>false: 使用当前默认模型(结构化信息更全面，但手写答案坐标精度一般)<br>true:  使用多模态推理模型，推理效果更强（题目框选、手写答案坐标定位能力更优，但不返回题目选项和题目类型信息）</p><p>默认true</p>
         /// </summary>
         [JsonProperty("UseNewModel")]
         public bool? UseNewModel{ get; set; }

@@ -39,6 +39,12 @@ namespace TencentCloud.Rum.V20210622.Models
         public MetricSummaryBatchItem[] Results{ get; set; }
 
         /// <summary>
+        /// <p>是否可能尚未采集该子类型的指标。单项查询中已知可能未接入采集的子类型计数为 0 时返回 true，其余情况省略。</p>
+        /// </summary>
+        [JsonProperty("MaybeUncollected")]
+        public bool? MaybeUncollected{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [JsonProperty("RequestId")]
@@ -52,6 +58,7 @@ namespace TencentCloud.Rum.V20210622.Models
         {
             this.SetParamArrayObj(map, prefix + "Metrics.", this.Metrics);
             this.SetParamArrayObj(map, prefix + "Results.", this.Results);
+            this.SetParamSimple(map, prefix + "MaybeUncollected", this.MaybeUncollected);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

@@ -25,96 +25,124 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// 主账号 UIN。
+        /// <p>主账号 UIN。</p>
         /// </summary>
         [JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
-        /// 模型名称。
+        /// <p>模型名称。</p>
         /// </summary>
         [JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
-        /// APIKey ID。
+        /// <p>APIKey ID。</p>
         /// </summary>
         [JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
-        /// APIKey 名称。
+        /// <p>APIKey 名称。</p>
         /// </summary>
         [JsonProperty("ApiKeyName")]
         public string ApiKeyName{ get; set; }
 
         /// <summary>
-        /// 请求 ID。
+        /// <p>请求 ID。</p>
         /// </summary>
         [JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
-        /// 请求时间（RFC3339 格式）。
+        /// <p>请求时间（RFC3339 格式）。</p>
         /// </summary>
         [JsonProperty("RequestTime")]
         public string RequestTime{ get; set; }
 
         /// <summary>
-        /// 输入 token 数。
+        /// <p>输入 token 数。</p>
         /// </summary>
         [JsonProperty("InputToken")]
         public long? InputToken{ get; set; }
 
         /// <summary>
-        /// 缓存 token 数。
+        /// <p>缓存 token 数。</p>
         /// </summary>
         [JsonProperty("CacheToken")]
         public long? CacheToken{ get; set; }
 
         /// <summary>
-        /// 输出 token 数。
+        /// <p>输出 token 数。</p>
         /// </summary>
         [JsonProperty("OutputToken")]
         public long? OutputToken{ get; set; }
 
         /// <summary>
-        /// 总 token 数。
+        /// <p>总 token 数。</p>
         /// </summary>
         [JsonProperty("TotalToken")]
         public long? TotalToken{ get; set; }
 
         /// <summary>
-        /// 未命中缓存输入消耗额度。单位说明如下：
-        /// - 套餐类型为专业套餐（enterprise），单位取值为积分；
-        /// - 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+        /// <p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
         /// </summary>
         [JsonProperty("InputQuota")]
         public string InputQuota{ get; set; }
 
         /// <summary>
-        /// 缓存消耗额度。单位说明如下：
-        /// - 套餐类型为专业套餐（enterprise），单位取值为积分；
-        /// - 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+        /// <p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
         /// </summary>
         [JsonProperty("CacheQuota")]
         public string CacheQuota{ get; set; }
 
         /// <summary>
-        /// 输出消耗额度。单位说明如下：
-        /// - 套餐类型为专业套餐（enterprise），单位取值为积分；
-        /// - 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+        /// <p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
         /// </summary>
         [JsonProperty("OutputQuota")]
         public string OutputQuota{ get; set; }
 
         /// <summary>
-        /// 总消耗额度。单位说明如下：
-        /// - 套餐类型为专业套餐（enterprise），单位取值为积分；
-        /// - 套餐类型轻享套餐（enterprise-auto），单位取值为 token。
+        /// <p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
         /// </summary>
         [JsonProperty("TotalQuota")]
         public string TotalQuota{ get; set; }
+
+        /// <summary>
+        /// <p>协议类型，如 /plan/v3/chat/completions</p>
+        /// </summary>
+        [JsonProperty("Protocol")]
+        public string Protocol{ get; set; }
+
+        /// <summary>
+        /// <p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
+        /// </summary>
+        [JsonProperty("SessionId")]
+        public string SessionId{ get; set; }
+
+        /// <summary>
+        /// <p>写缓存（5 分钟 TTL）积分</p>
+        /// </summary>
+        [JsonProperty("CacheWrite5mQuota")]
+        public string CacheWrite5mQuota{ get; set; }
+
+        /// <summary>
+        /// <p>写缓存（1 小时 TTL）积分</p>
+        /// </summary>
+        [JsonProperty("CacheWrite1hQuota")]
+        public string CacheWrite1hQuota{ get; set; }
+
+        /// <summary>
+        /// <p>写缓存（5 分钟 TTL）token 数。</p>
+        /// </summary>
+        [JsonProperty("CacheWrite5mToken")]
+        public long? CacheWrite5mToken{ get; set; }
+
+        /// <summary>
+        /// <p>写缓存（1 小时 TTL）token 数。</p>
+        /// </summary>
+        [JsonProperty("CacheWrite1hToken")]
+        public long? CacheWrite1hToken{ get; set; }
 
 
         /// <summary>
@@ -136,6 +164,12 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "CacheQuota", this.CacheQuota);
             this.SetParamSimple(map, prefix + "OutputQuota", this.OutputQuota);
             this.SetParamSimple(map, prefix + "TotalQuota", this.TotalQuota);
+            this.SetParamSimple(map, prefix + "Protocol", this.Protocol);
+            this.SetParamSimple(map, prefix + "SessionId", this.SessionId);
+            this.SetParamSimple(map, prefix + "CacheWrite5mQuota", this.CacheWrite5mQuota);
+            this.SetParamSimple(map, prefix + "CacheWrite1hQuota", this.CacheWrite1hQuota);
+            this.SetParamSimple(map, prefix + "CacheWrite5mToken", this.CacheWrite5mToken);
+            this.SetParamSimple(map, prefix + "CacheWrite1hToken", this.CacheWrite1hToken);
         }
     }
 }

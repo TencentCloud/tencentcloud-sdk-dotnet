@@ -61,7 +61,7 @@ namespace TencentCloud.Clb.V20180317.Models
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
-        /// <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
+        /// <p>模型输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li><li>realtime： 实时语音；选择此能力时需要提供 RealtimeConfig</li></ul>
         /// </summary>
         [JsonProperty("Capability")]
         public string Capability{ get; set; }
@@ -114,6 +114,18 @@ namespace TencentCloud.Clb.V20180317.Models
         [JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
+        /// <summary>
+        /// <p>Realtime 路由配置。Capability=realtime 时需要提供，用于局部更新 realtime 能力配置。</p><p>入参限制：仅 Capability=realtime 时允许设置；不能与其他能力配置、ModelRouterName、RateLimitConfig、RouterSetting、Schema、Port、CertId、Bandwidth 或 RedirectConfig 同时修改。</p><p>未提供的子字段保留旧值；切换策略时清理旧策略参数，显式 0 生效。不接受 null。</p>
+        /// </summary>
+        [JsonProperty("RealtimeConfig")]
+        public RealtimeConfig RealtimeConfig{ get; set; }
+
+        /// <summary>
+        /// <p>QoS配置</p>
+        /// </summary>
+        [JsonProperty("QoSConfig")]
+        public QoSConfig QoSConfig{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -135,6 +147,8 @@ namespace TencentCloud.Clb.V20180317.Models
             this.SetParamObj(map, prefix + "RedirectConfig.", this.RedirectConfig);
             this.SetParamSimple(map, prefix + "Schema", this.Schema);
             this.SetParamSimple(map, prefix + "Port", this.Port);
+            this.SetParamObj(map, prefix + "RealtimeConfig.", this.RealtimeConfig);
+            this.SetParamObj(map, prefix + "QoSConfig.", this.QoSConfig);
         }
     }
 }

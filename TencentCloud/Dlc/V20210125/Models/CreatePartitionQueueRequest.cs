@@ -43,7 +43,7 @@ namespace TencentCloud.Dlc.V20210125.Models
         public long? QueueType{ get; set; }
 
         /// <summary>
-        /// <p>队列编码（不可变 code）：透传时按 RFC1123 校验并作为队列的固定标识；未透传时系统自动生成（格式 dlc-rg-xxxxxxxx）。落库后不可修改</p>
+        /// <p>队列名称</p>
         /// </summary>
         [JsonProperty("QueueName")]
         public string QueueName{ get; set; }
@@ -60,6 +60,18 @@ namespace TencentCloud.Dlc.V20210125.Models
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
+        /// <summary>
+        /// <p>创建同时开通混合弹性（可选，仅 true 生效）：开通后队列可按需弹性扩容，超出包月配额部分按量计费。仅独占型（QueueType=1）且单一标准 CU 计费项的队列允许开通，共享型携带返回 InvalidParameterValue.HybridQueueNotExclusive</p>
+        /// </summary>
+        [JsonProperty("HybridElasticEnabled")]
+        public bool? HybridElasticEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>混合弹性上限（CU，可选）：HybridElasticEnabled=true 时必传；须大于 0、为采购对齐单元的整数倍且不超过全局护栏 hybrid_elastic_max_cu</p>
+        /// </summary>
+        [JsonProperty("MaxElasticCu")]
+        public long? MaxElasticCu{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -72,6 +84,8 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamSimple(map, prefix + "QueueName", this.QueueName);
             this.SetParamSimple(map, prefix + "Alias", this.Alias);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamSimple(map, prefix + "HybridElasticEnabled", this.HybridElasticEnabled);
+            this.SetParamSimple(map, prefix + "MaxElasticCu", this.MaxElasticCu);
         }
     }
 }

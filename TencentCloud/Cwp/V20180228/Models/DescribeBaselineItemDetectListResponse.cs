@@ -25,13 +25,13 @@ namespace TencentCloud.Cwp.V20180228.Models
     {
         
         /// <summary>
-        /// 总数
+        /// <p>总数</p>
         /// </summary>
         [JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
-        /// 无
+        /// <p>无</p>
         /// </summary>
         [JsonProperty("List")]
         public BaselineItemDetect[] List{ get; set; }

@@ -75,6 +75,19 @@ namespace TencentCloud.Dlc.V20210125.Models
         [JsonProperty("QueueType")]
         public long? QueueType{ get; set; }
 
+        /// <summary>
+        /// <p>队列混合计费弹性状态（由队列开关与分区按量身份状态派生）</p><p>枚举值：</p><ul><li>NONE：未开通</li><li>PENDING：已提交开通，等待分区按量身份创建完成</li><li>ENABLED：已开通，分区按量身份运行中</li><li>FROZEN：已开通，但分区按量身份非运行中（欠费冻结等），弹性量已清零，恢复前不可扩容</li></ul>
+        /// </summary>
+        [JsonProperty("HybridElasticStatus")]
+        public string HybridElasticStatus{ get; set; }
+
+        /// <summary>
+        /// <p>队列级混合弹性上限（CU），开通（HybridElasticEnabled=true）/修改（MaxElasticCu）时指定</p><p>仅 PENDING / ENABLED / FROZEN 状态的队列返回；未开通（NONE）或已关闭（自然回落中）时省略</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [JsonProperty("MaxElasticCu")]
+        public long? MaxElasticCu{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -89,6 +102,8 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamSimple(map, prefix + "IsDefault", this.IsDefault);
             this.SetParamSimple(map, prefix + "QueueType", this.QueueType);
+            this.SetParamSimple(map, prefix + "HybridElasticStatus", this.HybridElasticStatus);
+            this.SetParamSimple(map, prefix + "MaxElasticCu", this.MaxElasticCu);
         }
     }
 }

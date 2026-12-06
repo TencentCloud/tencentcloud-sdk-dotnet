@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{85382FF1-BBAE-38BC-A5A9-F38E940A3D38}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1548</VersionPrefix>
+    <VersionPrefix>3.0.1550</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -374,6 +374,7 @@
     <Compile Include="V20180317\Models\ModelRouterResourcePackageRefundPrice.cs" />
     <Compile Include="V20180317\Models\ModelRouterSet.cs" />
     <Compile Include="V20180317\Models\ModelTestResult.cs" />
+    <Compile Include="V20180317\Models\ModelWatermarks.cs" />
     <Compile Include="V20180317\Models\ModifyBlockIPListRequest.cs" />
     <Compile Include="V20180317\Models\ModifyBlockIPListResponse.cs" />
     <Compile Include="V20180317\Models\ModifyBudgetAttributesRequest.cs" />
@@ -434,6 +435,7 @@
     <Compile Include="V20180317\Models\Price.cs" />
     <Compile Include="V20180317\Models\ProviderItem.cs" />
     <Compile Include="V20180317\Models\ProviderTestConnectionErrorInfo.cs" />
+    <Compile Include="V20180317\Models\QoSConfig.cs" />
     <Compile Include="V20180317\Models\Quota.cs" />
     <Compile Include="V20180317\Models\RateLimitConfigForBudget.cs" />
     <Compile Include="V20180317\Models\RateLimitConfigForKey.cs" />
@@ -524,6 +526,7 @@
     <Compile Include="V20180317\Models\UpstreamRolloutOperation.cs" />
     <Compile Include="V20180317\Models\UserGroupInfo.cs" />
     <Compile Include="V20180317\Models\VideoConfig.cs" />
+    <Compile Include="V20180317\Models\Watermarks.cs" />
     <Compile Include="V20180317\Models\ZoneInfo.cs" />
     <Compile Include="V20180317\Models\ZoneResource.cs" />
   </ItemGroup>

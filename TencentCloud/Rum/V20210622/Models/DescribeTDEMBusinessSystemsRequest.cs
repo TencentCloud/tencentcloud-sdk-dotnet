@@ -42,6 +42,12 @@ namespace TencentCloud.Rum.V20210622.Models
         [JsonProperty("DemoMode")]
         public bool? DemoMode{ get; set; }
 
+        /// <summary>
+        /// <p>搜索关键词</p>
+        /// </summary>
+        [JsonProperty("Keyword")]
+        public string Keyword{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -51,6 +57,7 @@ namespace TencentCloud.Rum.V20210622.Models
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "DemoMode", this.DemoMode);
+            this.SetParamSimple(map, prefix + "Keyword", this.Keyword);
         }
     }
 }

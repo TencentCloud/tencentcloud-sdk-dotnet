@@ -31,7 +31,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         public long? AffectedRows{ get; set; }
 
         /// <summary>
-        /// <p>修改之后，当前的生效的配置</p><p>SourceType = PUBLIC 表示公网链路访问配置<br>SourceType = VPC 表示 VPC 链路访问配置<br>SourceType = WOA 表示办公网链路访问配置</p>
+        /// <p>修改之后，当前的生效的配置</p><p>SourceType = PUBLIC 表示公网链路访问配置 SourceType = VPC 表示 VPC 链路访问配置</p>
         /// </summary>
         [JsonProperty("Current")]
         public AccessSourceSetting[] Current{ get; set; }

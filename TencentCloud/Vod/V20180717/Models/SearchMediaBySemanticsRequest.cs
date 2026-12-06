@@ -67,6 +67,12 @@ namespace TencentCloud.Vod.V20180717.Models
         public string[] Categories{ get; set; }
 
         /// <summary>
+        /// <p>分类 ID 集合，匹配集合指定 ID 的分类及其所有子类。</p><li>数组长度限制：10。</li>
+        /// </summary>
+        [JsonProperty("ClassIds")]
+        public long?[] ClassIds{ get; set; }
+
+        /// <summary>
         /// <p>标签集合，匹配集合中任意元素。</p><p>入参限制：单个标签长度限制：32个字符。数组长度限制：16。</p>
         /// </summary>
         [JsonProperty("Tags")]
@@ -97,6 +103,7 @@ namespace TencentCloud.Vod.V20180717.Models
             this.SetParamSimple(map, prefix + "KnowledgeBaseId", this.KnowledgeBaseId);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamArraySimple(map, prefix + "Categories.", this.Categories);
+            this.SetParamArraySimple(map, prefix + "ClassIds.", this.ClassIds);
             this.SetParamArraySimple(map, prefix + "Tags.", this.Tags);
             this.SetParamArraySimple(map, prefix + "Persons.", this.Persons);
             this.SetParamArraySimple(map, prefix + "TaskTypes.", this.TaskTypes);

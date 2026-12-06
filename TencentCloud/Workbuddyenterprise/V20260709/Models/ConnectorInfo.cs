@@ -73,7 +73,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         public string EnterpriseId{ get; set; }
 
         /// <summary>
-        /// <p>连接器类型：MCP_SERVER / A2A / API_SERVICE</p>
+        /// <p>连接器类型：MCP_SERVER / A2A / API_SERVICE / CUSTOM</p>
         /// </summary>
         [JsonProperty("Type")]
         public string Type{ get; set; }

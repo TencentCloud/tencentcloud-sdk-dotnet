@@ -25,46 +25,43 @@ namespace TencentCloud.Cwp.V20180228.Models
     {
         
         /// <summary>
-        /// 分页参数 最大100条
+        /// <p>分页参数 最大100条</p>
         /// </summary>
         [JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// 分页参数
+        /// <p>分页参数</p>
         /// </summary>
         [JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 过滤条件。
-        /// <li>HostName- string- 主机名称</li>
-        /// <li>Status - Uint64 - 0待处理，1已处理，2已信任</li>
-        /// <li>HostIp- String - 主机ip</li>
+        /// <p>过滤条件。</p><li>HostName- string- 主机名称</li><li>Status - Uint64 - 0待处理，1已处理，2已信任</li><li>HostIp- String - 主机ip</li>
         /// </summary>
         [JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
-        /// 排序方法 ASC DESC
+        /// <p>排序方法 ASC DESC</p>
         /// </summary>
         [JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// 排序字段支持CreateTime
+        /// <p>排序字段支持CreateTime</p>
         /// </summary>
         [JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
-        /// 事件创建起始时间
+        /// <p>事件创建起始时间</p>
         /// </summary>
         [JsonProperty("CreateBeginTime")]
         public string CreateBeginTime{ get; set; }
 
         /// <summary>
-        /// 事件创建结束时间
+        /// <p>事件创建结束时间</p>
         /// </summary>
         [JsonProperty("CreateEndTime")]
         public string CreateEndTime{ get; set; }

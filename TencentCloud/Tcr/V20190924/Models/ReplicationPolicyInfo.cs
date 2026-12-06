@@ -25,70 +25,76 @@ namespace TencentCloud.Tcr.V20190924.Models
     {
         
         /// <summary>
-        /// 策略ID
+        /// <p>策略ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
-        /// 策略名字
+        /// <p>策略名字</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 策略描述信息
+        /// <p>策略描述信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 策略过滤条件
+        /// <p>策略过滤条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Filters")]
         public PolicyFilter[] Filters{ get; set; }
 
         /// <summary>
-        /// 是否覆盖对端同名镜像
+        /// <p>是否覆盖对端同名镜像</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Override")]
         public bool? Override{ get; set; }
 
         /// <summary>
-        /// 是否开启
+        /// <p>是否删除对端同名镜像</p>
+        /// </summary>
+        [JsonProperty("Deletion")]
+        public bool? Deletion{ get; set; }
+
+        /// <summary>
+        /// <p>是否开启</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
-        /// 源信息
+        /// <p>源信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("SrcResource")]
         public string SrcResource{ get; set; }
 
         /// <summary>
-        /// 目的资源
+        /// <p>目的资源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("DestResource")]
         public string DestResource{ get; set; }
 
         /// <summary>
-        /// 创建时间
+        /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
-        /// 更新时间
+        /// <p>更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [JsonProperty("UpdateTime")]
@@ -105,6 +111,7 @@ namespace TencentCloud.Tcr.V20190924.Models
             this.SetParamSimple(map, prefix + "Description", this.Description);
             this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
             this.SetParamSimple(map, prefix + "Override", this.Override);
+            this.SetParamSimple(map, prefix + "Deletion", this.Deletion);
             this.SetParamSimple(map, prefix + "Enabled", this.Enabled);
             this.SetParamSimple(map, prefix + "SrcResource", this.SrcResource);
             this.SetParamSimple(map, prefix + "DestResource", this.DestResource);
